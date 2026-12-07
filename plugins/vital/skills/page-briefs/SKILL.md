@@ -25,6 +25,8 @@ Match depth to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vi
 
 Start from what a visitor needs to do, not from the pages a site usually has. For each proposed page, state the one job it does that no other page does. A page with no distinct job is a section of another page. Confirm the list with the client before writing briefs, and keep a first release small: the pages the launch cannot go out without.
 
+When the `brainstorming` skill from the superpowers plugin is available, use it to run this conversation, and stop when the questions are answered: the result goes into the briefs and their approval step, not into that plugin's own design document or implementation plan. When it is not available, work through the page list with the client yourself as described here and tell the client that is what you did.
+
 ## 2. Write each brief
 
 One file per page at `.vital/design/briefs/<page>.md`, in the format in `${CLAUDE_PLUGIN_ROOT}/skills/page-briefs/references/brief-format.md`. Every brief has the same parts, in the same order: job, reader, messages, actions, tone, sections, copy, proof, imagery, open items.

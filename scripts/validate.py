@@ -238,7 +238,7 @@ for f in sorted(glob.glob("agents/*.md")) + sorted(glob.glob("skills/*/SKILL.md"
 # Catches hand-offs to a skill that was renamed, or to a skill that only exists
 # in another host (the pptx/xlsx family). External ones must be declared here so
 # the dependency is explicit and the skill text carries a fallback.
-EXTERNAL_SKILLS = {"pptx", "xlsx", "dataviz", "my-writing-style", "impeccable"}
+EXTERNAL_SKILLS = {"pptx", "xlsx", "dataviz", "my-writing-style", "impeccable", "brainstorming"}
 local_skills = {os.path.basename(p.rstrip("/")) for p in glob.glob("skills/*/")}
 SKILL_MENTION = re.compile(r"`([a-z0-9]+(?:-[a-z0-9]+)*)`\s+skill")
 for f in sorted(glob.glob("agents/*.md")) + sorted(glob.glob("skills/*/SKILL.md")):

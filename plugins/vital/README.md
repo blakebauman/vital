@@ -112,6 +112,7 @@ Installation lives in [docs/install.md](https://github.com/blakebauman/vital/blo
 - **Connectors** (optional but recommended): Google Workspace (Gmail, Calendar, Drive) via your Claude connector settings; Slack or Teams via your own MCP config. Vital ships no MCP servers of its own. See `CONNECTORS.md`.
 - **Adobe**: The design work is built for Adobe Express and the Adobe suite — Vital hands you build-ready specs you execute there. No connection required.
 - **Impeccable** (optional): Vital's design uses the [impeccable](https://github.com/pbakaus/impeccable) design-quality system (Apache-2.0) as its craft layer — direction dimensions and an anti-slop checklist applied to every asset. If you install the impeccable skill/plugin, Vital's design agent defers to its commands (`/impeccable init | shape | craft | critique | audit | polish`) and detector; if not, it applies the principles by hand. For a full existing-site redesign, hand off to impeccable directly. See `skills/design-brief/references/impeccable.md`.
+- **Superpowers** (optional): when the [superpowers](https://github.com/obra/superpowers) plugin is installed, `positioning`, `brand-identity`, and `page-briefs` use its `brainstorming` skill to run their discovery conversations. Without it they ask the same questions themselves. Nothing in Vital requires it.
 
 ## Extending Vital
 
