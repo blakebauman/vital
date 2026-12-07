@@ -45,4 +45,6 @@ Do not blend two candidates on request without re-running step 3 on the result.
 
 ## 5. Record it
 
-The chosen roles go in `color.roles` with `origin: "proposed"` until the client approves the record. The two that lost go in `color.rejected` with a one-line reason, so the question is not reopened by accident.
+Until the client chooses, write all three to `color.candidates`, set `color.selection` to `"pending"`, and put the recommended candidate's roles in `color.roles`, so the board can show the choice and nothing is kept only in the conversation.
+
+Once they choose, the chosen roles go in `color.roles` with `origin: "proposed"` until the client approves the record, `color.selection` becomes `"chosen"`, and `color.candidates` is emptied. The two that lost go in `color.rejected` with a one-line reason, so the question is not reopened by accident.

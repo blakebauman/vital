@@ -14,6 +14,7 @@ One file, `.vital/design/brand-profile.json`. It is the only place visual values
       "limits": "markup and CSS only; rendered layout unverified" }
   ],
   "color": {
+    "selection": "chosen",
     "roles": [
       { "role": "ground", "hex": "#F6F3EC", "use": "page background", "origin": "observed", "source": "site" },
       { "role": "ink", "hex": "#1D1B16", "use": "body text", "origin": "observed", "source": "site" },
@@ -22,6 +23,7 @@ One file, `.vital/design/brand-profile.json`. It is the only place visual values
     "contrast": [
       { "pair": ["ink", "ground"], "ratio": 15.5, "clears": "body text" }
     ],
+    "candidates": [],
     "rejected": [
       { "summary": "cool grey ground, blue accent", "reason": "matches two named competitors" }
     ]
@@ -33,7 +35,7 @@ One file, `.vital/design/brand-profile.json`. It is the only place visual values
   },
   "logo": { "files": [], "clear_space": "", "minimum_size": "", "never": [], "origin": "", "source": "" },
   "shape": { "radius_px": null, "border": "", "elevation": "", "origin": "", "source": "" },
-  "spacing": { "base_px": 8, "steps": [8, 16, 24, 40, 64, 104] },
+  "spacing": { "base_px": 8, "steps": [8, 16, 24, 40, 64, 104], "origin": "", "source": "" },
   "motifs": [ { "name": "", "description": "", "origin": "", "source": "" } ],
   "imagery": { "style": "", "subjects": [], "avoid": [], "origin": "", "source": "" },
   "open_questions": []
@@ -46,7 +48,8 @@ One file, `.vital/design/brand-profile.json`. It is the only place visual values
 2. **Proposals never replace facts.** If the site uses one blue and you think another is better, keep the observed blue in its role and raise the alternative under `open_questions`.
 3. **`unverified` is a limit on a source, not an origin.** Record it in that source's `limits` and repeat it in your summary to the client.
 4. **Status moves one way on the client's word.** `draft` becomes `approved` only when the client says so. Any later change to a role, family, or logo rule returns the record to `draft`.
-5. **Dates are real.** `derived_from` carries the dates from `.vital/INDEX.md`; write `unknown` when there is none.
+5. **A pending palette is recorded as pending.** While the client has not chosen between palette candidates, `color.selection` is `"pending"`, `color.candidates` holds all of them, and `color.roles` holds the one you recommend so the board and later stages have something to read. Each candidate carries `name`, `structure`, its own `roles` and `contrast`, one line each for `says` and `costs`, and `recommended` (true on exactly one). When the client chooses, set `selection` to `"chosen"`, put the chosen roles in `color.roles`, empty `candidates`, and move the losers to `rejected`. A record with a pending selection cannot be `approved`.
+6. **Dates are real.** `derived_from` carries the dates from `.vital/INDEX.md`; write `unknown` when there is none.
 
 ## Naming colour roles
 
