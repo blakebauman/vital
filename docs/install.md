@@ -1,9 +1,9 @@
 # Installing Vital
 
-Vital is a public repo — `github.com/blakebauman/vital`. It ships two kinds of content:
+Vital is a public repo — `github.com/blakebauman/vital`. It ships the following components:
 
 - **13 agents** (`plugins/vital/agents/*.md`) — subagents. Claude Code and Cowork (not claude.ai chat).
-- **1 hook** (`plugins/vital/hooks/hooks.json`) — a `SessionStart` hook that surfaces `.vital/INDEX.md` when a workspace exists. Claude Code and Cowork.
+- **1 hook** (`plugins/vital/hooks/hooks.json`) — a `SessionStart` hook that surfaces `.vital/INDEX.md` when a workspace exists. Claude Code, Cowork, and Codex.
 - **25 skills** (`plugins/vital/skills/*/SKILL.md`) — the portable [Agent Skills](https://agentskills.io/specification) format, which Cursor, Codex CLI, Gemini CLI and others also read. Three are user-invoked entry points — `/vital:launch`, `/vital:status`, `/vital:readiness` — that never trigger on their own (`disable-model-invocation`).
 
 Pick the section for your tool.
@@ -116,19 +116,18 @@ Skills then activate on their own when a request matches, and appear in the slas
 
 ## Codex CLI
 
-Skills are behind a feature flag:
+In Codex CLI, install from the same marketplace and start a new session in your client project.
 
-```bash
-codex --enable skills
-
-# personal — all projects
-mkdir -p ~/.codex/skills && cp -R /path/to/vital/plugins/vital/skills/* ~/.codex/skills/
-
-# or project-local
-mkdir -p .codex/skills && cp -R /path/to/vital/plugins/vital/skills/* .codex/skills/
+```sh
+codex plugin marketplace add blakebauman/vital
+codex plugin add vital@vital
 ```
 
-Invoke a skill in chat with `@`, e.g. `@press-kit`.
+Use `$vital:launch` to start an engagement, `$vital:status` to inspect it, or `$vital:readiness` for an advisory engineering review.
+
+Codex loads all 25 skills. Launch coordinates the specialist skills inline and uses the same project-local `.vital/` workspace. To try a checkout, run `codex plugin marketplace add .` from the repository root before the plugin install command.
+
+Codex can run the bundled session-start hook after you review and trust it. The skills also read the workspace directly. [Codex plugin hooks](https://developers.openai.com/plugins/build/plugins)
 
 ---
 
@@ -150,13 +149,13 @@ Manage them with `/skills enable` and `/skills disable` (add `--scope workspace`
 
 ## Other agents (opencode, Windsurf, Aider, …)
 
-The pattern is identical everywhere: drop the contents of `skills/` into whatever directory your tool reads skills from. `SKILL.md` frontmatter is the shared standard; nothing in Vital's skills is Claude-specific.
+The pattern is identical everywhere: drop the contents of `skills/` into whatever directory your tool reads skills from. `SKILL.md` frontmatter is the shared standard; host-specific behavior is described below.
 
 To keep one clone serving several tools, symlink instead of copying:
 
 ```bash
 git clone https://github.com/blakebauman/vital.git ~/src/vital
-ln -s ~/src/vital/plugins/vital/skills ~/.codex/skills     # adapt the target path per tool
+ln -s ~/src/vital/plugins/vital/skills ~/.gemini/skills     # adapt the target path per tool
 ```
 
 Then `git pull` in `~/src/vital` updates every tool at once.

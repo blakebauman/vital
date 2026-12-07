@@ -3,7 +3,7 @@ name: readiness
 description: >
   The advisory pre-launch engineering pass — launch-readiness risks graded by
   severity and a defensible/soften/cut verdict on every technical claim in the
-  launch copy. Invoked by the user as /vital:readiness.
+  launch copy. Invoked explicitly by the user.
 argument-hint: "[optional: path or URL to the product, page, or copy to review]"
 disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, WebFetch, Write
@@ -15,7 +15,9 @@ metadata:
   version: "0.2.0"
 ---
 
-Run Vital's advisory engineering pass before launch. Target: **$ARGUMENTS**
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
+Run Vital's advisory engineering pass before launch. Target: **$ARGUMENTS** (in Codex, use the request accompanying the skill invocation)
 (if blank, review the product in this project plus any launch copy in `.vital/`).
 
 Use the `engineering` agent. If that agent is not available, run the pass

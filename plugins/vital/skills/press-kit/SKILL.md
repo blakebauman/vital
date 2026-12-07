@@ -9,6 +9,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Earn third-party attention for the launch. Coverage comes from a specific story a specific audience cares about — never a generic blast. Pull the message from brand and the launch timing from the launch plan.
 
 Tailor the press approach to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. For enterprise, weight **analyst relations** (Gartner, Forrester, IDC briefings), trade/vertical press, and named-customer proof; for mid-market, tech and vertical press plus founder narrative; for small business, launch platforms, niche newsletters, and community-driven attention over analyst relations.

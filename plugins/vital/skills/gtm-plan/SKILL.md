@@ -8,6 +8,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Turn positioning into a concrete, sequenced plan to reach, convert, and retain customers. Require positioning and ICP first — if they are missing, run the `positioning` skill before proceeding. Work through the sections in order.
 
 Anchor the whole plan to the **client's segment** (enterprise / mid-market / small business) — it drives motion, pricing, cycle length, and launch shape. See `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Broadly: enterprise → sales-led/ABM with pilots, procurement, security review, annual contracts; mid-market → hybrid self-serve + sales-assist, land-and-expand; small business → product-led, self-serve, transparent monthly pricing.

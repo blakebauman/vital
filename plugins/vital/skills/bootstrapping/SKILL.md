@@ -9,6 +9,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Help a founder build a strong company without giving up equity — deliberately, not as a fallback. Bootstrapping trades speed for control and optionality; done well it produces a durable, profitable business and keeps every future path open (including raising later from strength).
 
 > **Not financial, tax, or investment advice.** Vital provides frameworks and information only. Financing choices (including debt and revenue-based financing) have binding financial and tax consequences. Tell the founder to consult a qualified accountant/advisor before taking on financing or making major financial commitments.

@@ -9,6 +9,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Build a fundraising pitch deck that earns the next meeting. A deck is not a document — it is the argument for why this company is a venture-scale opportunity, told in a sequence an investor can follow in ten minutes. Inherit the positioning from `strategy`, the messaging from `brand`, the model from `gtm`/`pricing-strategy`, and the raise details from `fundraising`. Production goes through the `design` agent and the `pptx` skill when it is available.
 
 > **Not investment advice.** Vital helps craft the narrative and materials. Any figures (traction, financials, projections) must be true and the founder's own; investors diligence them. Fundraising is regulated — the founder's attorney should review what goes to investors.

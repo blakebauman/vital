@@ -10,6 +10,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Build partnerships that produce customers, not logos on a slide. Most
 partnerships fail for one reason: neither side actually needed the other, so
 after the announcement nobody does the work. This skill exists to prevent that —

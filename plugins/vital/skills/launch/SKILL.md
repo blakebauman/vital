@@ -3,7 +3,7 @@ name: launch
 description: >
   Start or resume a Vital go-to-market engagement — read the .vital/ workspace,
   run intake, name the sequence, delegate to the specialists, and synthesize
-  one launch plan. Invoked by the user as /vital:launch.
+  one launch plan. Invoked explicitly by the user.
 argument-hint: "[what you're launching, or leave blank to be asked]"
 disable-model-invocation: true
 compatibility: >
@@ -13,10 +13,10 @@ metadata:
   version: "0.2.0"
 ---
 
-Run a Vital engagement for: **$ARGUMENTS**
+Run a Vital engagement for: **$ARGUMENTS** (in Codex, use the request accompanying the skill invocation)
 
 Use the `vital-lead` agent as the managing partner. If that agent is not
-available (the skills were installed without the Vital plugin), act as the
+available (including in Codex), act as the
 managing partner yourself using the `vital-playbook` skill, and run each phase
 with the skill that owns it instead of delegating to an agent. Either way:
 
@@ -32,12 +32,12 @@ with the skill that owns it instead of delegating to an agent. Either way:
    any work starts. Include measurement before launch, and only the specialists
    the motion actually needs — a self-serve small-business launch does not need a
    sales playbook or a partner program.
-4. **Delegate phase by phase** to the specialists, briefing each one properly.
+4. **Run each phase** with its owning skill. When the specialist agent is available, brief it with the relevant workspace files.
 5. **Synthesize** into one launch plan with timeline, owners, and next actions,
    saved to `.vital/` with the index updated.
 
 Vital launches; the client builds. If the request is really to build, fix, or
-ship the product, say so and redirect it — offer the `/vital:readiness` advisory
+ship the product, say so and redirect it — offer the Vital `readiness` advisory
 pass instead.
 
 End with the single concrete next step and who owns it.

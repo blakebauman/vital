@@ -9,6 +9,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Help the client clear the process gates that stall enterprise deals — procurement, security review, and formal RFPs. These are not marketing; they are trust-and-compliance documents that must be accurate. Use for enterprise and upper mid-market motions — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`.
 
 > **Accuracy is non-negotiable.** Never state a certification, control, or capability the client does not actually have. Overstating on a security questionnaire is a broken deal (or worse) later. Where the client lacks something, say so and frame the roadmap or compensating control honestly. When a claim is unverified, flag it for the client to confirm — and consider routing technical claims through the `engineering` agent for a credibility check.

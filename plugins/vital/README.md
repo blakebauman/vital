@@ -15,9 +15,18 @@ In Claude Code:
 /plugin install vital@vital
 ```
 
-On claude.ai, in the desktop app, or in Cowork: **Customize → Plugins → Add → Add marketplace**, enter `blakebauman/vital`, then add **Vital GTM Agency**. Cowork and Claude Code load everything; claude.ai chat loads the skills and entry points (agents and the hook are Cowork/Claude Code only).
+In Codex CLI, install from the same marketplace and start a new session in your client project.
 
-Prefer to vendor the files, or using a different agent? The 25 skills are the portable `SKILL.md` format and work in Cursor, Codex CLI, Gemini CLI and others — copy `skills/*` into that tool's skills directory. Full per-tool instructions, team-wide pinning, and what does and doesn't travel: **[docs/install.md](https://github.com/blakebauman/vital/blob/main/docs/install.md)**.
+```sh
+codex plugin marketplace add blakebauman/vital
+codex plugin add vital@vital
+```
+
+Use `$vital:launch` to start an engagement, `$vital:status` to inspect it, or `$vital:readiness` for an advisory engineering review.
+
+On claude.ai, in the desktop app, or in Cowork: **Customize → Plugins → Add → Add marketplace**, enter `blakebauman/vital`, then add **Vital GTM Agency**. Cowork and Claude Code load everything; claude.ai chat loads the skills and entry points.
+
+Prefer to vendor the files, or using a different agent? The 25 skills are the portable `SKILL.md` format and work in Cursor, Gemini CLI and others — copy `skills/*` into that tool's skills directory. Full per-tool instructions, team-wide pinning, and what does and doesn't travel: **[docs/install.md](https://github.com/blakebauman/vital/blob/main/docs/install.md)**.
 
 ## The team
 
