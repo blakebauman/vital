@@ -17,7 +17,7 @@ In Claude Code:
 
 On claude.ai, in the desktop app, or in Cowork: **Customize → Plugins → Add → Add marketplace**, enter `blakebauman/vital`, then add **Vital GTM Agency**. Cowork and Claude Code load everything; claude.ai chat loads the skills and entry points (agents and the hook are Cowork/Claude Code only).
 
-Prefer to vendor the files, or using a different agent? The 25 skills are the portable `SKILL.md` format and work in Cursor, Codex CLI, Gemini CLI and others — copy `skills/*` into that tool's skills directory. Full per-tool instructions, team-wide pinning, and what does and doesn't travel: **[docs/install.md](https://github.com/blakebauman/vital/blob/main/docs/install.md)**.
+Prefer to vendor the files, or using a different agent? The 29 skills are the portable `SKILL.md` format and work in Cursor, Codex CLI, Gemini CLI and others — copy `skills/*` into that tool's skills directory. Full per-tool instructions, team-wide pinning, and what does and doesn't travel: **[docs/install.md](https://github.com/blakebauman/vital/blob/main/docs/install.md)**.
 
 ## The team
 
@@ -29,7 +29,7 @@ Prefer to vendor the files, or using a different agent? The 25 skills are the po
 | `sales` | Sales playbook, discovery, battlecards, objection handling, pipeline stages, ABM, RFPs and security questionnaires. |
 | `partnerships` | Integrations, marketplaces, resellers, agencies/SIs, co-marketing, referral — starting with whether to partner at all. |
 | `brand` | Naming, messaging architecture, voice and tone. |
-| `design` | Art direction and launch creative, built for Adobe Express and the Adobe suite. |
+| `design` | Art direction and launch creative, built for Adobe Express and the Adobe suite, plus site design from identity to approved prototype. |
 | `marketing` | Content engine, campaigns, SEO, email, social, growth loops. |
 | `community` | Communities, open source and DevRel, and customer proof — case studies, references, reviews, expansion. |
 | `pr-comms` | Press strategy, releases, media lists, pitches, launch-platform comms, analyst relations. |
@@ -48,6 +48,10 @@ Prefer to vendor the files, or using a different agent? The 25 skills are the po
 | `launch-plan` | Launch timeline, asset checklist, channel plan, contingencies. |
 | `brand-messaging` | Value proposition, messaging hierarchy, voice, naming. |
 | `design-brief` | Art direction and build-ready creative specs for Adobe Express. |
+| `brand-identity` | The visual identity as one sourced record, a palette choice, and a brand board. |
+| `page-briefs` | Each page's job, messages, and final copy, plus a site map of shared sections. |
+| `wireframes` | Grey, annotated page structure to settle order before visual design. |
+| `prototypes` | Branded HTML page variants, reviewed and iterated until you approve. |
 | `content-engine` | Content strategy, calendar, campaigns, SEO, email, growth loops. |
 | `press-kit` | Angle, media list, press release, pitches, launch-platform copy, Show HN. |
 | `abm-playbook` | *(Enterprise)* Named-account targeting, buying-committee maps, orchestrated plays. |
@@ -90,7 +94,7 @@ Positioning is the source of truth — set once by strategy, everything else lad
 
 ## Built to Claude Code spec
 
-Agents and skills use the documented [subagent](https://code.claude.com/docs/en/sub-agents) and [skill](https://code.claude.com/docs/en/skills) frontmatter. Each agent declares a valid `color` (blue, cyan, green, purple, pink, orange, yellow, red — colors repeat across the 13 agents), a `model` (`inherit`, so the team runs at your session's model tier), `skills` (each specialist preloads the skills it owns, so it starts with its playbook already in context), and `tools` where access should be restricted (the engineering advisor has no Edit or Bash: it reads, researches, and writes only its review file). The research skills (`competitive-teardown`, `analyst-relations`, `press-kit`) pre-approve `WebSearch`/`WebFetch` via `allowed-tools`, and the production skills (`design-brief`) pre-approve `Read`/`Write`, so those turns don't stop for permission prompts.
+Agents and skills use the documented [subagent](https://code.claude.com/docs/en/sub-agents) and [skill](https://code.claude.com/docs/en/skills) frontmatter. Each agent declares a valid `color` (blue, cyan, green, purple, pink, orange, yellow, red — colors repeat across the 13 agents), a `model` (`inherit`, so the team runs at your session's model tier), `skills` (each specialist preloads the skills it owns, so it starts with its playbook already in context), and `tools` where access should be restricted (the engineering advisor has no Edit or Bash: it reads, researches, and writes only its review file). The research skills (`competitive-teardown`, `analyst-relations`, `press-kit`) pre-approve `WebSearch`/`WebFetch` via `allowed-tools`, and the production skills (`design-brief`, `page-briefs`, `wireframes`, `prototypes`) pre-approve `Read`/`Write` (`brand-identity` adds `WebFetch` to read your site), so those turns don't stop for permission prompts.
 
 ## Setup
 

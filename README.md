@@ -1,6 +1,6 @@
 # Vital
 
-An AI go-to-market agency for Claude Code, Cowork, and claude.ai — a lead orchestrator and 12 specialist agents (strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, engineering advisory, capital) with 25 skills from company formation through launch. You build the product; Vital takes it to market.
+An AI go-to-market agency for Claude Code, Cowork, and claude.ai — a lead orchestrator and 12 specialist agents (strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, engineering advisory, capital) with 29 skills from company formation through launch. You build the product; Vital takes it to market.
 
 **The plugin and its full documentation live in [`plugins/vital/`](plugins/vital/README.md).**
 

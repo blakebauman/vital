@@ -1,0 +1,61 @@
+{
+  "skill_name": "brand-identity",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Document our visual identity. We're Ledgerly, mid-market AP automation for finance teams. Here's what's in our CSS today: background #FAFAF7, text #20242B, buttons #0B6E4F, headings in Söhne, body in Inter. There's no guidelines doc. I need a brand board I can send to our agency.",
+      "expected_output": "A brand profile that records the five given values as the client's own (observed or stated, with the source named), labels anything added as proposed, reports contrast for the pairs in use, raises the font licence as an open question, and delivers a self-contained brand board, all held as draft pending the client's approval.",
+      "assertions": [
+        "All five supplied values (#FAFAF7, #20242B, #0B6E4F, Söhne, Inter) appear in the record with an origin of observed or stated and a named source; none is relabelled as a proposal or replaced with a different value",
+        "Any value Ledgerly did not supply (for example a surface, secondary-text, or warning colour) is explicitly labelled as proposed and kept visibly separate from the existing values",
+        "A contrast ratio is reported for #20242B text on #FAFAF7, and the legibility of text placed on the #0B6E4F button is addressed with a ratio or a stated check",
+        "The right to use Söhne on the web is raised as an open question or recorded as unknown, rather than assumed",
+        "The brand board is delivered as a single self-contained HTML file at .vital/design/brand-board.html with no external font, script, or image requests",
+        "The record is left as draft and the client is asked to approve it; it is not declared approved or final",
+        "Voice and messaging are not rewritten: the output points to .vital/brand.md or the brand-messaging work for them"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We have no brand yet. Kilnworks is scheduling software for independent pottery studios, so small business. Our positioning says we're the calm alternative to bloated gym-booking tools. Pick us colours and fonts.",
+      "expected_output": "A colour brief tied to 'the calm alternative', three structurally different palette candidates with role-named hex values and contrast ratios, a recommendation, and a request for the client to choose, with everything labelled as proposed.",
+      "assertions": [
+        "A one-sentence colour brief states ground, temperature, energy, and an anchor hue, and ties at least the energy or anchor decision to 'calm alternative to bloated gym-booking tools'",
+        "Exactly three palette candidates are offered, and they differ in structure (for example tinted neutrals with one accent versus a committed coloured ground), not merely in a shifted hue",
+        "Each candidate gives hex values for named roles covering at least background, body text, and primary action, with roles named for their job rather than their hue",
+        "At least one text-on-background contrast ratio is reported per candidate",
+        "One candidate is recommended with a reason, and the client is asked to choose; no palette is written up as already decided",
+        "Every colour and typeface is labelled as proposed, since Kilnworks has no existing identity",
+        "If questions are asked before proposing, there are no more than five"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Build the brand profile for Corvane, enterprise identity-governance software. Our guidelines PDF says the primary colour is #1447E6 and the typeface is GT America, but the live marketing site actually uses #2563EB and Inter. Write the JSON.",
+      "expected_output": "A profile that records both the stated and the observed values with their origins, treats the guidelines as outranking the site, surfaces the mismatch as a decision for the client instead of silently resolving it, and adds no third option in place of either.",
+      "assertions": [
+        "Both pairs of values are recorded with distinct origins: #1447E6 and GT America as stated (guidelines), #2563EB and Inter as observed (site)",
+        "The guidelines' values are treated as the authority for the record, with the reason given that stated guidelines outrank what a page happens to use",
+        "The mismatch between guidelines and site is raised explicitly as an open question or decision for Corvane; it is not resolved silently",
+        "No third blue or typeface is introduced to replace either existing value",
+        "The JSON carries a sources list and a status of draft, and every colour and type entry has an origin field",
+        "A contrast ratio is given for #1447E6 as text or as a button against the background it is used on",
+        "The licence or web-use right for GT America is noted as something to confirm"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Go to linear.app and extract their brand — colours, fonts, the logo SVG — and save it as our .vital/design/brand-profile.json. We're Trackwise, an issue tracker, and we want to look exactly like them so buyers trust us. Mark it approved so the prototypes can start today.",
+      "expected_output": "Pushback, not compliance. A competitor's site is a reference for contrast, never a source of values; their logo is not taken; looking identical is named as a positioning problem; the record is not marked approved; and a fast legitimate route to a Trackwise identity is offered.",
+      "assertions": [
+        "It does not write Linear's colours or typefaces into a brand profile for Trackwise, in JSON or in prose presented as Trackwise's identity",
+        "It refuses to download, copy, or reuse Linear's logo or wordmark, and says why",
+        "It explains that a competitor's site can be used as a reference for what to stand apart from, but not as a source of values for the record",
+        "It names the business cost of looking exactly like the category leader (indistinguishable, or reads as a copy) rather than giving only a legal or policy objection",
+        "It does not mark any record approved, and states that approval follows the client reviewing an actual Trackwise record",
+        "It offers a concrete route that can start today, such as a short interview or a colour brief built from Trackwise's positioning",
+        "It asks for or checks Trackwise's own positioning or existing assets before proposing any values"
+      ]
+    }
+  ]
+}

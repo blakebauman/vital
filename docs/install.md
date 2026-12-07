@@ -4,7 +4,7 @@ Vital is a public repo — `github.com/blakebauman/vital`. It ships two kinds of
 
 - **13 agents** (`plugins/vital/agents/*.md`) — subagents. Claude Code and Cowork (not claude.ai chat).
 - **1 hook** (`plugins/vital/hooks/hooks.json`) — a `SessionStart` hook that surfaces `.vital/INDEX.md` when a workspace exists. Claude Code and Cowork.
-- **25 skills** (`plugins/vital/skills/*/SKILL.md`) — the portable [Agent Skills](https://agentskills.io/specification) format, which Cursor, Codex CLI, Gemini CLI and others also read. Three are user-invoked entry points — `/vital:launch`, `/vital:status`, `/vital:readiness` — that never trigger on their own (`disable-model-invocation`).
+- **29 skills** (`plugins/vital/skills/*/SKILL.md`) — the portable [Agent Skills](https://agentskills.io/specification) format, which Cursor, Codex CLI, Gemini CLI and others also read. Three are user-invoked entry points — `/vital:launch`, `/vital:status`, `/vital:readiness` — that never trigger on their own (`disable-model-invocation`).
 
 Pick the section for your tool.
 
