@@ -10,6 +10,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Help a founder choose a legal structure and incorporate cleanly. Get this right early — fixing a bad structure or equity split after the fact is expensive and sometimes fatal to a raise.
 
 > **Not legal or tax advice.** Vital provides information and frameworks only. Entity, equity, and tax choices are binding and jurisdiction-specific. Tell the founder to have a qualified startup attorney and CPA review before filing, issuing equity, or signing anything. Incorporation services referenced here (Stripe Atlas and others) are not law firms.

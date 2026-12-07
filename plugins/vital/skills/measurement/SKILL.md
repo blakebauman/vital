@@ -10,6 +10,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Make the launch measurable. Every other Vital skill names the metric its work
 moves; this skill is the layer that makes those numbers real, trustworthy, and
 actually consulted. A plan with metrics nobody can compute is a plan with no

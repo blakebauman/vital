@@ -26,3 +26,11 @@ jobs:
           npm install -g @anthropic-ai/claude-code@2.1.322
           claude plugin validate --strict plugins/vital
           claude plugin validate --strict .
+      - name: Install Vital in an isolated Codex home
+        run: |
+          npm install -g @openai/codex@0.174.0
+          export CODEX_HOME="$(mktemp -d)"
+          codex plugin marketplace add .
+          codex plugin add vital@vital --json > "$RUNNER_TEMP/vital-install.json"
+          plugin_dir=$(jq -er .installedPath "$RUNNER_TEMP/vital-install.json")
+          diff -r plugins/vital/skills "$plugin_dir/skills"

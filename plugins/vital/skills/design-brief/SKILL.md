@@ -10,6 +10,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Set a visual direction, then produce concrete, buildable creative for the launch. Pull the message and voice from brand's work. The client has Adobe Express and the wider Adobe suite, so every deliverable must be reproducible in those tools — a spec the client cannot rebuild is a failed deliverable.
 
 **Design-quality layer (impeccable).** Use the impeccable design system as the craft layer for every asset — see `${CLAUDE_PLUGIN_ROOT}/skills/design-brief/references/impeccable.md`. Set direction with its dimensions (register, expressive axis, tone, density, distinctiveness, audience, constraints), and run its anti-slop checklist on everything so nothing looks generically AI-generated (no default Inter/system display faces, no cyan/purple gradients, no glassmorphism hero, tint neutrals, restrained motion). When the impeccable skill/plugin is installed in the client's project, defer execution to its commands (`/impeccable init | shape | craft | critique | audit | polish | typeset | colorize | layout`) and its detector (`npx impeccable detect`). When it is not installed, apply the same principles by hand. Impeccable is a companion, not a Vital dependency; for a full existing-site redesign, hand off to impeccable's own domain rather than doing site migration inside Vital.

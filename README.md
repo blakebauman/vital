@@ -1,17 +1,28 @@
 # Vital
 
-An AI go-to-market agency for Claude Code, Cowork, and claude.ai — a lead orchestrator and 12 specialist agents (strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, engineering advisory, capital) with 29 skills from company formation through launch. You build the product; Vital takes it to market.
+An AI go-to-market agency for Codex, Claude Code, Cowork, and claude.ai — a lead orchestrator and 12 specialist agents (strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, engineering advisory, capital) with 29 skills from company formation through launch. You build the product; Vital takes it to market.
 
 **The plugin and its full documentation live in [`plugins/vital/`](plugins/vital/README.md).**
 
 ## Install
+
+In Claude Code:
 
 ```
 /plugin marketplace add blakebauman/vital
 /plugin install vital@vital
 ```
 
-On claude.ai or in Cowork: **Customize → Plugins → Add → Add marketplace** → `blakebauman/vital`. Other agents (Cursor, Codex CLI, Gemini CLI) and manual installs: [docs/install.md](docs/install.md).
+In Codex CLI, install from the same marketplace and start a new session in your client project.
+
+```sh
+codex plugin marketplace add blakebauman/vital
+codex plugin add vital@vital
+```
+
+Use `$vital:launch` to start an engagement, `$vital:status` to inspect it, or `$vital:readiness` for an advisory engineering review.
+
+On claude.ai or in Cowork: **Customize → Plugins → Add → Add marketplace** → `blakebauman/vital`. Other agents (Cursor, Gemini CLI) and manual installs: [docs/install.md](docs/install.md).
 
 ## Repository layout
 

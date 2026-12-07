@@ -10,6 +10,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Equip the people who sell. GTM decides the motion, ABM picks the accounts, and
 `rfp-response` clears the procurement gates — this skill produces what happens in
 the conversation itself: what the seller asks, what they show, what they say when

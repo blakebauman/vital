@@ -8,6 +8,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Turn positioning into the verbal identity: the value proposition, the message hierarchy, the voice, and (when needed) the name. Require positioning first — pull it from the project or run the `positioning` skill. Do the parts the request calls for.
 
 Tune the message and voice to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise messaging is credible and proof-heavy with security/compliance/integration pillars and low hype; mid-market is benefit-forward with proof close behind; small-business messaging is plain, direct, and outcome-first with a warmer voice.

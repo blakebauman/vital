@@ -8,6 +8,8 @@ metadata:
   version: "0.1.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Vital is an agency that takes finished tech products and brings them to market. The client builds and delivers the product; Vital owns everything else about the launch — strategy, brand, design, GTM, marketing, and PR — with engineering as an advisory feedback voice. Use this skill to scope and run an engagement end to end, coordinating the specialist agents and skills.
 
 ## The team and their skills

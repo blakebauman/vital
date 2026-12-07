@@ -1,6 +1,6 @@
 # Contributing to Vital
 
-Vital is a Claude Code / Cowork plugin: a team of agents and a set of skills for an AI agency that takes finished tech products to market. This guide covers how the repo is laid out, the rules every change must follow, and how to build and validate locally.
+Vital is a plugin for Claude Code, Cowork, and Codex: a team of agents and a set of skills for an AI agency that takes finished tech products to market. This guide covers how the repo is laid out, the rules every change must follow, and how to build and validate locally.
 
 ## Repository layout
 
@@ -22,7 +22,7 @@ docs/                                          # install + eval guides
 
 Paths in the rules below are relative to `plugins/vital/`.
 
-The repo root **is** the plugin, so it can be installed directly from the GitHub URL.
+Claude Code and Codex both resolve the root marketplace entry to `plugins/vital/`.
 
 ## The rules (enforced by `scripts/validate.py` and CI)
 
@@ -49,7 +49,7 @@ These come from Claude Code's plugin spec and from install failures we have alre
 - Add `allowed-tools` (e.g. `WebSearch, WebFetch, Read, Write`) for skills that do web research or produce files, so those turns don't stop for permission prompts. Only real tool names pass validation.
 - Keep `SKILL.md` lean; move long reference material to `references/`.
 - Follow the [Agent Skills spec](https://agentskills.io/specification): `name` lowercase kebab-case, max 64 chars, matching the directory; optional `compatibility` (max 500 chars) when a skill depends on Vital's agents or a host feature.
-- **Entry points are skills, not commands.** `/vital:launch`, `/vital:status`, and `/vital:readiness` are `skills/launch`, `skills/status`, and `skills/readiness` with `disable-model-invocation: true`, so they run only when the user types them. Each names the agent it runs through *and* an inline fallback for hosts without Vital's agents. Do not add a `commands/` directory — it is the legacy format.
+- **Entry points are skills, not commands.** `/vital:launch`, `/vital:status`, and `/vital:readiness` are `skills/launch`, `skills/status`, and `skills/readiness` with `disable-model-invocation: true`, so they run only when the user types them. Each names the agent it runs through *and* an inline fallback for hosts without Vital's agents. Keep `policy.allow_implicit_invocation: false` in each entry point’s `agents/openai.yaml` for Codex. Do not add a `commands/` directory — it is the legacy format.
 - Every skill needs `evals/evals.json` with ids 1–3 (happy path) and 4 (adversarial); the validator enforces it. Fixture files go under `evals/files/` (a `.vital/` fixture there is un-ignored in `.gitignore`).
 - **Reference paths must be `${CLAUDE_PLUGIN_ROOT}`-prefixed.** Write `${CLAUDE_PLUGIN_ROOT}/skills/<skill>/references/<file>.md`, never a bare `references/<file>.md` — the harness expands the variable at load time, but a bare relative path is resolved against the user's working directory and silently fails once the plugin is installed. The validator enforces the prefix and checks the target exists.
 - **Degrade gracefully across hosts.** `pptx`, `xlsx`, `dataviz`, and `my-writing-style` are not present in every host. Reference them only with a stated fallback ("...via the `xlsx` skill when available, a markdown table otherwise"), and add any new external dependency to `EXTERNAL_SKILLS` in `scripts/validate.py`.
