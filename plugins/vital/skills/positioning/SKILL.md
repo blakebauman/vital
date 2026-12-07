@@ -16,14 +16,16 @@ Develop sharp, honest positioning that every other launch discipline will build 
 
 ## 1. Intake
 
-Establish, asking only what you cannot infer from context or prior work:
+Establish these four points, from the client's message, the workspace, and prior work:
 
 - What the product does, concretely, in one sentence.
 - Who it is for and what problem it solves for them.
 - What those people use today instead (including "do nothing").
 - Any traction, feedback, or usage signals that already exist.
 
-When the `brainstorming` skill from the superpowers plugin is available and the client needs to be drawn out on these, use it to run the conversation, and stop when the four points are established: the result goes into `.vital/positioning.md`, not into that plugin's own design document or implementation plan. When it is not available, ask the questions yourself and tell the client that is what you did.
+Draft first. When a point is missing, infer it, write the assumption into the document where the client will see it, and deliver the full positioning for them to correct. A founder who is "not sure who it's for" is asking you to commit to an answer, not to be asked the question back. Hold the deliverable for an interview only when the client asks to talk it through, or when you cannot tell what the product does.
+
+For that interview, use the `brainstorming` skill from the superpowers plugin when it is available, and take only its questioning. Its approval gate, design document, and implementation plan do not apply here: once the four points are established, carry on with the sections below and write `.vital/positioning.md`. When it is not available, ask the questions yourself, only the ones still open.
 
 Tailor depth and framing to the **client's segment** (enterprise / mid-market / small business) — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. For enterprise, separate the user, economic buyer, and champion and map the buying committee; for mid-market, center a primary buyer who is also a heavy user, mapping the small committee (2–3) around them when they can block; for small business, nail one persona and one job.
 
