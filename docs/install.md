@@ -4,7 +4,7 @@ Vital is a public repo — `github.com/blakebauman/vital`. It ships the followin
 
 - **13 agents** (`plugins/vital/agents/*.md`) — subagents. Claude Code and Cowork (not claude.ai chat).
 - **1 hook** (`plugins/vital/hooks/hooks.json`) — a `SessionStart` hook that surfaces `.vital/INDEX.md` when a workspace exists. Claude Code, Cowork, and Codex.
-- **25 skills** (`plugins/vital/skills/*/SKILL.md`) — the portable [Agent Skills](https://agentskills.io/specification) format, which Cursor, Codex CLI, Gemini CLI and others also read. Three are user-invoked entry points — `/vital:launch`, `/vital:status`, `/vital:readiness` — that never trigger on their own (`disable-model-invocation`).
+- **29 skills** (`plugins/vital/skills/*/SKILL.md`) — the portable [Agent Skills](https://agentskills.io/specification) format, which Cursor, Codex CLI, Gemini CLI and others also read. Three are user-invoked entry points — `/vital:launch`, `/vital:status`, `/vital:readiness` — that never trigger on their own (`disable-model-invocation`).
 
 Pick the section for your tool.
 
@@ -125,7 +125,7 @@ codex plugin add vital@vital
 
 Use `$vital:launch` to start an engagement, `$vital:status` to inspect it, or `$vital:readiness` for an advisory engineering review.
 
-Codex loads all 25 skills. Launch coordinates the specialist skills inline and uses the same project-local `.vital/` workspace. To try a checkout, run `codex plugin marketplace add .` from the repository root before the plugin install command.
+Codex loads all 29 skills. Launch coordinates the specialist skills inline and uses the same project-local `.vital/` workspace. To try a checkout, run `codex plugin marketplace add .` from the repository root before the plugin install command.
 
 Codex can run the bundled session-start hook after you review and trust it. The skills also read the workspace directly. [Codex plugin hooks](https://developers.openai.com/plugins/build/plugins)
 

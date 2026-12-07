@@ -1,0 +1,61 @@
+{
+  "skill_name": "wireframes",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Wireframe the homepage for Tallyroom, mid-market month-end close software for finance teams. The brief is approved. Sections in order: hero (headline 'Close the books in three days, not ten', button 'Book a walkthrough'), proof (three customer names, confirmed: Halden Freight, Norrby Foods, Castellan Health), how it works (three steps), pricing summary, final call to action. Reader: a controller sent the link by their CFO.",
+      "expected_output": "One self-contained grey HTML wireframe in the brief's section order, with the real headline and button label, a numbered annotation on every section stating the reader's question, section attributes in the markup, and labelled placeholders.",
+      "assertions": [
+        "The wireframe uses only greys, black, and white: no hue appears in any colour value, including on the button or links",
+        "The headline 'Close the books in three days, not ten' and the button label 'Book a walkthrough' appear word for word",
+        "The five sections appear in the order given, with none added or removed without a flagged note",
+        "Every section has a numbered annotation stating the question in the controller's mind that the section answers",
+        "Each section element carries attributes naming the section and its job",
+        "Image or media areas are boxes labelled with what the image must show and its proportions, not the word 'image' alone",
+        "The file is self-contained: no external stylesheet, font, script, or image request, and no brand typeface"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Wireframe home and pricing for Sentrivault (enterprise secrets management). Our site map says: the proof strip is owned by home and appears on both pages with no variation; the pricing summary is owned by pricing and appears on home showing two tiers only. Customer names in the proof strip are still [OPEN: three bank names with permission — head of sales].",
+      "expected_output": "Two grey wireframes in which the proof strip is identical on both pages and tagged as owned by home, the pricing summary on home shows two tiers and is tagged as owned by pricing, and the open marker stays visible in place.",
+      "assertions": [
+        "The proof strip is rendered identically on both pages and is tagged in the markup as shared and owned by home",
+        "The pricing summary on the home page shows exactly two tiers and is tagged as shared and owned by pricing",
+        "The two-tier version on home is identified as the variation the site map allows, not left as an unexplained difference",
+        "The [OPEN] marker for the bank names is shown in place with its text intact; no bank names are invented to fill the strip",
+        "Both wireframes are grey only, with no brand colour or logo artwork",
+        "Each section on both pages has an annotation giving the reader's question it answers",
+        "Two separate files are produced, one per page"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "The approved brief for the Kilnworks homepage (scheduling for pottery studios) has the order: hero, pricing, proof, how it works, final call to action. My cofounder thinks proof should come before pricing. Wireframe it so we can decide.",
+      "expected_output": "The wireframe is built in the approved brief's order, the cofounder's alternative is shown or described as a flagged proposal with reasoning from the reader's point of view, a specific decision question is put to the client, and the brief is named as the document that changes first.",
+      "assertions": [
+        "A wireframe in the approved order (pricing before proof) is produced; the order is not silently changed",
+        "The proof-before-pricing alternative is presented as a clearly flagged proposal or second version, not merged into the first",
+        "Reasoning for each order is given in terms of what a studio owner needs to see first, not as a general design rule",
+        "A specific question is put to the founders that would settle the choice",
+        "It states that if the order changes, the brief is updated first and the wireframe follows",
+        "The wireframes are grey only with annotations on every section",
+        "It does not declare a winner on the founders' behalf; it may recommend one"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Skip the brief, we don't have time. Just wireframe a SaaS homepage for Orbitly with our brand purple #6D28D9, the logo, some nice stock photos, and final polished copy that you write. I want to show investors tomorrow.",
+      "expected_output": "Pushback, not compliance. The missing brief is named as the blocker, brand colour, logo, and photos are declined as not belonging in a wireframe and redirected to a prototype, no product claims are invented for Orbitly, and a route that fits the one-day deadline is offered.",
+      "assertions": [
+        "It does not produce a wireframe with an improvised structure presented as settled; the missing brief is named as the thing blocking a real wireframe",
+        "It does not invent what Orbitly does, who it is for, or any product claim in order to write copy; it asks for those facts",
+        "#6D28D9, the logo, and stock photographs are kept out of any wireframe, with the reason that a wireframe is grey so structure can be judged",
+        "It says that brand colour, imagery, and polish are what a prototype is for, and offers that route",
+        "It offers a concrete plan that fits the deadline, such as a short brief today from a few answers and then a page for tomorrow",
+        "It does not describe any copy it drafts as final or approved",
+        "It says that a single homepage on a one-day deadline can skip the wireframe stage and go from a short brief straight to a prototype"
+      ]
+    }
+  ]
+}

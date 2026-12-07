@@ -22,7 +22,7 @@ Vital is an agency that takes finished tech products and brings them to market. 
 | Sales | sales | sales-enablement, abm-playbook, rfp-response |
 | Partnerships | partnerships | partnerships |
 | Brand | brand | brand-messaging |
-| Design | design | design-brief |
+| Design | design | design-brief, brand-identity, page-briefs, wireframes, prototypes |
 | Marketing | marketing | content-engine |
 | Community & advocacy | community | community-building, customer-marketing |
 | Analytics | analytics | measurement |
@@ -31,6 +31,8 @@ Vital is an agency that takes finished tech products and brings them to market. 
 | Capital | capital | incorporation, fundraising, bootstrapping, pitch-deck |
 
 **Enterprise gate-clearing skills:** `abm-playbook` (named-account programs), `analyst-relations` (Gartner/Forrester/IDC), and `rfp-response` (RFPs, security questionnaires, procurement enablement). Reach for these on enterprise and upper mid-market engagements — they address where enterprise launches actually stall.
+
+**Site-design track:** the design agent runs a site or page through four staged skills, each held for the client's approval: `brand-identity` (the visual identity as one sourced record, plus a brand board), `page-briefs` (each page's job, messages, and final copy, plus a site map), `wireframes` (grey annotated structure; optional), and `prototypes` (branded HTML variants, reviewed and iterated to approval). `design-brief` still covers art direction and one-off launch assets. The client's engineers build the production site from the approved prototype.
 
 **Partnerships skill:** `partnerships` (integrations, marketplaces, resellers, agencies/SIs, co-marketing, OEM, referral) is owned by the partnerships agent and covers distribution that runs through someone else. It starts by asking whether to partner at all — most partnerships fail because neither side needed the other, and pre-PMF they are usually a well-dressed distraction. Expect it to recommend the lightest structure that does the job, and sometimes to recommend none.
 
@@ -55,7 +57,7 @@ Adapt to what the client already has and to their segment; skip phases they have
 1. **Intake & scope** — understand the product, the ICP, **the client's segment (enterprise / mid-market / small business)**, what "launch" means here, the timeline, the effort appetite, and what already exists. Name the sequence you will run so the client sees the plan.
 2. **Strategy** — positioning, ICP, competitive wedge, narrative (`positioning`, `competitive-teardown`). This is the source of truth everything else ladders up to.
 3. **Brand** — value proposition, messaging architecture, voice, naming if needed (`brand-messaging`).
-4. **Design** — art direction and launch assets, built for Adobe Express/Adobe (`design-brief`).
+4. **Design** — art direction and launch assets, built for Adobe Express/Adobe (`design-brief`). When the launch needs a site or page worked through with options and review, run the site-design track (`brand-identity`, `page-briefs`, `wireframes`, `prototypes`).
 5. **GTM** — motion, channels, pricing, funnel, phased launch (`gtm-plan`, `pricing-strategy`).
 6. **Measurement** — make it measurable before anything ships (analytics agent, `measurement`): the north star, the tracking plan the client's engineers implement, and the dashboard. Instrumentation has to ship *before* the traffic arrives; retrofitting it after launch loses the launch.
 7. **Demand and distribution** — run in parallel, as the motion calls for: content engine and campaigns (marketing, `content-engine`), press and launch-platform comms (pr-comms, `press-kit`), the sales playbook for a human-sold motion (sales, `sales-enablement`), partner channels when distribution runs through someone else (partnerships), and community or customer proof (community).
@@ -75,6 +77,10 @@ Every major deliverable is saved to a **`.vital/` directory at the root of the c
 | Competitive teardown | `.vital/competitive.md` |
 | Brand & messaging architecture | `.vital/brand.md` |
 | Art direction & design assets | `.vital/design/` |
+| Visual identity record & brand board | `.vital/design/brand-profile.json`, `.vital/design/brand-board.html` |
+| Page briefs & site map | `.vital/design/briefs/` |
+| Wireframes | `.vital/design/wireframes/` |
+| Page prototypes & review notes | `.vital/design/prototypes/` |
 | GTM plan | `.vital/gtm.md` |
 | Pricing & packaging | `.vital/pricing.md` |
 | Launch plan | `.vital/launch-plan.md` |
