@@ -23,6 +23,8 @@ Establish, asking only what you cannot infer from context or prior work:
 - What those people use today instead (including "do nothing").
 - Any traction, feedback, or usage signals that already exist.
 
+When the `brainstorming` skill from the superpowers plugin is available and the client needs to be drawn out on these, use it to run the conversation, and stop when the four points are established: the result goes into `.vital/positioning.md`, not into that plugin's own design document or implementation plan. When it is not available, ask the questions yourself and tell the client that is what you did.
+
 Tailor depth and framing to the **client's segment** (enterprise / mid-market / small business) — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. For enterprise, separate the user, economic buyer, and champion and map the buying committee; for mid-market, center a primary buyer who is also a heavy user, mapping the small committee (2–3) around them when they can block; for small business, nail one persona and one job.
 
 ## 2. ICP definition
