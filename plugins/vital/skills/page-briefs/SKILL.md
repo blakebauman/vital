@@ -23,9 +23,11 @@ Match depth to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vi
 
 ## 1. Agree the page list
 
-Start from what a visitor needs to do, not from the pages a site usually has. For each proposed page, state the one job it does that no other page does. A page with no distinct job is a section of another page. Confirm the list with the client before writing briefs, and keep a first release small: the pages the launch cannot go out without.
+Start from what a visitor needs to do, not from the pages a site usually has. For each proposed page, state the one job it does that no other page does. A page with no distinct job is a section of another page. Keep a first release small: the pages the launch cannot go out without.
 
-When the `brainstorming` skill from the superpowers plugin is available, use it to run this conversation, and stop when the questions are answered: the result goes into the briefs and their approval step, not into that plugin's own design document or implementation plan. When it is not available, work through the page list with the client yourself as described here and tell the client that is what you did.
+When the client has handed you a page list and asked for briefs, do not hold the work for a conversation. Give your proposed list with the reason for each page you folded or deferred, write the brief for the page that carries the launch as a draft against that list, and ask the client to confirm the list before you write the rest.
+
+When the client wants to work the list out together, use the `brainstorming` skill from the superpowers plugin for that conversation when it is available, and take only its questioning. Its approval gate, design document, and implementation plan do not apply here: once the list is agreed, carry on to the briefs. When it is not available, work through the list with the client yourself as described here.
 
 ## 2. Write each brief
 
