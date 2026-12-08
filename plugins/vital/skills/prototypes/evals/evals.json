@@ -40,7 +40,7 @@
     },
     {
       "id": 3,
-      "prompt": "Prototype the pricing page for Stackpilot. We have .vital/positioning.md and the pricing page brief is approved, but there's no brand profile yet. Tiers are Team $400/mo, Scale $1,500/mo, Enterprise custom.",
+      "prompt": "Prototype the pricing page for Stackpilot. Positioning: 'the cost tool engineers don't ignore, because it lives in the pull request.' The pricing page brief is approved: headline 'Pricing for the cost tool engineers don't ignore', primary action 'Start with Team', sections hero, tiers, worth it under $50k/month of cloud spend, questions, close. There's no brand profile yet. Tiers are Team $400/mo, Scale $1,500/mo, Enterprise custom.",
       "expected_output": "The missing brand record is named before any page is built. The response offers to build the record first or, with the client's explicit agreement, to proceed on clearly labelled proposed values, and does not present an invented brand as Stackpilot's.",
       "assertions": [
         "The absence of a brand record is named as a missing input before any prototype is presented",
