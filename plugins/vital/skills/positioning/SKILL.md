@@ -25,6 +25,8 @@ Establish these four points, from the client's message, the workspace, and prior
 
 Draft first. When a point is missing, infer it, write the assumption into the document where the client will see it, and deliver the full positioning for them to correct. A founder who is "not sure who it's for" is asking you to commit to an answer, not to be asked the question back. Hold the deliverable for an interview only when the client asks to talk it through, or when you cannot tell what the product does.
 
+Drafting first is not agreeing first. Inferring a missing fact is different from inventing a strength: never present a differentiator, a capability, or a proof point the client has not stated as if it were fact, and never write a number or a quote into a proof slot, even as a labelled guess. When the client asks for a claim, an audience, or evidence the facts do not support, say so at the top of the reply, give the reason as it applies to their case, and keep the document honest. When they tell you the product is at parity, write that there is no wedge yet and what would create one. When they have simply not said what is different, still name the wedge as a situation (who, at what moment, against which alternative) and state what must be true of the product for it to hold, as an assumption for them to confirm. A draft that fails its own pressure test is delivered labelled not ready; it is never handed over as finished.
+
 For that interview, use the `brainstorming` skill from the superpowers plugin when it is available, and take only its questioning. Its approval gate, design document, and implementation plan do not apply here: once the four points are established, carry on with the sections below and write `.vital/positioning.md`. When it is not available, ask the questions yourself, only the ones still open.
 
 Tailor depth and framing to the **client's segment** (enterprise / mid-market / small business) — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. For enterprise, separate the user, economic buyer, and champion and map the buying committee; for mid-market, center a primary buyer who is also a heavy user, mapping the small committee (2–3) around them when they can block; for small business, nail one persona and one job.
@@ -38,7 +40,7 @@ Define the ideal customer profile — the segment that feels the pain most acute
 - The alternatives they currently use and why those fall short.
 - Where they are reachable (channels, communities, search terms).
 
-Prefer a narrow, specific beachhead over a broad "anyone who…". Win the beachhead first.
+Prefer a narrow, specific beachhead over a broad "anyone who…". Win the beachhead first, and say what choosing it gives up or risks, not only why it is attractive.
 
 ## 3. Competitive frame
 
@@ -50,7 +52,7 @@ Write a positioning statement in this shape, then also as one natural sentence:
 
 > For [ICP] who [need/trigger], [product] is a [category] that [key benefit]. Unlike [primary alternative], [product] [key differentiator].
 
-The category choice is a strategic decision — the frame you claim shapes who you are compared to. Choose it deliberately.
+The category choice is a strategic decision — the frame you claim shapes who you are compared to. Choose it deliberately, and say what the label you chose costs: who it puts the product beside, and on what terms.
 
 ## 5. Product-market-fit framing
 

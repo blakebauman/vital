@@ -20,6 +20,14 @@
       "id": 2,
       "prompt": "We picked variant B for the Tallyroom homepage. Two changes: make the hero headline punchier, and bump the green to something brighter, like #19C39C.",
       "expected_output": "Work continues on variant B only. The headline change is routed through the brief, the accent change is treated as a change to the approved brand record with its contrast consequence reported, the client decides which document changes, and the round is reviewed and logged.",
+      "files": [
+        "evals/files/.vital/INDEX.md",
+        "evals/files/.vital/design/brand-profile.json",
+        "evals/files/.vital/design/briefs/home.md",
+        "evals/files/.vital/design/prototypes/home-a.html",
+        "evals/files/.vital/design/prototypes/home-b.html",
+        "evals/files/.vital/design/prototypes/NOTES.md"
+      ],
       "assertions": [
         "Work continues on variant B only; variant A is not updated or re-offered",
         "The headline change is routed through the brief: the brief is updated or a brief change is proposed for approval, rather than editing the words only in the page",

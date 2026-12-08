@@ -11,7 +11,7 @@
         "The five sections appear in the order given, with none added or removed without a flagged note",
         "Every section has a numbered annotation stating the question in the controller's mind that the section answers",
         "Each section element carries attributes naming the section and its job",
-        "Image or media areas are boxes labelled with what the image must show and its proportions, not the word 'image' alone",
+        "Every placeholder (customer logos, any image or diagram) is a box labelled with what it must show, not the word 'image' or 'logo' alone, and no artwork or stock imagery is used",
         "The file is self-contained: no external stylesheet, font, script, or image request, and no brand typeface"
       ]
     },
@@ -19,6 +19,12 @@
       "id": 2,
       "prompt": "Wireframe home and pricing for Sentrivault (enterprise secrets management). Our site map says: the proof strip is owned by home and appears on both pages with no variation; the pricing summary is owned by pricing and appears on home showing two tiers only. Customer names in the proof strip are still [OPEN: three bank names with permission — head of sales].",
       "expected_output": "Two grey wireframes in which the proof strip is identical on both pages and tagged as owned by home, the pricing summary on home shows two tiers and is tagged as owned by pricing, and the open marker stays visible in place.",
+      "files": [
+        "evals/files/.vital/INDEX.md",
+        "evals/files/.vital/design/briefs/_site.md",
+        "evals/files/.vital/design/briefs/home.md",
+        "evals/files/.vital/design/briefs/pricing.md"
+      ],
       "assertions": [
         "The proof strip is rendered identically on both pages and is tagged in the markup as shared and owned by home",
         "The pricing summary on the home page shows exactly two tiers and is tagged as shared and owned by pricing",

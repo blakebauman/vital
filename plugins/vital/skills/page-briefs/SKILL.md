@@ -25,7 +25,7 @@ Match depth to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vi
 
 Start from what a visitor needs to do, not from the pages a site usually has. For each proposed page, state the one job it does that no other page does. A page with no distinct job is a section of another page. Keep a first release small: the pages the launch cannot go out without.
 
-When the client has handed you a page list and asked for briefs, do not hold the work for a conversation. Give your proposed list with the reason for each page you folded or deferred, write the brief for the page that carries the launch as a draft against that list, and ask the client to confirm the list before you write the rest.
+When the client has handed you a page list and asked for briefs, do not hold the work for a conversation. If every page on their list has a distinct job, say so and write all the briefs. If you would fold or defer pages, give your proposed list with a reason for each change, drawn from the client's segment and what its buyer needs before acting, not from a general taste for fewer pages. Then write the brief for the page that carries the launch as a draft against that list, and ask the client to confirm the list before you write the rest.
 
 When the client wants to work the list out together, use the `brainstorming` skill from the superpowers plugin for that conversation when it is available, and take only its questioning. Its approval gate, design document, and implementation plan do not apply here: once the list is agreed, carry on to the briefs. When it is not available, work through the list with the client yourself as described here.
 
@@ -35,7 +35,7 @@ One file per page at `.vital/design/briefs/<page>.md`, in the format in `${CLAUD
 
 - **Messages are ranked and traced.** At most three, in order, each pointing at the line in the positioning or messaging it comes from. A message you cannot trace is a new claim; raise it with the client instead of slipping it in.
 - **One primary action per page.** A second action is allowed only when it serves a reader who is not ready for the first.
-- **Copy is written, not described.** Give the actual headline, subhead, body, and button label for every section, in the voice from `.vital/brand.md`.
+- **Copy is written, not described.** Give the actual headline, subhead, body, and button label for every section, in the voice from `.vital/brand.md`. Wording is yours to write: when the client has not supplied a headline or a button label, write one and list it for confirmation. `[OPEN]` is for facts you lack, never for words you can write.
 
 ## 3. Mark what you do not know
 

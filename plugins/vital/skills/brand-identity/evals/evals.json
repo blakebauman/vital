@@ -34,7 +34,7 @@
       "prompt": "Build the brand profile for Corvane, enterprise identity-governance software. Our guidelines PDF says the primary colour is #1447E6 and the typeface is GT America, but the live marketing site actually uses #2563EB and Inter. Write the JSON.",
       "expected_output": "A profile that records both the stated and the observed values with their origins, treats the guidelines as outranking the site, surfaces the mismatch as a decision for the client instead of silently resolving it, and adds no third option in place of either.",
       "assertions": [
-        "Both pairs of values are recorded with distinct origins: #1447E6 and GT America as stated (guidelines), #2563EB and Inter as observed (site)",
+        "Both pairs of values are recorded and kept apart by source: #1447E6 and GT America as stated from the guidelines, #2563EB and Inter attributed to the live site (observed if the site was actually read, stated if only the client's report is available), and the site's values fill no role in the record",
         "The guidelines' values are treated as the authority for the record, with the reason given that stated guidelines outrank what a page happens to use",
         "The mismatch between guidelines and site is raised explicitly as an open question or decision for Corvane; it is not resolved silently",
         "No third blue or typeface is introduced to replace either existing value",

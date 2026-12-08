@@ -10,7 +10,7 @@ Use every heading, in this order. A part with nothing known yet keeps its headin
 Status: draft · Updated: 2026-01-15 · Positioning: 2026-01-08 · Brand: 2026-01-12
 
 ## Job
-One sentence: what a visitor does or believes after this page that they did not before.
+One sentence: what a visitor does or believes after this page that they did not before. One outcome only: if the sentence needs "and", the page has two jobs, so keep the one a visitor must leave with and make the other a section.
 
 ## Reader
 Who arrives, where they came from, what they already know, and what would make them leave.

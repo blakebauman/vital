@@ -105,6 +105,12 @@ bare host and still fail on one where the companion is present. The first
 stopped, where the evals expect a draft. After changing any companion wording,
 run at least the affected evals on a host that has the companion.
 
+**Give an eval the workspace it assumes.** A prompt that continues earlier work
+("we picked variant B", "our site map says…") cannot be satisfied in an empty
+project: the skill correctly stops and every assertion fails. Put the files
+under `evals/files/.vital/` and list them in the eval's `files`; copy them into
+the run's project directory before the run starts.
+
 ## Running an iteration
 
 Each run must start from a **clean context** so the agent follows only what the
