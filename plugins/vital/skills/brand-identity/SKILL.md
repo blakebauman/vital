@@ -40,15 +40,15 @@ Leave a field empty and list it under `open_questions` before you guess.
 
 ## 3. Settle the palette
 
-When colours are missing, partial, or fail contrast, run the method in `${CLAUDE_PLUGIN_ROOT}/skills/brand-identity/references/palette-selection.md`: write a one-sentence colour brief from the positioning, build three candidates from a single anchor, screen them for contrast and category sameness, and let the client choose. Record the choice and the two rejected candidates with the reason.
+When colours are missing, partial, or fail contrast, run the method in `${CLAUDE_PLUGIN_ROOT}/skills/brand-identity/references/palette-selection.md`: write a one-sentence colour brief from the positioning, build three candidates from a single anchor, screen them for contrast and category sameness, and let the client choose. Until they do, the record holds all three candidates and marks the selection pending; after, it holds the choice and the two rejected candidates with the reason.
 
 ## 4. Build the brand board
 
-Write `.vital/design/brand-board.html`: one self-contained file (inline CSS, no scripts, no outside requests) that shows the record at a glance — colour roles with hex and contrast pairs, type specimens at real sizes, logo usage, shape and spacing, motifs, imagery direction, and a short sample of the voice quoted from `.vital/brand.md`. The board displays the record and adds nothing to it. Anything `proposed` or `unverified` is visibly tagged on the board.
+Write `.vital/design/brand-board.html`: one self-contained file (inline CSS, no scripts, no outside requests) that shows the record at a glance — colour roles with hex and contrast pairs, type specimens at real sizes, logo usage, shape and spacing, motifs, imagery direction, and a short sample of the voice quoted from `.vital/brand.md`. The board displays the record and adds nothing to it. While the palette selection is pending, the board shows every candidate side by side with the recommended one marked. Anything `proposed` or `unverified` is visibly tagged on the board.
 
 ## 5. Hold for approval
 
-The record starts at `"status": "draft"`. Give the client the two file paths and the list of open questions, and ask for a decision. Set `approved` only when they say so. `prototypes` builds on an approved record.
+The record starts at `"status": "draft"`. Give the client the two file paths and the list of open questions, and ask for a decision. Set `approved` only when they say so, and never while the palette selection is pending. `prototypes` builds on an approved record.
 
 ## Working with impeccable and art direction
 
