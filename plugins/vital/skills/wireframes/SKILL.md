@@ -20,7 +20,9 @@ This stage is optional. A single short page with an approved brief can go straig
 
 ## 1. Start from the brief, or stop
 
-A wireframe renders an approved brief. With no brief for the page, do not improvise a structure and call it a wireframe: say what is missing and run `page-briefs` first, or get the client's explicit word to proceed from a draft and say so in the file. The brief's Sections list is the starting order; you may propose a different order, but as a flagged proposal with the reason, not a silent change.
+A wireframe renders an approved brief. With no brief for the page, do not improvise a structure and call it a wireframe: say what is missing and run `page-briefs` first, or get the client's explicit word to proceed from a draft and say so in the file. A brief the client states in the message counts as a brief: save what they stated to `.vital/design/briefs/<page>.md`, noted as given in conversation with the status they gave it, and build from that. When the message settles only part of a page, wireframe what it settles, draw the rest as labelled `[OPEN]` boxes, and list what is missing; do not fill the gap with sections of your own.
+
+The brief's Sections list is the starting order; you may propose a different order, but as a flagged proposal with the reason, not a silent change.
 
 ## 2. Keep it grey
 
@@ -41,7 +43,7 @@ When `_site.md` lists shared sections, render each one identically wherever it a
 
 ## 5. Review, then hold for approval
 
-Before showing it, check: the brief's first message is legible without scrolling; the primary action appears early and again at the end; no two adjacent sections do the same job; the page still makes sense read as headings alone. When the impeccable skill/plugin is installed, run `/impeccable shape` on the structure first; when it is not, use the checks above and tell the client that is what you did.
+Before showing it, check: the brief's first message is legible without scrolling; the primary action appears early and again at the end; no two adjacent sections do the same job; the page still makes sense read as headings alone. When the impeccable skill/plugin is installed and the project is already set up for it, run `/impeccable shape` on the structure first. When it is not installed, or it asks for setup or an interview the project has not done, use the checks above and tell the client that is what you did; do not start impeccable's setup from here.
 
 Give the client the file path and two or three specific questions (for example, "proof sits above pricing: is that the order your buyers ask in?"). The wireframe stays `draft` until they approve it.
 

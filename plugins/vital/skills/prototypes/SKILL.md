@@ -23,6 +23,8 @@ Match the register to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/sk
 
 You need an approved brief for the page and a brand record. If either is missing or still `draft`, say so and run `page-briefs` or `brand-identity` first, or get the client's explicit word to proceed and record the assumption at the top of the file. Do not invent a brand or a page's copy to keep moving.
 
+A brief or brand values the client states in the message count as input: save what they stated to the workspace (`.vital/design/briefs/<page>.md`, `.vital/design/brand-profile.json`), noted as given in conversation with the status they gave it, and build from that. What the message does not settle stays a visible gap on the page.
+
 ## 2. Decide what the variants test
 
 Build two variants by default, three at most. Each takes a different position on one stated question — where the proof sits, how dense the first screen is, whether the product or the outcome leads — and you tell the client what that question is. Variants that differ only in a colour or a font weight test nothing; make one page instead.
@@ -40,7 +42,7 @@ Follow `${CLAUDE_PLUGIN_ROOT}/skills/prototypes/references/prototype-guide.md`. 
 
 ## 4. Review before every showing
 
-Score each variant against `${CLAUDE_PLUGIN_ROOT}/skills/prototypes/references/critique-rubric.md` and fix what fails before the client sees it. When the impeccable skill/plugin is installed, run `/impeccable critique` and act on it; when it is not, use the rubric and tell the client that is what you used. Report the result with the files: what passed, what you fixed, and anything still failing and why.
+Score each variant against `${CLAUDE_PLUGIN_ROOT}/skills/prototypes/references/critique-rubric.md` and fix what fails before the client sees it. When the impeccable skill/plugin is installed and the project is already set up for it, run `/impeccable critique` and act on it. When it is not installed, or it asks for setup or an interview the project has not done, use the rubric and tell the client that is what you used; do not start impeccable's setup from here. Report the result with the files: what passed, what you fixed, and anything still failing and why.
 
 ## 5. Iterate on one, to approval
 

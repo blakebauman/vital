@@ -1,0 +1,146 @@
+<!--
+  Page: home (Tallyroom homepage)
+  Variant: b - product leads
+  Question tested: on the first screen, does the outcome lead (three days against ten, drawn) or does the product lead (a product screen)?
+  Built: 2026-01-22
+  Brief: .vital/design/briefs/home.md, approved 2026-01-15
+  Brand record: .vital/design/brand-profile.json, approved 2026-01-12
+  Assumptions (not yet accepted by the client):
+    - Fallback fonts, spacing steps, radius, type sizes, rule and hover colours are proposed additions; see NOTES.md.
+    - The brief as supplied holds one headline and one action label. Everything else is a marked gap, not written copy.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tallyroom - home, variant b (prototype)</title>
+<style>
+:root {
+  /* From the brand record */
+  --ground: #F7F5F0;  --surface: #EDE9E0;
+  --ink: #1E1C18;     --quiet: #6A655B;
+  --accent: #0F5C4A;
+  /* Brand families from the record; the fallbacks after them are proposed (record gives none) */
+  --font-display: "Tiempos Headline", Georgia, serif;
+  --font-body: "Söhne", system-ui, sans-serif;
+  /* Proposed additions: derived from record roles */
+  --accent-deep: color-mix(in srgb, var(--accent) 78%, var(--ink)); /* hover/active of the primary action */
+  --rule: color-mix(in srgb, var(--ink) 22%, var(--ground));       /* hairlines between sections */
+  /* Proposed additions: the record as supplied holds no spacing, shape or type scale */
+  --step-1: 8px; --step-2: 16px; --step-3: 24px; --step-4: 40px; --step-5: 64px; --step-6: 104px;
+  --radius: 4px;
+  --line: 1px; --line-strong: 2px; --focus: 3px;
+  --tap: 48px;
+  --page: 1200px; --measure: 60ch;
+  --size-display: clamp(2.25rem, 1.1rem + 4.9vw, 5.25rem);
+  --size-title: clamp(1.5rem, 1.2rem + 1.3vw, 2.25rem);
+  --size-display-b: clamp(2.25rem, 1.3rem + 3.4vw, 4.25rem); --size-mark: 1.375rem; --size-body: 1.0625rem; --size-small: 0.875rem;
+  --section: clamp(var(--step-5), 9vw, var(--step-6));
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font-body); font-size: var(--size-body); line-height: 1.55; }
+h1, h2 { font-family: var(--font-display); font-weight: 500; margin: 0; text-wrap: balance; }
+h1 { font-size: var(--size-display); line-height: 1.02; letter-spacing: -0.015em; }
+h2 { font-size: var(--size-title); line-height: 1.15; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: var(--focus) solid var(--ink); outline-offset: var(--focus); }
+.skip { position: absolute; left: var(--step-2); top: var(--step-2); padding: var(--step-1) var(--step-2); background: var(--ink); color: var(--ground); transform: translateY(-300%); }
+.skip:focus { transform: none; }
+.wrap { max-width: var(--page); margin-inline: auto; padding-inline: var(--step-2); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--step-2); padding-block: var(--step-2); }
+.wordmark { font-family: var(--font-display); font-size: var(--size-mark); text-decoration: none; display: inline-flex; align-items: center; min-height: var(--tap); }
+.action { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); padding-inline: var(--step-3); background: var(--accent); color: var(--ground); border-radius: var(--radius); font-weight: 600; text-decoration: none; transition: background-color 120ms ease; }
+.action:hover, .action:active { background: var(--accent-deep); }
+.top-link { display: inline-flex; align-items: center; min-height: var(--tap); font-weight: 600; color: var(--accent); text-underline-offset: 0.25em; }
+/* Markers. .open is the brief's own marker, verbatim. .gap is something the brief as supplied does not hold. */
+.open, .gap { display: block; width: fit-content; max-width: 100%; padding: var(--step-1) var(--step-2); border-radius: var(--radius); font-family: var(--font-body); font-size: var(--size-small); font-weight: 400; line-height: 1.45; letter-spacing: 0; text-wrap: pretty; }
+.open { border: var(--line-strong) dashed var(--accent); color: var(--ink); font-weight: 600; }
+.gap { border: var(--line) dashed var(--quiet); color: var(--quiet); }
+.shot { display: grid; place-items: center; text-align: center; padding: var(--step-3); background: var(--surface); border: var(--line) solid var(--rule); border-radius: var(--radius); color: var(--quiet); font-size: var(--size-small); aspect-ratio: 16 / 10; }
+section { padding-block: var(--section); }
+.stack > * + * { margin-top: var(--step-3); }
+footer { border-top: var(--line) solid var(--rule); padding-block: var(--step-4); color: var(--quiet); font-size: var(--size-small); }
+@media (min-width: 48em) { .wrap { padding-inline: var(--step-4); } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Variant b: the product leads. The headline sits above a full-width screen that starts on the first screen; lower sections sit on panels. */
+.hero { padding-block: var(--step-3) var(--section); }
+.hero h1 { font-size: var(--size-display-b); }
+.hero .action { margin-top: var(--step-3); }
+.hero .gap { margin-top: var(--step-3); }
+.hero .shot { margin-top: var(--step-4); }
+.band { background: var(--surface); }
+.band .gap { color: var(--ink); border-color: var(--ink); }
+.pair { display: grid; gap: var(--step-4); align-items: center; }
+.centre { text-align: center; }
+.centre > *, .centre .gap { margin-inline: auto; }
+@media (min-width: 60em) {
+  .hero { padding-block: var(--step-4) var(--section); }
+  .lede { display: grid; grid-template-columns: 7fr 5fr; gap: var(--step-5); align-items: end; }
+  .lede .gap { margin-top: 0; }
+  .hero .shot { margin-top: var(--step-5); }
+  .pair { grid-template-columns: 7fr 5fr; gap: var(--step-5); }
+  .pair .shot { order: -1; }
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <nav class="top" aria-label="Primary">
+    <a class="wordmark" href="#top" aria-label="Tallyroom, home">Tallyroom</a>
+    <a class="top-link" href="#walkthrough">Book a walkthrough</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="hero wrap" id="top" data-section="hero">
+  <div class="lede">
+    <div>
+      <h1>Close the books in three days, not ten</h1>
+      <a class="action" href="#walkthrough">Book a walkthrough</a>
+    </div>
+    <p class="gap">[GAP: supporting line beside the headline. Not in the brief as supplied. Until it exists, the first screen does not say who Tallyroom is for.]</p>
+  </div>
+  <div class="shot" role="img" aria-label="Placeholder for a Tallyroom product screen, 16 by 10. The subject of the screen is not set in the brief.">Product screen, 16:10. Subject not set in the brief as supplied; the client supplies the image.</div>
+</section>
+<section class="band" data-section="proof" aria-labelledby="b-proof">
+  <div class="wrap stack">
+    <h2 id="b-proof">Proof</h2>
+    <p class="open">[OPEN: two customer names — head of sales]</p>
+    <p class="gap">[GAP: what is said about each customer (a result, a quote). Not in the brief as supplied. No logos are shown until the names are confirmed.]</p>
+  </div>
+</section>
+<section data-section="how-it-works" aria-labelledby="b-how">
+  <div class="wrap pair">
+    <div class="stack">
+      <h2 id="b-how">How it works</h2>
+      <p class="gap">[GAP: the steps, their number and wording. Not in the brief as supplied. In this variant each step sits beside its own screen.]</p>
+    </div>
+    <div class="shot" role="img" aria-label="Placeholder for a second Tallyroom product screen, 16 by 10, one per step. Subjects are not set in the brief.">Product screen per step, 16:10. Subjects not set in the brief as supplied.</div>
+  </div>
+</section>
+<section class="band" data-section="pricing-summary" aria-labelledby="b-pricing">
+  <div class="wrap stack">
+    <h2 id="b-pricing">Pricing summary</h2>
+    <p class="gap">[GAP: plans, prices, and what the summary links to. Not in the brief as supplied. In this variant they are set as plan panels side by side.]</p>
+  </div>
+</section>
+<section id="walkthrough" data-section="final-call-to-action" aria-labelledby="b-final">
+  <div class="wrap stack centre">
+    <h2 id="b-final"><span class="gap">[GAP: closing headline. Not in the brief as supplied.]</span></h2>
+    <a class="action" href="#walkthrough">Book a walkthrough</a>
+    <p class="gap">[GAP: what happens after the click (form fields, calendar, who replies). Not in the brief as supplied; a form is not built in a prototype.]</p>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap"><p>Tallyroom. Prototype, variant b. Footer content is not in the brief as supplied.</p></div>
+</footer>
+</body>
+</html>

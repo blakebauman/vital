@@ -1,0 +1,31 @@
+{
+  "status": "approved",
+  "updated": "2026-01-12",
+  "derived_from": { "positioning": "unknown", "brand": "unknown" },
+  "sources": [
+    { "id": "client", "kind": "conversation", "ref": "values given by the client", "read_on": "2026-01-12", "limits": "none" }
+  ],
+  "color": {
+    "selection": "chosen",
+    "roles": [
+      { "role": "ground", "hex": "#F7F5F0", "use": "page background", "origin": "stated", "source": "client" },
+      { "role": "surface", "hex": "#EDE9E0", "use": "panels", "origin": "stated", "source": "client" },
+      { "role": "ink", "hex": "#1E1C18", "use": "body text", "origin": "stated", "source": "client" },
+      { "role": "quiet", "hex": "#6A655B", "use": "secondary text", "origin": "stated", "source": "client" },
+      { "role": "accent", "hex": "#0F5C4A", "use": "primary action, with ground-coloured label", "origin": "stated", "source": "client" }
+    ],
+    "contrast": [
+      { "pair": ["ink", "ground"], "ratio": 15.6, "clears": "body text" },
+      { "pair": ["ground", "accent"], "ratio": 7.3, "clears": "button label" }
+    ],
+    "candidates": [],
+    "rejected": []
+  },
+  "type": {
+    "display": { "family": "Tiempos Headline", "fallback": "Georgia, serif", "weights": [500], "origin": "stated", "source": "client", "licence": "unknown" },
+    "body": { "family": "Söhne", "fallback": "system-ui, sans-serif", "weights": [400, 600], "origin": "stated", "source": "client", "licence": "unknown" },
+    "scale": []
+  },
+  "logo": { "files": [], "clear_space": "", "minimum_size": "", "never": [], "origin": "", "source": "" },
+  "open_questions": ["Web licence for Tiempos Headline and Söhne"]
+}

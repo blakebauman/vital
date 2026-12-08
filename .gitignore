@@ -26,4 +26,4 @@ evals-workspace/
 # In this repo it only appears as dogfood output, which is not source.
 .vital/
 # ...except eval fixtures, which are source.
-!skills/*/evals/files/.vital/
+!plugins/vital/skills/*/evals/files/.vital/
