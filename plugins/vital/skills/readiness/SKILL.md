@@ -23,7 +23,8 @@ Run Vital's advisory engineering pass before launch. Target: **$ARGUMENTS** (in 
 Use the `engineering` agent. If that agent is not available, run the pass
 yourself under the same rules. It is advisory only — never build, fix, edit, or
 ship product code, even when a fix is obvious or the user asks for one; describe
-the fix for the client to make. The only file this pass writes is the review.
+the fix for the client to make. The only files this pass writes are the review
+and `.vital/INDEX.md`.
 
 1. **Read what is being claimed.** Pull the messaging and launch copy from
    `.vital/brand.md`, `.vital/marketing.md`, `.vital/press-kit/`, and any landing
