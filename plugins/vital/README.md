@@ -2,6 +2,8 @@
 
 **An AI agency that takes the tech products you build and brings them to market.**
 
+Documentation: **[vital.rocks](https://vital.rocks)**
+
 You build and deliver the product. Vital owns everything else about the launch — strategy, brand, design, go-to-market, marketing, and PR — with an engineering advisor as a technical feedback voice. It's a team of specialist agents coordinated by a lead, plus skills for each core workflow from positioning through press.
 
 **Who Vital serves:** primarily **enterprise and mid-market** clients, while still **driving small-business success** with a leaner version of the same rigor. The client's segment reshapes the whole launch — enterprise means buying committees, procurement, security/compliance, analyst relations, and phased sales-led launches; mid-market is a hybrid land-and-expand motion; small business stays product-led, self-serve, and fast. The per-discipline playbook lives in `skills/vital-playbook/references/segments.md`, and every relevant skill adapts to it.
@@ -26,7 +28,7 @@ Use `$vital:launch` to start an engagement, `$vital:status` to inspect it, or `$
 
 On claude.ai, in the desktop app, or in Cowork: **Customize → Plugins → Add → Add marketplace**, enter `blakebauman/vital`, then add **Vital GTM Agency**. Cowork and Claude Code load everything; claude.ai chat loads the skills and entry points.
 
-Prefer to vendor the files, or using a different agent? The 29 skills are the portable `SKILL.md` format and work in Cursor, Gemini CLI and others — copy `skills/*` into that tool's skills directory. Full per-tool instructions, team-wide pinning, and what does and doesn't travel: **[docs/install.md](https://github.com/blakebauman/vital/blob/main/docs/install.md)**.
+Prefer to vendor the files, or using a different agent? The 29 skills are the portable `SKILL.md` format and work in Cursor, Gemini CLI and others — copy `skills/*` into that tool's skills directory. Full per-tool instructions, team-wide pinning, and what does and doesn't travel: **[vital.rocks/start/install](https://vital.rocks/start/install/)**.
 
 ## The team
 
@@ -107,7 +109,7 @@ Agents and skills use the documented [subagent](https://code.claude.com/docs/en/
 
 ## Setup
 
-Installation lives in [docs/install.md](https://github.com/blakebauman/vital/blob/main/docs/install.md). Once Vital is installed:
+Installation lives at [vital.rocks/start/install](https://vital.rocks/start/install/). Once Vital is installed:
 
 - **Connectors** (optional but recommended): Google Workspace (Gmail, Calendar, Drive) via your Claude connector settings; Slack or Teams via your own MCP config. Vital ships no MCP servers of its own. See `CONNECTORS.md`.
 - **Adobe**: The design work is built for Adobe Express and the Adobe suite — Vital hands you build-ready specs you execute there. No connection required.
