@@ -97,6 +97,14 @@ and 2 the `brand-messaging` *without_skill* baseline moved 0.877 to 0.767, even
 though the baseline never sees the skill. That 0.11 of noise is larger than
 several skills' entire reported delta. `--repeats` defaults to 3 for this reason.
 
+**Run with the optional companions installed, too.** A skill that hands part of
+its work to a companion (`impeccable`, `brainstorming`) can pass every eval on a
+bare host and still fail on one where the companion is present. The first
+`brainstorming` hand-off did exactly that: with the plugin installed,
+`positioning`, `brand-identity`, and `page-briefs` each asked one question and
+stopped, where the evals expect a draft. After changing any companion wording,
+run at least the affected evals on a host that has the companion.
+
 ## Running an iteration
 
 Each run must start from a **clean context** so the agent follows only what the
