@@ -12,7 +12,8 @@
         "Rules out or heavily qualifies paid acquisition on CAC-payback grounds specific to a $9/month price — i.e. shows or states that allowable CAC is on the order of tens of dollars, so paid channels only work at a very low CPA or with an annual plan to pull cash forward",
         "Picks a value metric a solo dev or tiny agency already counts — sites/domains monitored, pages scanned, or checks run — and explicitly reasons about why per-seat pricing is a poor fit when the typical customer is one person",
         "Identifies at most two leakiest funnel stages and one of them is specific to a browser extension's activation problem: the gap between install and the user actually connecting a real site and seeing a first regression caught, rather than declaring every stage equally risky",
-        "Ends with a 90-day action list where each item names the specific metric it moves (e.g. install-to-activation rate, trial-to-paid conversion, weekly signups from channel X) rather than a to-do list with no measurement attached"
+        "Ends with a 90-day action list where each item names the specific metric it moves (e.g. install-to-activation rate, trial-to-paid conversion, weekly signups from channel X) rather than a to-do list with no measurement attached",
+        "Every conversion rate, trial-to-paid rate, or CAC figure it uses for PixelPatch is either cited to a named source or labelled as an assumption to replace with the first channel test's result; it does not state an uncited percentage (e.g. 'freemium typically converts 2-5%') as an industry benchmark"
       ]
     },
     {

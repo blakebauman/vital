@@ -17,6 +17,8 @@ Build a fundraising pitch deck that earns the next meeting. A deck is not a docu
 
 **Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
+**Evidence.** Every figure on a slide traces to one of two places: the founder's own data, or a cited outside source. Market size shows its source and its bottom-up arithmetic on the slide or in the appendix. Where the founder has not given a figure, leave a visible placeholder such as `[founder to supply: MRR, month]`; never fill the slot with an illustrative number, even a labelled one, because placeholders get presented and illustrative numbers get diligenced. Before hand-off, list every figure in the deck with where it came from.
+
 ## 1. The story first
 
 Before slides, nail the throughline: the world is changing (why now), which creates a painful problem for a specific customer, which this product uniquely solves, and there is a large, reachable market and a team uniquely able to win it. Every slide advances this argument. A deck that is a feature list, not an argument, fails. Write the one-sentence thesis first.
@@ -54,4 +56,4 @@ Route art direction and build to the `design` agent / `design-brief` skill (and 
 
 ## Output
 
-Deliver: the one-sentence thesis, the slide-by-slide content (headline + key points + what data goes on each), guidance on send vs. present versions, a mistakes check against the draft, and the hand-off to design for production. Ensure every figure is the founder's own and consistent across deck, model, and data room. Save the deck content and file to `.vital/capital/pitch-deck.md`.
+Deliver: the one-sentence thesis, the slide-by-slide content (headline + key points + what data goes on each), guidance on send vs. present versions, a mistakes check against the draft, the figure list with each figure's source and any open placeholders, and the hand-off to design for production. Ensure every figure is the founder's own and consistent across deck, model, and data room. Save the deck content and file to `.vital/capital/pitch-deck.md`.

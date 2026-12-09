@@ -7,7 +7,8 @@ Checks the invariants that have broken installs before:
 - every agent has valid YAML frontmatter, a 3-50 char kebab-case name,
   a description, a valid color, and (if set) a valid model; names are unique
 - every skill dir has a SKILL.md with valid frontmatter (name + description),
-  within Agent Skills spec limits, and evals/evals.json with ids 1-4
+  within Agent Skills spec limits, under 20,000 bytes (the post-compaction
+  cut), and evals/evals.json with ids 1-4
 - agent `skills` preloads name real skills; hooks.json parses and its scripts exist
 - no leftover 'stardust' references
 
@@ -33,6 +34,7 @@ VALID_TOOLS = {
     "TodoWrite", "WebFetch", "WebSearch", "Write",
 }
 MAX_DESCRIPTION = 1024
+MAX_SKILL_BYTES = 20000
 KEBAB = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 # The repo root holds the marketplace and contributor tooling; the plugin itself
@@ -207,6 +209,15 @@ for d in sorted(glob.glob("skills/*/")):
     for tool in [t.strip() for t in str(fm.get("allowed-tools", "")).split(",") if t.strip()]:
         if tool not in VALID_TOOLS:
             errors.append(f"{skill_md}: allowed-tools names unknown tool '{tool}'")
+    # After a compaction, Claude Code re-attaches an invoked skill cut at 20,000
+    # characters; anything past the cut is gone for the rest of the session.
+    # Bytes are a stricter count than characters, so measure those.
+    size = os.path.getsize(skill_md)
+    if size >= MAX_SKILL_BYTES:
+        errors.append(
+            f"{skill_md}: {size} bytes (limit: under {MAX_SKILL_BYTES}); "
+            "move material the skill only sometimes needs into references/"
+        )
 
 # --- description length ---
 # Every agent and skill description is loaded into every session. Long ones are
