@@ -58,7 +58,7 @@ What each image must show and why; never "a nice hero image".
 
 ### Rules for the parts
 
-- **Job.** If you need "and" to write it, the page has two jobs. Split it or pick one.
+- **Job.** If you need "and" to write it, the page has two jobs. Split it or pick one. "A visitor understands how onboarding works and books a call" is two: the job is "a visitor books a call", and how onboarding works is a section that earns it. Two outcomes joined by a comma, "then", or "whether… and which…" are still two.
 - **Reader.** A real arrival, not a persona summary: "an IT manager sent the link by a colleague, checking whether this passes security review" beats "technical decision-makers".
 - **Messages.** Ranked. The first message must be legible in the first screen of the page; if the section order buries it, fix the order.
 - **Sections.** Each section names the question in the reader's head that it answers. Cut a section that answers no question.
