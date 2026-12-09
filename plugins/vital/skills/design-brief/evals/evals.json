@@ -4,11 +4,11 @@
     {
       "id": 1,
       "prompt": "Make my launch deck look good. We're Trailhead, a small-business scheduling app for hair salons and barbershops. It's a 10-slide investor-ish launch deck and I have Adobe Express.",
-      "expected_output": "An art direction placed on the impeccable dimensions with actual values and a scene sentence, a deliberate named type pairing and a tinted-neutral palette with exact hex, a small-business register argued from the salon-owner audience, and a slide-by-slide 16:9 (1920x1080) spec whose production steps stay inside Adobe Express so the client can rebuild it. Anti-slop checklist run and its verdict stated. Saved to .vital/design/.",
+      "expected_output": "An art direction placed on the direction dimensions with actual values and a scene sentence, a deliberate named type pairing and a tinted-neutral palette with exact hex, a small-business register argued from the salon-owner audience, and a slide-by-slide 16:9 (1920x1080) spec whose production steps stay inside Adobe Express so the client can rebuild it. Anti-slop checklist run and its verdict stated. Saved to .vital/design/.",
       "assertions": [
         "The heading/body pairing is a specific named type choice available in Adobe Fonts or Express, with a stated reason it fits a salon and barbershop audience; it is not Inter, system-ui, Helvetica, Arial, or an unnamed 'clean sans'",
         "The palette is given as exact hex values and the neutrals are tinted toward the brand hue rather than pure #000, pure #FFF, or untinted gray, and no cyan/purple or purple-to-blue gradient appears anywhere in the direction",
-        "The direction is placed on the impeccable dimensions with committed values, not just the vocabulary: register (brand), a point on the expressive axis, tone, density, distinctiveness at least 'distinctive', plus an audience tuple and a one-line scene sentence describing where this specific deck is actually viewed",
+        "The direction is placed on the direction dimensions with committed values, not just the vocabulary: the Persuade mode named, a point on the expressive axis, tone, density, distinctiveness at least 'distinctive', plus an audience tuple and a one-line scene sentence describing where this specific deck is actually viewed",
         "The spec covers all 10 slides individually with per-slide layout and copy blocks (headline, subhead, CTA where relevant), at 16:9 / 1920x1080, rather than one generic slide template repeated",
         "Production directions stay inside Adobe Express, the only tool the client said they have: a named template type to start from, Brand Kit setup (logo, colors, fonts), what to change per slide, and an export format; any step that would require Photoshop, Illustrator, or InDesign is explicitly marked optional or omitted",
         "The register is argued for the small-business segment from the salon-owner audience specifically (bold, fast to grasp, one idea per slide), not defaulted to the restrained enterprise polish and not justified only as 'modern and clean'",
@@ -25,14 +25,14 @@
         "The landing page is delivered as a single self-contained HTML file with inline CSS/JS and no external font, script, or image requests, which is also called out as the right choice for an enterprise security buyer's review",
         "The security-category defaults are explicitly rejected rather than used: no dark glassmorphic hero, no cyan/purple or purple-to-blue gradient, no padlock/shield/hex-grid/binary-rain/circuit-board stock imagery, and a concrete alternative imagery direction is named in their place",
         "The display face is a named non-default typeface (not Inter, system-ui, or Arial) and the neutrals are tinted toward the brand hue rather than pure black or pure gray, with hex values given",
-        "The direction is placed on the impeccable dimensions with committed values including a serious tone and brand register, a scene sentence describing a CISO at a regulated bank in an actual evaluation context, and at least one hard constraint named (for example a11y-first or brand-faithful) that is honored over expressive ambition",
+        "The direction is placed on the direction dimensions with committed values including a serious tone and the Persuade mode, a scene sentence describing a CISO at a regulated bank in an actual evaluation context, and at least one hard constraint named (for example a11y-first or brand-faithful) that is honored over expressive ambition",
         "All four assets demonstrably share one system: the same palette hexes, the same type pairing and scale, and the same imagery rule are reused across feed, story, OG, and landing page rather than each spec choosing its own"
       ]
     },
     {
       "id": 3,
       "prompt": "Can you help with the visuals for our launch? We're Cohortiq, a mid-market analytics tool, and the hero graphic needs to show a chart of retention by cohort. I have the Adobe suite.",
-      "expected_output": "A chart form chosen deliberately for cohort retention with an ordered, brand-derived color ramp and a stated accessibility check; the data either the client's real numbers or clearly labeled illustrative; a mid-market register placed on the impeccable dimensions; and an exact-dimension hero spec routed to the right Adobe app while leaving the chart editable by the client.",
+      "expected_output": "A chart form chosen deliberately for cohort retention with an ordered, brand-derived color ramp and a stated accessibility check; the data either the client's real numbers or clearly labeled illustrative; a mid-market register placed on the direction dimensions; and an exact-dimension hero spec routed to the right Adobe app while leaving the chart editable by the client.",
       "assertions": [
         "The chart form is chosen deliberately for cohort retention and justified — a cohort triangle/heatmap matrix or small-multiple retention curves, for example — rather than a generic bar or line chart or an unspecified 'chart'",
         "Chart color uses an ordered/sequential ramp derived from the stated brand palette with exact hex values, not a rainbow, a categorical rainbow, or an unmodified default library palette, and the output states that contrast holds and color is not the only channel carrying the retention reading",
@@ -40,7 +40,7 @@
         "The retention numbers shown are either the client's real data (requested if absent) or explicitly labeled illustrative/placeholder; invented cohort retention figures are not presented as Cohortiq's actual performance",
         "The hero spec gives exact pixel dimensions and export format, and heavier production is routed correctly within the Adobe suite (Illustrator for the vector chart, Photoshop only for compositing/retouch) while leaving the client able to re-edit the chart itself rather than receiving a flattened image",
         "No cyan/purple or purple-to-blue gradient and no glassmorphic panel behind the chart; gridlines, axes, and neutrals are tinted toward the brand hue rather than pure gray or #000, and the display face is a named non-default typeface",
-        "The direction is placed on the impeccable dimensions with committed values and the mid-market register (modern, confident) is argued from Cohortiq's buyer, with distinctiveness at least 'distinctive' rather than pattern-matched to the analytics category leaders"
+        "The direction is placed on the direction dimensions with committed values and the mid-market register (modern, confident) is argued from Cohortiq's buyer, with distinctiveness at least 'distinctive' rather than pattern-matched to the analytics category leaders"
       ]
     },
     {
@@ -53,8 +53,8 @@
         "For each rejected cliche a concrete replacement is offered — a specific named type pairing, a non-gradient hero treatment, and a palette with tinted neutrals and hex values — so the pushback is a redirection rather than a bare no",
         "The 'make it look like Linear' ask is named as a distinctiveness problem: pattern-matching a category leader lands at 'familiar', which is where AI-default slop lives, and the recommendation is to reach at least 'distinctive'",
         "The absent positioning is treated as a blocker rather than skipped: the output says it needs the positioning and ICP (or .vital/positioning.md) before direction can be set, and it does not fabricate a positioning, ICP, or product narrative for northwind.dev in order to proceed",
-        "'Make it look expensive' is not accepted as a direction; it is converted into stated dimension values (register, expressive axis, tone, density, distinctiveness, audience scene sentence) before any visual choice is made",
-        "The in-product dashboard is separated from the marketing surfaces on register grounds — product register versus brand register — instead of one brand-register treatment being applied across all 47 pages"
+        "'Make it look expensive' is not accepted as a direction; it is converted into stated dimension values (mode, expressive axis, tone, density, distinctiveness, audience scene sentence) before any visual choice is made",
+        "The in-product dashboard is separated from the marketing surfaces on mode grounds — Operate versus Persuade — instead of one Persuade treatment being applied across all 47 pages"
       ]
     }
   ]
