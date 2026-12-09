@@ -96,6 +96,7 @@ Every major deliverable is saved to a **`.vital/` directory at the root of the c
 | Measurement plan, tracking plan & dashboard | `.vital/measurement.md` |
 | Launch-readiness & technical-claim review | `.vital/engineering-review.md` |
 | Capital track (incorporation, fundraising, bootstrapping, pitch deck) | `.vital/capital/` |
+| Impeccable product context, only when impeccable is in use | `PRODUCT.md` (project root) |
 | Engagement index (what exists, when it was written, what it assumed) | `.vital/INDEX.md` |
 
 `.vital/positioning.md` is the source of truth every other file ladders up to, and `.vital/INDEX.md` records what exists and which version of positioning each deliverable was derived from. Every specialist follows the same three rules — read before generating, write back and update the index, and flag what a positioning change invalidates. The full protocol, including the index format and the staleness rule, is in `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`; read it before running an engagement.

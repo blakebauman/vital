@@ -80,7 +80,7 @@ Impeccable also reads `PRODUCT.md` (audience, positioning, voice, anti-reference
 
 ## 5. How this fits Vital
 
-- Vital's `brand` agent owns positioning-to-messaging; impeccable's `PRODUCT.md` should inherit that voice and positioning.
+- Vital's positioning and brand work is impeccable's product truth. Before the first impeccable command on an engagement, write or reconcile the project's `PRODUCT.md` from `.vital/positioning.md` and `.vital/brand.md` (`${CLAUDE_PLUGIN_ROOT}/skills/design-brief/references/product-md.md`), so impeccable starts from the same story instead of interviewing the client again.
 - Vital's `design` agent sets direction with the dimensions above and produces build-ready specs; impeccable executes the craft when installed, and Adobe Express/Adobe produces the final pixels.
 - Impeccable is a companion, not a dependency: Vital's design still works without it, applying these principles by hand. When a client needs a full existing-site redesign, that is impeccable's own domain — hand it off there rather than doing site migration inside Vital.
 
