@@ -16,6 +16,8 @@ Anchor the whole plan to the **client's segment** (enterprise / mid-market / sma
 
 **Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
+**Evidence.** Every number in the plan is one of three things, and the reader can tell which: a cited fact (a competitor's published price, a market figure, with its source), the client's own data (said so), or a target or assumption (labelled as one). Channel benchmarks such as conversion rates, CAC, and cycle length are the usual invention: cite one or label it a starting assumption to replace with the first test's result. Never present a guess as a benchmark.
+
 ## 1. Motion
 
 Choose the dominant go-to-market motion and justify it from the price point, buyer, product complexity, **and the client's segment**:
@@ -49,4 +51,4 @@ Translate the plan into a concrete 90-day action list: what to do, in what order
 
 ## Output
 
-Deliver: chosen motion with rationale, ranked channels with first tests, pricing and packaging, the funnel with leak points, the phased launch sequence, and a 90-day action list. Everything should be actionable this quarter. For the launch phase specifically, hand off to the `launch-plan` skill. Save the plan to `.vital/gtm.md`.
+Deliver: chosen motion with rationale, ranked channels with first tests, pricing and packaging, the funnel with leak points, the phased launch sequence, and a 90-day action list. Everything should be actionable this quarter. Include a Sources section for every cited figure. For the launch phase specifically, hand off to the `launch-plan` skill. Save the plan to `.vital/gtm.md`.

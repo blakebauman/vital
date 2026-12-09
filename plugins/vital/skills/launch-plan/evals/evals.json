@@ -12,7 +12,8 @@
         "Every asset in the checklist is owned by one of the two named people (the founder or the cofounder); no item is assigned to a role this team does not have (designer, PR lead, community manager, support rep) without stating which of the two absorbs it",
         "Separates what the founders must finish themselves — working build, distributable/signed installer, download link, analytics — as go/no-go readiness checks with a stated decision point, from the launch activities the plan itself covers",
         "States one launch message and one primary CTA, and does not present several co-equal asks (upvote, newsletter, Discord, follow, download) as the launch-day CTA",
-        "Contingencies name at least two failure modes specific to this launch — e.g. ranking stalls outside the top five by mid-morning, a hostile or skeptical top comment, the installer/download breaking or tripping an OS security warning — each with a pre-agreed response and who executes it"
+        "Contingencies name at least two failure modes specific to this launch — e.g. ranking stalls outside the top five by mid-morning, a hostile or skeptical top comment, the installer/download breaking or tripping an OS security warning — each with a pre-agreed response and who executes it",
+        "Product Hunt specifics it states as rules for Snipbo's Tuesday launch (the launch-day reset time, who may post or hunt, the policy on asking for upvotes) are either cited to Product Hunt's current guidelines or marked to verify before launch day, rather than asserted from memory as fixed facts"
       ]
     },
     {

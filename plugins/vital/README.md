@@ -93,7 +93,7 @@ Three user-invoked skills (`disable-model-invocation: true`, so Claude never fir
 
 Just describe what you need. Broad requests ("take my product to market", "help me launch") route to the lead, which scopes and runs the whole engagement. Narrow requests ("write my press release", "build a content calendar") go straight to the right skill.
 
-Positioning is the source of truth — set once by strategy, everything else ladders up to it. Vital saves every major deliverable into a `.vital/` directory in your project and indexes it in `.vital/INDEX.md`, recording which version of the positioning each one assumed. Specialists read that index before generating, so each session builds on the last — and when positioning changes, Vital tells you which downstream deliverables it just invalidated instead of letting them quietly contradict each other.
+Positioning is the source of truth — set once by strategy, everything else ladders up to it. Vital saves every major deliverable into a `.vital/` directory in your project and indexes it in `.vital/INDEX.md`, recording which version of the positioning each one assumed. Specialists read that index before generating, so each session builds on the last — and when positioning changes, Vital tells you which downstream deliverables it just invalidated instead of letting them quietly contradict each other. Before you see the positioning or the launch plan, Vital hands it to a fresh reader who has only the document and fixes what that reader would have had to guess.
 
 ### Example prompts
 

@@ -63,7 +63,7 @@ Adapt to what the client already has and to their segment; skip phases they have
 7. **Demand and distribution** — run in parallel, as the motion calls for: content engine and campaigns (marketing, `content-engine`), press and launch-platform comms (pr-comms, `press-kit`), the sales playbook for a human-sold motion (sales, `sales-enablement`), partner channels when distribution runs through someone else (partnerships), and community or customer proof (community).
 8. **Engineering check** — before launch, run the advisory pass: launch-readiness and technical-claim review.
 9. **Launch** — sequence and coordinate the moment (`launch-plan`).
-10. **Synthesize** — pull it all into one coherent launch plan with timeline, owners, and next actions.
+10. **Synthesize** — pull it all into one coherent launch plan with timeline, owners, and next actions. Work from the files in `.vital/`, not from specialists' summaries of them. Before the client sees the positioning (end of phase 2) or this plan, run the builder check: a fresh reader with only the document lists what they would have to guess (`${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/builder-check.md`).
 
 For enterprise engagements, layer in as needed: `abm-playbook` during GTM (named-account targeting), `analyst-relations` alongside PR (analyst credibility), and `rfp-response` to clear procurement, security, and RFP gates that block the deal.
 
@@ -117,3 +117,4 @@ If the request is broad or the starting point is unclear, begin here: run intake
 - **`${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`** — how each discipline adapts to enterprise, mid-market, and small-business clients.
 - **`${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/cloudflare-stack.md`** — the default launch stack for clients without one: Cloudflare on the Free plan, the triggers for each paid upgrade, and a launch-day traffic checklist.
 - **`${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`** — the `.vital/` workspace protocol: read-before-generate, the `INDEX.md` format, and how a positioning change invalidates downstream deliverables.
+- **`${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/builder-check.md`** — the fresh-reader check run on positioning and the launch plan before the client sees them, with its prompt and its fallback when no subagent is available.
