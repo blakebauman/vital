@@ -42,7 +42,7 @@ Follow `${CLAUDE_PLUGIN_ROOT}/skills/prototypes/references/prototype-guide.md`. 
 
 ## 4. Review before every showing
 
-Score each variant against `${CLAUDE_PLUGIN_ROOT}/skills/prototypes/references/critique-rubric.md` and fix what fails before the client sees it. When the impeccable skill/plugin is installed and the project is already set up for it, run `/impeccable critique` and act on it. When it is not installed, or it asks for setup or an interview the project has not done, use the rubric and tell the client that is what you used; do not start impeccable's setup from here. Report the result with the files: what passed, what you fixed, and anything still failing and why.
+Score each variant against `${CLAUDE_PLUGIN_ROOT}/skills/prototypes/references/critique-rubric.md` and fix what fails before the client sees it. When the impeccable skill/plugin is installed and the project is already set up for it, make sure `PRODUCT.md` agrees with the positioning (`${CLAUDE_PLUGIN_ROOT}/skills/design-brief/references/product-md.md`), then run `/impeccable critique` and act on it. When it is not installed, or it asks for setup or an interview the project has not done, use the rubric and tell the client that is what you used; do not start impeccable's setup from here. Report the result with the files: what passed, what you fixed, and anything still failing and why.
 
 ## 5. Iterate on one, to approval
 
