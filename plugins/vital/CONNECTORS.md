@@ -1,12 +1,12 @@
 # Connectors
 
-Vital's agents and skills work with files and the web out of the box. Connecting the tools below lets them do more — send outreach, schedule, produce assets, and post updates — without leaving your session.
+Vital's agents and skills work with files and the web out of the box. Connecting the tools below lets them do more — draft outreach, schedule, produce assets, and post updates — without leaving your session. Vital never sends email on your behalf: outreach is drafted for you to review and send.
 
 ## Recommended connectors
 
 | Purpose | Tool | How Vital uses it |
 | --- | --- | --- |
-| Email & outreach | Gmail (Google Workspace) | Draft and send journalist pitches, partner outreach, and launch emails. |
+| Email & outreach | Gmail (Google Workspace) | Draft journalist pitches, partner outreach, and launch emails for you to review and send. |
 | Scheduling | Google Calendar | Book launch milestones, embargo dates, and design-partner calls. |
 | Docs & storage | Google Drive / Docs | Store and share positioning, plans, and press materials. |
 | Team chat | Slack (opt-in, see below) | Post launch updates, plans, and reports to a channel. |
