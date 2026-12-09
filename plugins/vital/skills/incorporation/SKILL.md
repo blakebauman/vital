@@ -10,7 +10,7 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Help a founder choose a legal structure and incorporate cleanly. Get this right early — fixing a bad structure or equity split after the fact is expensive and sometimes fatal to a raise.
 

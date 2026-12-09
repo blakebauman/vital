@@ -10,7 +10,7 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Build partnerships that produce customers, not logos on a slide. Most
 partnerships fail for one reason: neither side actually needed the other, so
@@ -21,7 +21,7 @@ start with whether to partner at all, and only then design the program.
 
 Pull the ICP from `.vital/positioning.md`, the motion from `.vital/gtm.md`, the
 margin room from `.vital/pricing.md`, and the competitive set from
-`.vital/competitive.md` — a partner who competes with the client's wedge is not a
+`.vital/competitive.md` — a partner who competes with the founder's wedge is not a
 partner.
 
 > **Not legal advice.** Partner agreements, reseller contracts, revenue-share
@@ -29,7 +29,7 @@ partner.
 > Vital drafts the commercial *shape* — economics, responsibilities, term — and
 > the founder's attorney drafts and reviews the agreement itself.
 
-Adapt to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise partnering runs through SIs, VARs, and platform ecosystems with co-sell motions and long enablement cycles; mid-market leans on integrations and agency partners; small business is mostly marketplace listings, integrations, and referral programs — a reseller channel is almost always the wrong shape at that price point.
+Adapt to the **product's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise partnering runs through SIs, VARs, and platform ecosystems with co-sell motions and long enablement cycles; mid-market leans on integrations and agency partners; small business is mostly marketplace listings, integrations, and referral programs — a reseller channel is almost always the wrong shape at that price point.
 
 ## 1. Should you partner at all?
 
@@ -46,7 +46,7 @@ Answer this before anything else, honestly.
   well-dressed distraction. A big-company partnership takes six to eighteen
   months, consumes senior time and scarce engineering, and the effort is
   asymmetric — you need them far more than they need you. Say so plainly when
-  that is the situation, and recommend the client win customers directly first.
+  that is the situation, and recommend the founder win customers directly first.
 - **Is the alternative cheaper?** Many "partnership" goals are better served by
   an integration nobody signed a contract for, a marketplace listing, or a
   content collaboration. Recommend the lightest structure that does the job.
@@ -80,8 +80,8 @@ Define the partner profile before building a list: same customer, non-competing,
 complementary job-to-be-done, and a real reason to care. Then score candidates on
 three axes and rank:
 
-- **Reach** — how much of the client's ICP they actually touch. Not company size.
-- **Motivation** — how much they need what the client provides. This is the axis
+- **Reach** — how much of the founder's ICP they actually touch. Not company size.
+- **Motivation** — how much they need what the founder provides. This is the axis
   everyone under-weights and it predicts success better than the other two.
 - **Effort** — integration work, contracting friction, enablement burden.
 
@@ -91,9 +91,9 @@ fifty announced. Research candidates and cite what you find.
 ## 4. The pitch to the partner
 
 Write the partner-facing pitch, and write it in **their** terms: the problem
-their customers have that the client solves, what it does for their retention,
+their customers have that the founder solves, what it does for their retention,
 attach rate, deal size, or roadmap gap — and what specifically you are asking
-for. Include the ask, the effort estimate on their side, and what the client does
+for. Include the ask, the effort estimate on their side, and what the founder does
 so the burden is not symmetric.
 
 Include a one-page partner brief the internal champion at the partner can forward
@@ -102,7 +102,7 @@ Include a one-page partner brief the internal champion at the partner can forwar
 
 ## 5. Deal structure and economics
 
-Specify the commercial shape and check it against the client's actual margin
+Specify the commercial shape and check it against the founder's actual margin
 (`.vital/pricing.md`) — a 30% reseller margin on a product with 40% gross margin
 is not a channel, it is a loss:
 
@@ -113,7 +113,7 @@ is not a channel, it is a loss:
   escalation.
 - **Term and exit** — length, exclusivity (avoid it early — it caps the channel
   for one unproven partner), termination, and what happens to shared customers.
-- **Deal registration** — how channel conflict with the client's own sellers is
+- **Deal registration** — how channel conflict with the founder's own sellers is
   resolved. Without this the partner stops trusting you the first time it
   happens. Coordinate with `sales-enablement`.
 
@@ -141,7 +141,7 @@ that matter:
 
 Set a review cadence and a **sunset rule**: a partner that has produced nothing
 by an agreed date gets wound down or explicitly reset. Dead partnerships are not
-free — they consume enablement, support, and the client's attention.
+free — they consume enablement, support, and the founder's attention.
 
 ## Output
 
@@ -150,5 +150,5 @@ matched to the job, a scored and ranked target shortlist with sources, the
 partner-facing pitch in the partner's own terms, the deal structure with
 economics checked against real margin, the enablement and activation plan with
 named owners, and the metrics with a sunset rule. Be willing to conclude that the
-client should not run a partner program yet. Include a Sources section for
+founder should not run a partner program yet. Include a Sources section for
 partner and marketplace research. Save the program to `.vital/partnerships.md`.

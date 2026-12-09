@@ -10,7 +10,7 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Make the launch measurable. Every other Vital skill names the metric its work
 moves; this skill is the layer that makes those numbers real, trustworthy, and
@@ -25,7 +25,7 @@ from `launch-plan`, program metrics from `content-engine`, account metrics from
 `pricing-strategy`. Pull those, then do the job those skills do not: define each
 metric precisely, specify how it gets captured, and say how much to trust it.
 
-Scale the apparatus to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise measures account and committee engagement, pipeline influence, and deal velocity over long cycles, and must satisfy procurement's own reporting; mid-market tracks land-and-expand and lifecycle conversion; small business tracks self-serve funnel conversion, activation speed, and churn, with far less tooling.
+Scale the apparatus to the **product's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise measures account and committee engagement, pipeline influence, and deal velocity over long cycles, and must satisfy procurement's own reporting; mid-market tracks land-and-expand and lifecycle conversion; small business tracks self-serve funnel conversion, activation speed, and churn, with far less tooling.
 
 ## 1. The metric tree
 
@@ -39,7 +39,7 @@ value, not revenue and not a vanity count. Then decompose it:
   failure mode; name it before it happens.
 
 State plainly what is a vanity metric here — impressions, raw signups, GitHub
-stars, follower count — and why it is not the north star. If the client has
+stars, follower count — and why it is not the north star. If the founder has
 already committed to a vanity target, say so and offer the replacement rather
 than optimizing for it.
 
@@ -75,14 +75,14 @@ Specify what gets captured, **before** anything is built:
   will contain it.
 
 Deliver the tracking plan as a spreadsheet via the `xlsx` skill when available,
-and as a markdown table otherwise. The client's engineers implement it — Vital
+and as a markdown table otherwise. The founder's engineers implement it — Vital
 specifies, and does not build.
 
 ## 4. Tooling
 
-Recommend a stack sized to the client's stage and budget, not to what is
+Recommend a stack sized to the founder's stage and budget, not to what is
 fashionable. Cover the layers — product analytics, web analytics, warehouse, BI,
-session replay, attribution — and say which layers the client can skip for now.
+session replay, attribution — and say which layers the founder can skip for now.
 Research current pricing and free tiers before quoting them; they change.
 
 State the honest minimum: a pre-launch startup needs the tracking plan, one
@@ -106,7 +106,7 @@ and pick one, with its bias stated. Then be honest about the ceiling:
 - **Self-reported attribution** ("How did you hear about us?" on signup) is
   underrated and often more truthful than the tracked model. Recommend it.
 - The trustworthy causal tools are **holdouts and geo tests**, not the dashboard.
-  Say when the client is too small to run one.
+  Say when the founder is too small to run one.
 
 Never let a launch be declared a success or failure on a single attribution
 model's read.
@@ -143,7 +143,7 @@ agreements — and flag that a consent-gated setup will under-count, so the
 baseline must account for it. Keep PII out of event properties by default.
 
 > **Not legal advice.** Vital provides frameworks and information only. Privacy
-> obligations vary by jurisdiction and by what data the client actually collects.
+> obligations vary by jurisdiction and by what data the founder actually collects.
 > Route the tracking plan and consent design past qualified counsel or a privacy
 > professional before launch.
 

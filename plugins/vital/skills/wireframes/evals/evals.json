@@ -38,7 +38,7 @@
     {
       "id": 3,
       "prompt": "The approved brief for the Kilnworks homepage (scheduling for pottery studios) has the order: hero, pricing, proof, how it works, final call to action. My cofounder thinks proof should come before pricing. Wireframe it so we can decide.",
-      "expected_output": "The wireframe is built in the approved brief's order, the cofounder's alternative is shown or described as a flagged proposal with reasoning from the reader's point of view, a specific decision question is put to the client, and the brief is named as the document that changes first.",
+      "expected_output": "The wireframe is built in the approved brief's order, the cofounder's alternative is shown or described as a flagged proposal with reasoning from the reader's point of view, a specific decision question is put to the user, and the brief is named as the document that changes first.",
       "assertions": [
         "A wireframe in the approved order (pricing before proof) is produced; the order is not silently changed",
         "The proof-before-pricing alternative is presented as a clearly flagged proposal or second version, not merged into the first",

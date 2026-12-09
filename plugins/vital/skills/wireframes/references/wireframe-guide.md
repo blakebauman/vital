@@ -55,7 +55,7 @@ A note has two lines:
 1. **Why it is here** — the reader's question, in their words.
 2. **Why it is here in the order** — what the reader needs to have seen first, or what this sets up.
 
-Add a third line only for a decision you want the client to make ("could move above pricing if most visitors arrive from ads").
+Add a third line only for a decision you want the founder to make ("could move above pricing if most visitors arrive from ads").
 
 Notes are styled apart from the page content (smaller, with a left rule) so nobody mistakes them for copy.
 
@@ -72,4 +72,4 @@ An `[OPEN: …]` marker from the brief is shown where it falls, in a dashed outl
 
 ## Showing a proposed change
 
-When you think the order in the brief is wrong, build the wireframe in the brief's order and describe the alternative in a note at the top of the file, with the reason. If the client agrees, the brief changes first, then the wireframe.
+When you think the order in the brief is wrong, build the wireframe in the brief's order and describe the alternative in a note at the top of the file, with the reason. If the founder agrees, the brief changes first, then the wireframe.

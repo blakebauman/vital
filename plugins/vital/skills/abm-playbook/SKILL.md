@@ -8,7 +8,7 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Build a focused account-based program that concentrates effort on a small set of high-value accounts and orchestrates marketing and sales against each buying committee. ABM inverts the funnel: pick the accounts first, then generate demand within them. Use for enterprise and upper mid-market motions — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`.
 
@@ -38,7 +38,7 @@ Design the plays that engage each account and role: executive outreach, tailored
 
 ## 5. Orchestration
 
-Define how marketing and the client's sales motion work as one on each account: shared account plan, agreed signals that trigger sales action, service-level handoffs, and a single view of account status. If the client has no sales team yet, note that ABM assumes founder-led or assisted selling and design for that.
+Define how marketing and the founder's sales motion work as one on each account: shared account plan, agreed signals that trigger sales action, service-level handoffs, and a single view of account status. If the founder has no sales team yet, note that ABM assumes founder-led or assisted selling and design for that.
 
 ## 6. Content and personalization
 

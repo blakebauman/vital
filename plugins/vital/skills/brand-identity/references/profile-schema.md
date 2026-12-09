@@ -46,9 +46,9 @@ One file, `.vital/design/brand-profile.json`. It is the only place visual values
 
 1. **No value without an origin.** `origin` is `observed`, `stated`, or `proposed`. For the first two, `source` names an entry in `sources`. For `proposed`, `source` is `null`.
 2. **Proposals never replace facts.** If the site uses one blue and you think another is better, keep the observed blue in its role and raise the alternative under `open_questions`.
-3. **`unverified` is a limit on a source, not an origin.** Record it in that source's `limits` and repeat it in your summary to the client.
-4. **Status moves one way on the client's word.** `draft` becomes `approved` only when the client says so. Any later change to a role, family, or logo rule returns the record to `draft`.
-5. **A pending palette is recorded as pending.** While the client has not chosen between palette candidates, `color.selection` is `"pending"`, `color.candidates` holds all of them, and `color.roles` holds the one you recommend so the board and later stages have something to read. Each candidate carries `name`, `structure`, its own `roles` and `contrast`, one line each for `says` and `costs`, and `recommended` (true on exactly one). When the client chooses, set `selection` to `"chosen"`, put the chosen roles in `color.roles`, empty `candidates`, and move the losers to `rejected`. A record with a pending selection cannot be `approved`.
+3. **`unverified` is a limit on a source, not an origin.** Record it in that source's `limits` and repeat it in your summary to the founder.
+4. **Status moves one way on the founder's word.** `draft` becomes `approved` only when the founder says so. Any later change to a role, family, or logo rule returns the record to `draft`.
+5. **A pending palette is recorded as pending.** While the founder has not chosen between palette candidates, `color.selection` is `"pending"`, `color.candidates` holds all of them, and `color.roles` holds the one you recommend so the board and later stages have something to read. Each candidate carries `name`, `structure`, its own `roles` and `contrast`, one line each for `says` and `costs`, and `recommended` (true on exactly one). When the founder chooses, set `selection` to `"chosen"`, put the chosen roles in `color.roles`, empty `candidates`, and move the losers to `rejected`. A record with a pending selection cannot be `approved`.
 6. **Dates are real.** `derived_from` carries the dates from `.vital/INDEX.md`; write `unknown` when there is none.
 
 ## Naming colour roles
@@ -68,10 +68,10 @@ Add a role only when a page needs a job none of these does, and give it a `use`.
 
 ## Type
 
-- Record the family the client actually uses, the fallback that is closest in width and x-height, and the weights in use.
-- `licence` states what the client told you about their right to use the face on the web. If you do not know, write `unknown` and add an open question; do not assume a face found on a page is licensed for new work.
+- Record the family the founder actually uses, the fallback that is closest in width and x-height, and the weights in use.
+- `licence` states what the founder told you about their right to use the face on the web. If you do not know, write `unknown` and add an open question; do not assume a face found on a page is licensed for new work.
 - The scale lists only the steps a page needs. Six is plenty.
 
 ## Logo
 
-List the files the client supplied, by path. Record clear space, minimum size, and the "never" list (stretching, recolouring, placing on a busy image) as the client states them. With no supplied files, `files` is empty and the board shows a labelled box where the mark goes.
+List the files the founder supplied, by path. Record clear space, minimum size, and the "never" list (stretching, recolouring, placing on a busy image) as the founder states them. With no supplied files, `files` is empty and the board shows a labelled box where the mark goes.
