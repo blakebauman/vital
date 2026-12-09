@@ -10,7 +10,7 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Help a founder decide whether to raise, then run the raise well if they do. A fundraise is a sales process with a specific buyer, a specific narrative, and a specific close — treat it like one.
 

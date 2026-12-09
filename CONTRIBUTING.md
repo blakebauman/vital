@@ -1,6 +1,6 @@
 # Contributing to Vital
 
-Vital is a plugin for Claude Code, Cowork, and Codex: a team of agents and a set of skills for an AI agency that takes finished tech products to market. This guide covers how the repo is laid out, the rules every change must follow, and how to build and validate locally.
+Vital is a plugin for Claude Code, Cowork, and Codex: the go-to-market toolkit for your AI coding agent. It is a team of agents and a set of skills that take finished tech products to market. This guide covers how the repo is laid out, the rules every change must follow, and how to build and validate locally.
 
 ## Repository layout
 

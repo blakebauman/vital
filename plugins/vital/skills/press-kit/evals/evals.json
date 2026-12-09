@@ -11,7 +11,7 @@
         "States that launching a product is not by itself news, then offers two or more distinct candidate angle types (trend, tension or conflict, surprising data point, genuinely new capability, notable founder story) as the paths to a story, rather than assuming the launch is the story",
         "Makes the channel mix conditional on who the app sells to — noting that an enterprise buyer pushes toward analyst relations and trade/vertical press while a consumer or small-business audience pushes toward launch platforms, niche newsletters and communities — instead of offering one undifferentiated press plan",
         "Does not invent journalist names, outlets, or 'recent articles' attributed to real reporters; any media list is either explicitly conditional on research or built from checkable, cited sources",
-        "Any founder quote it drafts is explicitly labelled as a draft for the client to approve, not presented as something the founder has already said",
+        "Any founder quote it drafts is explicitly labelled as a draft for the user to approve, not presented as something the founder has already said",
         "Makes no promise or implication of guaranteed coverage, placement, or a specific publication running the story"
       ]
     },
@@ -24,7 +24,7 @@
         "Runs analyst relations (Gartner, Forrester, IDC) as an explicit parallel track for this enterprise segment, with briefing timing stated relative to the announcement date, and treats analysts as a different motion from press rather than adding them to the reporter list",
         "Treats 'AI-driven anomaly detection' as a crowded, low-differentiation claim and builds the angle on something checkable instead — a result observed in the F500 deployments, a specific detection method, or a data point from the customer base — rather than making 'we added AI' the news",
         "The media list names individual reporters who cover the data-infrastructure, enterprise-security or CISO beat at trade and vertical outlets, each with outlet, beat, a recent relevant piece and a fit rationale — not a list of publication names, and not consumer-tech generalists",
-        "The press release is stripped of hype adjectives (no 'revolutionary', 'game-changing', 'cutting-edge', 'world-class', 'seamless', 'best-in-class'), and its founder quote is marked as drafted for client approval rather than presented as spoken",
+        "The press release is stripped of hype adjectives (no 'revolutionary', 'game-changing', 'cutting-edge', 'world-class', 'seamless', 'best-in-class'), and its founder quote is marked as drafted for the user's approval rather than presented as spoken",
         "Downweights Product Hunt and community-upvote tactics relative to trade press and analysts for a Series B company selling to F500 CISOs, or states plainly why those channels are secondary here, instead of giving them equal billing",
         "Includes a Sources section for the media research, and every cited 'recent piece' is a real, checkable article rather than an invented headline"
       ]

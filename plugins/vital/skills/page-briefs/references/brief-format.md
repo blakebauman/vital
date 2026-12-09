@@ -41,12 +41,12 @@ Button: …
 ### 2. proof
 Heading: …
 Body: …
-[OPEN: two customer names with permission to publish — client's head of sales]
+[OPEN: two customer names with permission to publish — head of sales]
 
 ## Proof
 | Claim on this page | Evidence | Status |
 | --- | --- | --- |
-| "Set up in a day" | onboarding data, Q4 | confirmed by client |
+| "Set up in a day" | onboarding data, Q4 | confirmed by founder |
 | "Trusted by banks" | — | OPEN |
 
 ## Imagery

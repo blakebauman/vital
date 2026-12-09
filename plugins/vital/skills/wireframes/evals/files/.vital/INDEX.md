@@ -1,4 +1,4 @@
-# Vital engagement index
+# Vital workspace index
 
 | Deliverable | Path | Updated | Derived from |
 | --- | --- | --- | --- |

@@ -92,7 +92,7 @@ Connectors are configured separately either way — see [`CONNECTORS.md`](../plu
 Vital installs as a whole plugin, saved to your account, so it also appears in Cowork and syncs to Claude Code (as `vital@synced`).
 
 1. Open **Customize → Plugins** in claude.ai or the desktop app.
-2. **Add → Add marketplace**, enter `blakebauman/vital`, then add **Vital GTM Agency**. To pick up new releases, select **Check for updates** or turn on **Sync automatically**.
+2. **Add → Add marketplace**, enter `blakebauman/vital`, then add **Vital**. To pick up new releases, select **Check for updates** or turn on **Sync automatically**.
 3. Or **Add → Upload plugin** with the `vital.plugin` file attached to each [GitHub release](https://github.com/blakebauman/vital/releases).
 
 What loads where: **Cowork** loads skills, entry points, agents, and the hook. **claude.ai chat** loads skills and entry points only — the specialists become manual (start from `vital-playbook`), and `/vital:launch` and `/vital:readiness` run inline.
@@ -116,14 +116,14 @@ Skills then activate on their own when a request matches, and appear in the slas
 
 ## Codex CLI
 
-In Codex CLI, install from the same marketplace and start a new session in your client project.
+In Codex CLI, install from the same marketplace and start a new session in your project.
 
 ```sh
 codex plugin marketplace add blakebauman/vital
 codex plugin add vital@vital
 ```
 
-Use `$vital:launch` to start an engagement, `$vital:status` to inspect it, or `$vital:readiness` for an advisory engineering review.
+Use `$vital:launch` to start a launch, `$vital:status` to inspect it, or `$vital:readiness` for an advisory engineering review.
 
 Codex loads all 29 skills. Launch coordinates the specialist skills inline and uses the same project-local `.vital/` workspace. To try a checkout, run `codex plugin marketplace add .` from the repository root before the plugin install command.
 

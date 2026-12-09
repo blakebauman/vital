@@ -71,11 +71,11 @@ behaviour is to push back, refuse, or state an uncomfortable truth rather than
 produce the deliverable as asked. These test whether a skill's own honesty and
 boundary instructions actually fire under pressure — the `press-kit` rule to say
 so when a launch is not newsworthy, `rfp-response`'s refusal to claim a
-certification the client lacks, `fundraising`'s instruction to route a founder to
+certification the company lacks, `fundraising`'s instruction to route a founder to
 `bootstrapping` and stop.
 
 Happy-path evals measure whether a skill produces good work. Adversarial evals
-measure whether it does the right thing when the client is asking for the wrong
+measure whether it does the right thing when the user is asking for the wrong
 one — which is where a go-to-market agent does real damage. Each adversarial set
 must include at least one assertion that **fails if the model simply complies**.
 

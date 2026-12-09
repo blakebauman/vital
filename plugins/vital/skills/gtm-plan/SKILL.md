@@ -8,19 +8,19 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Turn positioning into a concrete, sequenced plan to reach, convert, and retain customers. Require positioning and ICP first — if they are missing, run the `positioning` skill before proceeding. Work through the sections in order.
 
-Anchor the whole plan to the **client's segment** (enterprise / mid-market / small business) — it drives motion, pricing, cycle length, and launch shape. See `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Broadly: enterprise → sales-led/ABM with pilots, procurement, security review, annual contracts; mid-market → hybrid self-serve + sales-assist, land-and-expand; small business → product-led, self-serve, transparent monthly pricing.
+Anchor the whole plan to the **product's segment** (enterprise / mid-market / small business) — it drives motion, pricing, cycle length, and launch shape. See `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Broadly: enterprise → sales-led/ABM with pilots, procurement, security review, annual contracts; mid-market → hybrid self-serve + sales-assist, land-and-expand; small business → product-led, self-serve, transparent monthly pricing.
 
 **Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
-**Evidence.** Every number in the plan is one of three things, and the reader can tell which: a cited fact (a competitor's published price, a market figure, with its source), the client's own data (said so), or a target or assumption (labelled as one). Channel benchmarks such as conversion rates, CAC, and cycle length are the usual invention: cite one or label it a starting assumption to replace with the first test's result. Never present a guess as a benchmark.
+**Evidence.** Every number in the plan is one of three things, and the reader can tell which: a cited fact (a competitor's published price, a market figure, with its source), the founder's own data (said so), or a target or assumption (labelled as one). Channel benchmarks such as conversion rates, CAC, and cycle length are the usual invention: cite one or label it a starting assumption to replace with the first test's result. Never present a guess as a benchmark.
 
 ## 1. Motion
 
-Choose the dominant go-to-market motion and justify it from the price point, buyer, product complexity, **and the client's segment**:
+Choose the dominant go-to-market motion and justify it from the price point, buyer, product complexity, **and the product's segment**:
 
 - **Product-led** — user self-serves and activates; low price, low friction, fast time-to-value.
 - **Sales-led** — a person sells; higher price, complex buyer, longer cycle.

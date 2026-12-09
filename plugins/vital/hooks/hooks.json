@@ -1,5 +1,5 @@
 {
-  "description": "Surface the client's .vital/ engagement index at session start so every agent reads before it generates.",
+  "description": "Surface the project's .vital/ index at session start so every agent reads before it generates.",
   "hooks": {
     "SessionStart": [
       {

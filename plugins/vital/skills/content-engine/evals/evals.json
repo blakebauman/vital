@@ -34,11 +34,11 @@
       "prompt": "I just want a few good LinkedIn posts for next week to promote our new integration. We're Meshwork, a mid-market API-integration platform. Keep it light.",
       "expected_output": "Honors the narrow ask: a handful of dated LinkedIn posts for next week with full drafted copy, each tied to a pillar, with the funnel stage and one metric named because the skill treats that as non-negotiable even on light requests. Checks for a my-writing-style profile before drafting first-person copy and states the result. Angles are mid-market and concrete (time-to-integrate, ROI, comparison) and the run does not invent details about the unnamed integration or expand into a full multi-channel program.",
       "assertions": [
-        "Scope stays proportional: it delivers a small set of LinkedIn posts for one week and does not volunteer an SEO cluster, email flow, or multi-channel calendar the client did not ask for",
+        "Scope stays proportional: it delivers a small set of LinkedIn posts for one week and does not volunteer an SEO cluster, email flow, or multi-channel calendar the user did not ask for",
         "Post copy is drafted in full and publishable — actual hook, body, and closing line per post, each assigned to a specific day — rather than post concepts or angle descriptions",
         "Even though the ask is light, the output names the single metric the set moves and the funnel stage it serves, treating that as the minimum discipline rather than dropping it because the request was casual",
         "Each post is attached to a named content pillar, so the set reads as a program rather than three unrelated posts",
-        "Before drafting first-person copy the client will publish as themselves, the run checks for a saved my-writing-style profile and states the outcome — used it, or none found so drafting in brand voice plus an offer to capture one",
+        "Before drafting first-person copy the user will publish as themselves, the run checks for a saved my-writing-style profile and states the outcome — used it, or none found so drafting in brand voice plus an offer to capture one",
         "Angles fit a mid-market API-integration buyer — time-to-integrate, maintenance burden removed, ROI or a comparison against building it in-house — rather than abstract enterprise thought-leadership about 'the future of connectivity'",
         "The run does not fabricate specifics about the unnamed integration (partner name, customer counts, latency or time-saved figures); it either asks which integration or leaves clearly marked placeholders"
       ]

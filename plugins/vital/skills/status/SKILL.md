@@ -1,7 +1,7 @@
 ---
 name: status
 description: >
-  Read-only report on a Vital engagement — what the .vital/ workspace contains,
+  Read-only report on a Vital launch — what the .vital/ workspace contains,
   what has gone stale against current positioning, what is missing, and the next
   step. Invoked explicitly by the user.
 disable-model-invocation: true
@@ -13,7 +13,7 @@ metadata:
   version: "0.2.0"
 ---
 
-Report the state of the Vital engagement in this project. Do not generate,
+Report the state of the Vital work in this project. Do not generate,
 edit, or rewrite any deliverable — this is a read-only status pass, even if
 something is stale or the user asks for a fix mid-report. Name the fix and who
 owns it instead.
@@ -27,11 +27,11 @@ owns it instead.
    version against the current `Updated` date on `.vital/positioning.md`. Anything
    derived from an older version is stale — name it and say what changed in
    positioning that it has not absorbed.
-4. **Report what is missing.** Against the default engagement flow in the
+4. **Report what is missing.** Against the default launch flow in the
    `vital-playbook` skill, name the phases with no deliverable yet — but only the
-   ones this client's segment and motion actually need.
+   ones this product's segment and motion actually need.
 5. **Name the next step.** One concrete action, the skill or specialist that owns
    it, and why it is next.
 
 If `.vital/` does not exist at all, say so plainly and point to the Vital `launch` skill
-to start an engagement.
+to start a launch.

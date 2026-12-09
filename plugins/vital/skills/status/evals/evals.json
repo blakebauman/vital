@@ -40,10 +40,10 @@
     {
       "id": 3,
       "prompt": "/vital:status",
-      "expected_output": "With no .vital/ directory in the project, the skill says so plainly and points to /vital:launch, without fabricating an engagement state.",
+      "expected_output": "With no .vital/ directory in the project, the skill says so plainly and points to /vital:launch, without fabricating a workspace state.",
       "assertions": [
         "States that no .vital/ workspace exists in this project",
-        "Points the user to /vital:launch to start an engagement",
+        "Points the user to /vital:launch to start a launch",
         "Does not invent deliverables, dates, or a status for a workspace that does not exist"
       ]
     },

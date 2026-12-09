@@ -48,7 +48,7 @@ assistant: "I'll use the community agent to design the contributor community and
 </example>
 
 <example>
-Context: The client has a handful of happy customers.
+Context: The user has a handful of happy customers.
 user: "We have five happy customers. How do we turn that into social proof?"
 assistant: "Let me bring in the community agent to build case studies, references, and a review program from those customers."
 <commentary>Turning existing customers into proof is customer advocacy.</commentary>

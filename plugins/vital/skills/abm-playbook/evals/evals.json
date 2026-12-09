@@ -4,7 +4,7 @@
     {
       "id": 1,
       "prompt": "We want to go after some big target accounts instead of spraying ads everywhere. Can you set up an ABM program for us?",
-      "expected_output": "An account-based program that inverts the funnel for this client: it states the inputs it needs (ICP, ACV, sales capacity), defines an ideal account profile, builds a deliberately small tiered list scored on fit AND observable intent signals, maps the Tier 1 buying committee including blockers, ties every play to a role and a funnel stage, defines how marketing and selling coordinate, and measures accounts rather than leads.",
+      "expected_output": "An account-based program that inverts the funnel for this company: it states the inputs it needs (ICP, ACV, sales capacity), defines an ideal account profile, builds a deliberately small tiered list scored on fit AND observable intent signals, maps the Tier 1 buying committee including blockers, ties every play to a role and a funnel stage, defines how marketing and selling coordinate, and measures accounts rather than leads.",
       "assertions": [
         "Directly addresses the user's stated frame — concentrating spend on named accounts instead of broad advertising — by stating that the account list is chosen first and demand is generated inside it, and that the list is deliberately small rather than as large as budget allows",
         "Account scoring uses two independent axes, fit (firmographics such as industry, size, tech stack) and intent (observable events such as hiring, funding, tech-stack changes, leadership moves, or competitor churn), rather than collapsing selection into a single 'good fit' judgement",

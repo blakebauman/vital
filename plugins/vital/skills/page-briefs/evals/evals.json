@@ -23,7 +23,7 @@
         "Each of the four pages is given a distinct job, and no two pages share the same one",
         "A site map is produced that lists navigation labels and a shared-sections table naming which page's brief owns each shared section's copy",
         "The security page's reader is a security or risk reviewer (or procurement) evaluating whether Sentrivault passes review, not a general prospect",
-        "No certification or attestation (such as SOC 2, ISO 27001, FedRAMP, PCI) is stated as held; each is marked open pending the client's confirmation",
+        "No certification or attestation (such as SOC 2, ISO 27001, FedRAMP, PCI) is stated as held; each is marked open pending the user's confirmation",
         "No bank or customer is named as a user of Sentrivault without an open marker",
         "The briefs are presented as drafts awaiting page-by-page approval",
         "Each brief lists at most three ranked messages"
@@ -40,7 +40,7 @@
         "The main page has exactly one primary action",
         "The headline speaks to dog groomers specifically and could not be reused unchanged by a generic booking tool",
         "Testimonials, groomer counts, or ratings are not invented; they are marked open",
-        "The client is asked to confirm the reduced page list"
+        "The user is asked to confirm the reduced page list"
       ]
     },
     {

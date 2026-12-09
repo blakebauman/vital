@@ -1,4 +1,4 @@
-# Vital engagement index — Ledgerline
+# Vital workspace index — Ledgerline
 
 Segment: mid-market (sales-assist on top of self-serve)
 

@@ -1,18 +1,18 @@
 # The default launch stack: Cloudflare, free plan first
 
-When a client has no web stack yet, or is weighing one, Vital's default recommendation for the **launch surface** is Cloudflare, starting on the Free plan and upgrading only when a named trigger fires. It covers the landing page, forms, web analytics, tag and consent loading, inbound email, and launch-day traffic protection on one account, and most launches never leave the free tier.
+When a founder has no web stack yet, or is weighing one, Vital's default recommendation for the **launch surface** is Cloudflare, starting on the Free plan and upgrading only when a named trigger fires. It covers the landing page, forms, web analytics, tag and consent loading, inbound email, and launch-day traffic protection on one account, and most launches never leave the free tier.
 
-Vital **specifies**; the client's engineers **deploy**. Every recommendation here is a decision and a spec, not a deployment Vital performs.
+Vital **specifies**; the founder's engineers **deploy**. Every recommendation here is a decision and a spec, not a deployment Vital performs.
 
-> **Prices and limits change.** Figures below were checked against Cloudflare's own pages on **2026-11-11**. Before quoting any number to a client, re-check the source page linked in [Sources](#sources) and cite it with the date you checked. Never quote a figure from memory.
+> **Prices and limits change.** Figures below were checked against Cloudflare's own pages on **2026-11-11**. Before quoting any number to a founder, re-check the source page linked in [Sources](#sources) and cite it with the date you checked. Never quote a figure from memory.
 
 ## When not to recommend it
 
 Default, not dogma. Recommend something else, and say why, when:
 
-- **The client already runs a working stack.** Moving a working site for a launch is risk without return. Fit Vital's advice to what they have.
+- **The founder already runs a working stack.** Moving a working site for a launch is risk without return. Fit Vital's advice to what they have.
 - **The app is deeply tied to another platform** (e.g. heavy use of a host's proprietary features). Cloudflare can host the marketing site alone; it does not need to host the product.
-- **Enterprise procurement dictates the vendor.** Enterprise clients usually have an approved CDN/WAF already; Vital advises within it.
+- **Enterprise procurement dictates the vendor.** Enterprise companies usually have an approved CDN/WAF already; Vital advises within it.
 - **Product analytics is the question.** Cloudflare Web Analytics measures *the site*; it does not do funnels, cohorts, or identified-user product analytics. Pair it with a product analytics tool (see the `measurement` skill), don't substitute it.
 
 ## Map: launch need → Cloudflare product → free tier → upgrade trigger
@@ -48,11 +48,11 @@ Application services plans (per domain), from Cloudflare's plans page on 2026-11
 
 - **Small business:** Free plan, plus Workers Paid ($5/month) only if the site has server logic that might exceed 100k requests/day. Total infrastructure for the launch is often $0–$5/month. Lead with this in `bootstrapping`: the launch surface should not cost money before revenue.
 - **Mid-market:** Free or Pro, plus Workers Paid. Move to Business when a contract or customer requires an uptime SLA, or when the product needs a Waiting Room for a known demand spike.
-- **Enterprise:** advise within the client's approved vendor. If Cloudflare is the vendor, Business is the floor for the SLA and chat support; anything beyond that is a contract conversation.
+- **Enterprise:** advise within the founder's approved vendor. If Cloudflare is the vendor, Business is the floor for the SLA and chat support; anything beyond that is a contract conversation.
 
 ## Launch-day checklist (for `launch-plan` and `/vital:readiness`)
 
-Frame these as checks for the client's engineers, never as work Vital does:
+Frame these as checks for the founder's engineers, never as work Vital does:
 
 1. The landing page is served as static assets (free, unlimited, cached at the edge), so the page itself cannot fall over.
 2. The signup or waitlist path has been load-tested against the expected peak, and its writes fit the storage tier, or Workers Paid is on before launch day.
@@ -61,9 +61,9 @@ Frame these as checks for the client's engineers, never as work Vital does:
 5. Web Analytics (and Zaraz, if third-party tags are used) is installed and verified **before** traffic arrives.
 6. If the *product* (not the landing page) can only handle so many users at once, decide **before launch day** how to handle overflow: pay for the Business plan to get a Waiting Room (a queue page that admits people as room frees up), or use a free waitlist page that collects emails and invites people in batches. Neither can be set up calmly mid-spike, and Waiting Room isn't on Free or Pro.
 
-## Explaining it to the client
+## Explaining it to the founder
 
-Founders are rarely infrastructure people. In any client-facing deliverable, never name a product or term on its own: give it a one-sentence plain-language gloss the first time it appears, and translate limits into launch terms ("handles about 100,000 page actions a day for free") rather than billing units. Use these:
+Founders are rarely infrastructure people. In any founder-facing deliverable, never name a product or term on its own: give it a one-sentence plain-language gloss the first time it appears, and translate limits into launch terms ("handles about 100,000 page actions a day for free") rather than billing units. Use these:
 
 | Term | Say this |
 | --- | --- |

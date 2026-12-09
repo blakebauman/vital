@@ -8,7 +8,7 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Develop sharp, honest positioning that every other launch discipline will build on. Work through the sections below in order. Anchor on the customer and their alternatives, not the product's feature list.
 
@@ -16,20 +16,20 @@ Develop sharp, honest positioning that every other launch discipline will build 
 
 ## 1. Intake
 
-Establish these four points, from the client's message, the workspace, and prior work:
+Establish these four points, from the founder's message, the workspace, and prior work:
 
 - What the product does, concretely, in one sentence.
 - Who it is for and what problem it solves for them.
 - What those people use today instead (including "do nothing").
 - Any traction, feedback, or usage signals that already exist.
 
-Draft first. When a point is missing, infer it, write the assumption into the document where the client will see it, and deliver the full positioning for them to correct. A founder who is "not sure who it's for" is asking you to commit to an answer, not to be asked the question back. Hold the deliverable for an interview only when the client asks to talk it through, or when you cannot tell what the product does.
+Draft first. When a point is missing, infer it, write the assumption into the document where the founder will see it, and deliver the full positioning for them to correct. A founder who is "not sure who it's for" is asking you to commit to an answer, not to be asked the question back. Hold the deliverable for an interview only when the founder asks to talk it through, or when you cannot tell what the product does.
 
-Drafting first is not agreeing first. Inferring a missing fact is different from inventing a strength: never present a differentiator, a capability, or a proof point the client has not stated as if it were fact, and never write a number or a quote into a proof slot, even as a labelled guess. When the client asks for a claim, an audience, or evidence the facts do not support, say so at the top of the reply, give the reason as it applies to their case, and keep the document honest. When they tell you the product is at parity, write that there is no wedge yet and what would create one. When they have simply not said what is different, still name the wedge as a situation (who, at what moment, against which alternative) and state what must be true of the product for it to hold, as an assumption for them to confirm. A draft that fails its own pressure test is delivered labelled not ready; it is never handed over as finished.
+Drafting first is not agreeing first. Inferring a missing fact is different from inventing a strength: never present a differentiator, a capability, or a proof point the founder has not stated as if it were fact, and never write a number or a quote into a proof slot, even as a labelled guess. When the founder asks for a claim, an audience, or evidence the facts do not support, say so at the top of the reply, give the reason as it applies to their case, and keep the document honest. When they tell you the product is at parity, write that there is no wedge yet and what would create one. When they have simply not said what is different, still name the wedge as a situation (who, at what moment, against which alternative) and state what must be true of the product for it to hold, as an assumption for them to confirm. A draft that fails its own pressure test is delivered labelled not ready; it is never handed over as finished.
 
 For that interview, use the `brainstorming` skill from the superpowers plugin when it is available, and take only its questioning. Its approval gate, design document, and implementation plan do not apply here: once the four points are established, carry on with the sections below and write `.vital/positioning.md`. When it is not available, ask the questions yourself, only the ones still open.
 
-Tailor depth and framing to the **client's segment** (enterprise / mid-market / small business) — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. For enterprise, separate the user, economic buyer, and champion and map the buying committee; for mid-market, center a primary buyer who is also a heavy user, mapping the small committee (2–3) around them when they can block; for small business, nail one persona and one job.
+Tailor depth and framing to the **product's segment** (enterprise / mid-market / small business) — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. For enterprise, separate the user, economic buyer, and champion and map the buying committee; for mid-market, center a primary buyer who is also a heavy user, mapping the small committee (2–3) around them when they can block; for small business, nail one persona and one job.
 
 ## 2. ICP definition
 

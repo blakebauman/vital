@@ -9,7 +9,7 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Help a founder build a strong company without giving up equity — deliberately, not as a fallback. Bootstrapping trades speed for control and optionality; done well it produces a durable, profitable business and keeps every future path open (including raising later from strength).
 

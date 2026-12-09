@@ -8,11 +8,11 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Turn positioning into the verbal identity: the value proposition, the message hierarchy, the voice, and (when needed) the name. Require positioning first — pull it from the project or run the `positioning` skill. Do the parts the request calls for.
 
-Tune the message and voice to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise messaging is credible and proof-heavy with security/compliance/integration pillars and low hype; mid-market is benefit-forward with proof close behind; small-business messaging is plain, direct, and outcome-first with a warmer voice.
+Tune the message and voice to the **product's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise messaging is credible and proof-heavy with security/compliance/integration pillars and low hype; mid-market is benefit-forward with proof close behind; small-business messaging is plain, direct, and outcome-first with a warmer voice.
 
 **Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
@@ -37,7 +37,7 @@ Build top-down; do not move to a lower level until the one above is sharp.
 
 1. Generate broadly across naming approaches: descriptive, evocative, invented, metaphor, founder/real-word. Aim wide before filtering.
 2. Screen the shortlist for meaning, memorability, pronounceability, spelling-on-hearing, and rough .com/handle availability.
-3. Deliver a shortlist of five to eight with a one-line rationale each and any obvious risks flagged. Note that you cannot perform legal trademark clearance — recommend the client do so before committing.
+3. Deliver a shortlist of five to eight with a one-line rationale each and any obvious risks flagged. Note that you cannot perform legal trademark clearance — recommend the founder do so before committing.
 
 ## Output
 

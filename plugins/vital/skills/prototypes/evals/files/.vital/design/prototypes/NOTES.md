@@ -5,7 +5,7 @@
 Variants: a (outcome leads: the headline with ten days drawn, three filled) · b (product leads: a product screen starts on the first screen)
 Question tested: on the first screen, does a finance buyer need to see the outcome or the product?
 
-Status: round 1 shown, awaiting the client's choice. Not approved.
+Status: round 1 shown, awaiting the founder's choice. Not approved.
 
 Inputs: `.vital/design/briefs/home.md` (approved 2026-01-15), `.vital/design/brand-profile.json` (approved 2026-01-12).
 

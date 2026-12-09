@@ -9,15 +9,15 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
-Turn existing customers into the most credible growth engine the client has: proof that closes new deals, references that unblock enterprise buyers, and advocacy that compounds. Customer marketing starts after there are customers with real outcomes — confirm the client has willing, successful customers before building programs. Anchor to the client's segment — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`.
+Turn existing customers into the most credible growth engine the founder has: proof that closes new deals, references that unblock enterprise buyers, and advocacy that compounds. Customer marketing starts after there are customers with real outcomes — confirm the founder has willing, successful customers before building programs. Anchor to the product's segment — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`.
 
 **Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
 ## 1. Identify the proof
 
-Map the customers worth featuring: who got a real, quantifiable outcome, who is willing to go public, and who represents an ICP the client wants more of. Prioritize stories that mirror the target buyer — a prospect believes a customer who looks like them. For each candidate note the outcome, the metric, the segment fit, and the reference willingness (logo only, quote, full story, live reference call).
+Map the customers worth featuring: who got a real, quantifiable outcome, who is willing to go public, and who represents an ICP the founder wants more of. Prioritize stories that mirror the target buyer — a prospect believes a customer who looks like them. For each candidate note the outcome, the metric, the segment fit, and the reference willingness (logo only, quote, full story, live reference call).
 
 ## 2. Case studies
 
@@ -25,11 +25,11 @@ Build case studies in the proven structure: the customer and their context, the 
 
 ## 3. Testimonials & social proof
 
-Collect and place testimonials where they convert: pricing page, landing pages, checkout, sales decks. Design a lightweight system to capture them (post-onboarding, post-win, NPS promoters) and a bank the client can reuse. Match the testimonial to the objection it answers at each page.
+Collect and place testimonials where they convert: pricing page, landing pages, checkout, sales decks. Design a lightweight system to capture them (post-onboarding, post-win, NPS promoters) and a bank the founder can reuse. Match the testimonial to the objection it answers at each page.
 
 ## 4. Reviews (review-site presence)
 
-For categories where buyers check review sites (G2, Capterra, TrustRadius, app stores), design a review-generation program: which sites matter for this ICP and segment, when and how to ask (trigger on a success moment, never incentivize a *positive* review specifically), and how to respond to reviews. Research the client's current presence and the category leaders with web search; cite what you find. Reviews are enterprise trust signals and SEO surface, so treat them as an ongoing program, not a one-time push.
+For categories where buyers check review sites (G2, Capterra, TrustRadius, app stores), design a review-generation program: which sites matter for this ICP and segment, when and how to ask (trigger on a success moment, never incentivize a *positive* review specifically), and how to respond to reviews. Research the founder's current presence and the category leaders with web search; cite what you find. Reviews are enterprise trust signals and SEO surface, so treat them as an ongoing program, not a one-time push.
 
 ## 5. Reference program
 
