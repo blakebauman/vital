@@ -17,6 +17,8 @@ Match the content program to the **client's segment** — see `${CLAUDE_PLUGIN_R
 
 **Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
+**Evidence.** Search volumes, keyword difficulty, and benchmark rates (open, click, engagement) come from a named tool or source, or are labelled estimates. Never write a search volume you did not look up; without a tool, rank clusters by intent and say volumes are unmeasured. Program metrics are targets, labelled as targets.
+
 ## 1. Objective and funnel map
 
 State the objective (build pre-launch audience, drive launch signups, activate users, retain) and which funnel stage it serves: awareness, consideration, activation, or retention. Keep effort balanced across stages rather than piling all of it on awareness.
@@ -47,4 +49,4 @@ Identify at least one loop where output feeds input (referral, user-generated co
 
 ## Output
 
-Deliver the objective and funnel map, content pillars, a dated calendar, and the specific campaign/SEO/email/social plans requested — with real draft copy where it helps and the metric each program moves. When you draft first-person copy, note whether a `my-writing-style` profile was found and used. Route graphics to the `design-brief` skill. Deliver the calendar as a spreadsheet via the `xlsx` skill when available, and as a dated markdown table otherwise — the calendar must always ship in some form. Offer to set up recurring scheduled tasks for ongoing content cadence if the host supports scheduling. Save the plan to `.vital/marketing.md`.
+Deliver the objective and funnel map, content pillars, a dated calendar, and the specific campaign/SEO/email/social plans requested — with real draft copy where it helps and the metric each program moves. Include a Sources section for any figure you looked up. When you draft first-person copy, note whether a `my-writing-style` profile was found and used. Route graphics to the `design-brief` skill. Deliver the calendar as a spreadsheet via the `xlsx` skill when available, and as a dated markdown table otherwise — the calendar must always ship in some form. Offer to set up recurring scheduled tasks for ongoing content cadence if the host supports scheduling. Save the plan to `.vital/marketing.md`.

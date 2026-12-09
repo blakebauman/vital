@@ -14,6 +14,8 @@ Build a coordinated launch: the timeline, the assets, the channels, and the owne
 
 **Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
+**Evidence.** The goal's number is a target and is labelled as one; say what it is based on (the client's list size, last launch, current traffic) or that it is a guess to revisit. Launch-platform rules, posting times, and embargo norms change: check the platform's current rules and cite them, or mark the item "verify before launch day". Never present an expected result (upvotes, signups, coverage) as likely without saying what it rests on.
+
 ## 1. Define the launch
 
 Establish the launch type and goal:

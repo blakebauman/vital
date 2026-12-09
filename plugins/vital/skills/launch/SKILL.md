@@ -13,6 +13,8 @@ metadata:
   version: "0.2.0"
 ---
 
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+
 Run a Vital engagement for: **$ARGUMENTS** (in Codex, use the request accompanying the skill invocation)
 
 Use the `vital-lead` agent as the managing partner. If that agent is not
@@ -34,7 +36,10 @@ with the skill that owns it instead of delegating to an agent. Either way:
    sales playbook or a partner program.
 4. **Run each phase** with its owning skill. When the specialist agent is available, brief it with the relevant workspace files.
 5. **Synthesize** into one launch plan with timeline, owners, and next actions,
-   saved to `.vital/` with the index updated.
+   saved to `.vital/` with the index updated. Work from the deliverable files,
+   not from summaries of them, and run the builder check in
+   `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/builder-check.md`
+   on the positioning and the plan before handing them over.
 
 Vital launches; the client builds. If the request is really to build, fix, or
 ship the product, say so and redirect it — offer the Vital `readiness` advisory
