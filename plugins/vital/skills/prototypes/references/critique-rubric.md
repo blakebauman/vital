@@ -1,6 +1,6 @@
 # Critique rubric
 
-Run this on every variant before the client sees it, and again after every round of changes. Use it whenever impeccable's own critique is not available, and tell the client which one you used.
+Run this on every variant before the founder sees it, and again after every round of changes. Use it whenever impeccable's own critique is not available, and tell the founder which one you used.
 
 Each check is pass or fail, with the evidence written down. Fix a fail before showing the page. If you cannot fix it (the cause is in the brief or the brand record), show the page with the failure stated plainly.
 
@@ -22,7 +22,7 @@ Read the page as headings alone, top to bottom.
 - Sizes follow importance: nothing outranks the `<h1>`, and no two neighbouring sections compete at the same weight.
 - There is exactly one primary action style, and it is used only for the brief's primary action.
 
-## 3. It is the client's brand, and only that
+## 3. It is the founder's brand, and only that
 
 - Every colour, family, spacing step, and radius in the file is a token from `:root`; search for raw hex values and pixel sizes outside it.
 - Every token traces to the brand record, or is listed in `NOTES.md` as a proposed addition.
@@ -33,7 +33,7 @@ Read the page as headings alone, top to bottom.
 Swap the logo for a competitor's in your head. If the page still works, it fails.
 
 - No machine-default look: a cyan-to-purple or purple-to-blue gradient, a frosted-glass hero panel, a default system or Inter display face chosen by nobody, identical three-up icon cards carrying the whole page.
-- At least one decision on the page comes from this client's positioning and would be wrong for a competitor. Name it.
+- At least one decision on the page comes from this product's positioning and would be wrong for a competitor. Name it.
 - No invented proof: every logo, quote, and number is confirmed in the brief's Proof table or is a visible `[OPEN]` marker.
 
 ## 5. It holds up
@@ -45,6 +45,6 @@ Swap the logo for a competitor's in your head. If the page still works, it fails
 
 ## Reporting
 
-Give the client one line per variant: the count of checks passed, what you fixed before showing, and anything still failing with its cause. Record the same line in `NOTES.md` for the round.
+Give the founder one line per variant: the count of checks passed, what you fixed before showing, and anything still failing with its cause. Record the same line in `NOTES.md` for the round.
 
-A variant that passes all five is ready to be judged. It is not thereby approved; only the client approves.
+A variant that passes all five is ready to be judged. It is not thereby approved; only the founder approves.

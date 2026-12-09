@@ -4,7 +4,7 @@ Reference for the `press-kit` skill. Show HN (`https://news.ycombinator.com/show
 
 ## 1. Qualify before you draft
 
-Show HN is for **something you made that other people can play with**. Run the gate before writing a single line of copy, and give the client a straight verdict.
+Show HN is for **something you made that other people can play with**. Run the gate before writing a single line of copy, and give the founder a straight verdict.
 
 Qualifies:
 
@@ -24,7 +24,7 @@ Two more disqualifiers that are not rules but are reliably fatal:
 - **A demo behind a signup wall.** The rules ask you to make it easy to try without barriers such as signups or emails. A launch that opens with an email gate gets its top comment about the email gate.
 - **Nothing technically interesting.** HN's readership is engineers. A CRUD app with a nice UI and no interesting decision behind it gets ignored, not attacked.
 
-If the client fails the gate, say so plainly and redirect: ship the thing that qualifies first, post an "Ask HN" or a technical write-up as a regular submission instead, or use Product Hunt and niche communities where a polished-but-ordinary product does fine. Posting anyway is worse than not posting — a flagged or ignored Show HN burns the one clean shot.
+If the founder fails the gate, say so plainly and redirect: ship the thing that qualifies first, post an "Ask HN" or a technical write-up as a regular submission instead, or use Product Hunt and niche communities where a polished-but-ordinary product does fine. Posting anyway is worse than not posting — a flagged or ignored Show HN burns the one clean shot.
 
 ## 2. The title
 
@@ -36,7 +36,7 @@ Format: `Show HN: <plain description of the thing>`. That is the whole formula.
 - Keep it short — HN's title field caps at 80 characters, and short titles read better on the front page anyway.
 - If it's an unusual implementation, the implementation is often the better title: `Show HN: I wrote a BitTorrent client in 500 lines of Rust`.
 
-Write three or four candidate titles and pick with the client. The title does most of the work.
+Write three or four candidate titles and pick with the founder. The title does most of the work.
 
 ## 3. The link and the demo
 
@@ -52,7 +52,7 @@ The URL should land on the thing itself, not a marketing page about the thing. B
 
 **The founder writes this, not Vital.** HN's comment guidelines ask people not to post AI-generated or AI-edited text, and the thread's whole value is that a real maker is answering. So the deliverable here is *not* pasteable prose — it's a brief the founder writes from.
 
-Give the client:
+Give the founder:
 
 - The four or five things the comment must cover, in order.
 - The specific facts to include, pulled from the workspace.
@@ -95,7 +95,7 @@ These are not tone advice; they are rules that get accounts and domains banned, 
 - **No delete-and-repost** to reset a bad start, and no resubmitting something that was killed.
 - **No AI-written comments** posted as the founder's own words.
 
-If a client asks for any of this, refuse it specifically, name the consequence, and offer the honest substitute — ask people who genuinely use the product to look at it and say what they actually think, in their own words, whenever they get to it.
+If a founder asks for any of this, refuse it specifically, name the consequence, and offer the honest substitute — ask people who genuinely use the product to look at it and say what they actually think, in their own words, whenever they get to it.
 
 ## 8. When it flops
 

@@ -10,7 +10,7 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
 Equip the people who sell. GTM decides the motion, ABM picks the accounts, and
 `rfp-response` clears the procurement gates — this skill produces what happens in
@@ -25,13 +25,13 @@ the motion and price from `.vital/gtm.md` and `.vital/pricing.md`, and proof fro
 `.vital/customer-marketing.md`. Sales collateral that contradicts the positioning
 is how one narrative becomes three.
 
-**Vital does not sell for the client.** This skill produces the playbook, the
-words, and the materials. The client's founders and reps run the conversations.
+**Vital does not sell for the founder.** This skill produces the playbook, the
+words, and the materials. The founder's founders and reps run the conversations.
 Never write outreach that fabricates urgency, invents a deadline or scarcity that
 does not exist, or claims a capability the product lacks — route technical claims
 through the `engineering` agent when they are load-bearing.
 
-Adapt to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise needs multi-stakeholder discovery, a business case for the economic buyer, and a champion who can sell internally when the seller is not in the room; mid-market runs a compressed cycle with a sales-assist overlay on self-serve; small business should mostly not have a sales conversation at all — if a rep is needed to close a $40/month product, the problem is the funnel, not the pitch.
+Adapt to the **product's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise needs multi-stakeholder discovery, a business case for the economic buyer, and a champion who can sell internally when the seller is not in the room; mid-market runs a compressed cycle with a sales-assist overlay on self-serve; small business should mostly not have a sales conversation at all — if a rep is needed to close a $40/month product, the problem is the funnel, not the pitch.
 
 ## 1. Who sells, and when to hire
 
@@ -55,7 +55,7 @@ who the economic buyer actually is in this buying committee, what a real
 compelling event looks like versus a manufactured one. Then define
 **disqualification** just as explicitly. A fast no is worth more than a slow
 maybe — bad-fit deals consume the quarter, churn out, and poison the reference
-pool. Name the three profiles this client should walk away from.
+pool. Name the three profiles this founder should walk away from.
 
 ## 3. Discovery
 
@@ -100,7 +100,7 @@ slide markdown otherwise:
   the buyer's own numbers, with assumptions visible and conservative. An ROI
   model the buyer cannot audit is a model they will not defend.
 - **Battlecards** — one per named competitor from `.vital/competitive.md`: where
-  they genuinely win, where the client wins, the trap questions to ask, and the
+  they genuinely win, where the founder wins, the trap questions to ask, and the
   honest response when the competitor is the better fit. Never write a battlecard
   that misrepresents a competitor; buyers check, and a caught exaggeration costs
   the deal and the reputation.

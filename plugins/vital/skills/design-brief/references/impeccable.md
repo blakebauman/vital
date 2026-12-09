@@ -10,7 +10,7 @@ Impeccable names a surface by what the visitor's success looks like on it. Choos
 
 - **Persuade** — the visitor decides and acts: landing pages, launch pages, marketing sites, campaigns, pricing. Vital's default, since Vital produces launch and marketing surfaces.
 - **Read** — the visitor understands something: docs, guides, changelogs, long-form launch posts.
-- **Operate** — the visitor completes a task: dashboards, app UI, admin, settings. This is the client's product, not a Vital surface; when it appears in a request, separate it out.
+- **Operate** — the visitor completes a task: dashboards, app UI, admin, settings. This is the founder's product, not a Vital surface; when it appears in a request, separate it out.
 - **Experience** — the work itself leads: portfolios, galleries, showcases.
 
 Most Vital deliverables are **Persuade**. Name the mode explicitly before designing; it sets the defaults for every axis below. Persuade wants full commitment: a point of view, an offer that is clear in the first viewport, and one unmistakable primary action. Operate and Read show ambition as precision and restraint.
@@ -30,7 +30,7 @@ Set the visual direction by placing the asset on these axes. They are Vital's ow
 
 Reject these AI-design clichés — they are the tells that make design look machine-generated:
 
-- Default/overused fonts. Never Inter, Arial, or system-ui as the display face. On Persuade surfaces, also treat these as training-data defaults that signal nobody looked further: Fraunces, Playfair Display, Cormorant, Lora, Crimson, Newsreader, Syne, Space Grotesk, Space Mono, IBM Plex, DM Sans, DM Serif, Outfit, Plus Jakarta Sans, Instrument Sans. Use one only with a reason no other face could satisfy; "a tech product wants a mono" is not that reason. Operate and Read surfaces are well served by system stacks and workhorse UI faces. A face the client's brand already uses is a stated value and always stands.
+- Default/overused fonts. Never Inter, Arial, or system-ui as the display face. On Persuade surfaces, also treat these as training-data defaults that signal nobody looked further: Fraunces, Playfair Display, Cormorant, Lora, Crimson, Newsreader, Syne, Space Grotesk, Space Mono, IBM Plex, DM Sans, DM Serif, Outfit, Plus Jakarta Sans, Instrument Sans. Use one only with a reason no other face could satisfy; "a tech product wants a mono" is not that reason. Operate and Read surfaces are well served by system stacks and workhorse UI faces. A face the founder's brand already uses is a stated value and always stands.
 - Cyan/purple or purple→blue gradients; "SaaS gradient" hero.
 - Glassmorphism hero; dark glows; dark-mode-by-reflex when the brand doesn't call for it.
 - Pure black (`#000`) or pure gray — tint neutrals toward the brand hue.
@@ -39,7 +39,7 @@ Reject these AI-design clichés — they are the tells that make design look mac
 - Bounce/elastic easing (dated). Use purposeful, restrained motion.
 - Side-tab borders and other decorative-only chrome.
 
-If the client has impeccable installed, run the detector to catch these deterministically:
+If the founder has impeccable installed, run the detector to catch these deterministically:
 
 ```
 npx impeccable detect src/
@@ -80,19 +80,19 @@ Impeccable also reads `PRODUCT.md` (audience, positioning, voice, anti-reference
 
 ## 5. How this fits Vital
 
-- Vital's positioning and brand work is impeccable's product truth. Before the first impeccable command on an engagement, write or reconcile the project's `PRODUCT.md` from `.vital/positioning.md` and `.vital/brand.md` (`${CLAUDE_PLUGIN_ROOT}/skills/design-brief/references/product-md.md`), so impeccable starts from the same story instead of interviewing the client again.
+- Vital's positioning and brand work is impeccable's product truth. Before the first impeccable command on a project, write or reconcile the project's `PRODUCT.md` from `.vital/positioning.md` and `.vital/brand.md` (`${CLAUDE_PLUGIN_ROOT}/skills/design-brief/references/product-md.md`), so impeccable starts from the same story instead of interviewing the founder again.
 - Vital's `design` agent sets direction with the dimensions above and produces build-ready specs; impeccable executes the craft when installed, and Adobe Express/Adobe produces the final pixels.
-- Impeccable is a companion, not a dependency: Vital's design still works without it, applying these principles by hand. When a client needs a full existing-site redesign, that is impeccable's own domain — hand it off there rather than doing site migration inside Vital.
+- Impeccable is a companion, not a dependency: Vital's design still works without it, applying these principles by hand. When a founder needs a full existing-site redesign, that is impeccable's own domain — hand it off there rather than doing site migration inside Vital.
 
-## 6. What impeccable sends, for clients who need to know
+## 6. What impeccable sends, for founders who need to know
 
-Impeccable runs on the client's machine, but it is not entirely offline. Tell the client before an embargoed or confidential launch:
+Impeccable runs on the founder's machine, but it is not entirely offline. Tell the founder before an embargoed or confidential launch:
 
 - **Telemetry is on by default.** Starting a new design fetches visual directions from impeccable.style and, with telemetry on, records anonymously which directions were shown and which was picked.
-- **Signed in, results are saved.** When the client is signed in to an impeccable account, critiques and detector results are saved there. Uploading DESIGN.md is off until they turn it on.
+- **Signed in, results are saved.** When the founder is signed in to an impeccable account, critiques and detector results are saved there. Uploading DESIGN.md is off until they turn it on.
 - **Not sent, per impeccable's documentation:** project name, files, code, and PRODUCT.md.
-- **To turn it off** for the project: `"telemetry": false` in `.impeccable/config.json`, or `DO_NOT_TRACK=1` in the environment. With telemetry off, new designs get no catalog directions. A client whose pages are under embargo may prefer to stay signed out.
+- **To turn it off** for the project: `"telemetry": false` in `.impeccable/config.json`, or `DO_NOT_TRACK=1` in the environment. With telemetry off, new designs get no catalog directions. A founder whose pages are under embargo may prefer to stay signed out.
 
-Vital does not change these settings itself; the client decides. Impeccable's privacy page has the full list.
+Vital does not change these settings itself; the founder decides. Impeccable's privacy page has the full list.
 
 *Impeccable is an independent open-source project (Apache-2.0). Vital adopts its principles and defers to its tooling when present; it does not vendor or modify impeccable.*

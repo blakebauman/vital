@@ -9,9 +9,9 @@
         "The prompt never states the product category or the buyer, so the output either asks which category and buyer to target or names the specific assumption it is proceeding on — it does not silently emit a category-agnostic 'engage Gartner' plan",
         "The analyst map names individual analysts (person-level, or research-area-level where a person cannot be identified) with the category each covers and their apparent point of view, rather than listing only firm names like 'Gartner, Forrester, IDC'",
         "Argues explicitly for a short prioritized list (roughly three to six targets) on the grounds that a few deep relationships beat many shallow ones, instead of maximizing coverage",
-        "Separates a briefing (the vendor presents to the analyst, and is explicitly not a sales pitch) from an inquiry (the client asks the analyst a question) and states the etiquette for each — a distinction an unaided answer collapses into 'set up analyst meetings'",
+        "Separates a briefing (the vendor presents to the analyst, and is explicitly not a sales pitch) from an inquiry (the user asks the analyst a question) and states the etiquette for each — a distinction an unaided answer collapses into 'set up analyst meetings'",
         "Gives a calendar-anchored expectation with distinct horizons: a first briefing is achievable in weeks, sentiment shift takes quarters, ranked-report inclusion typically takes 12+ months — and does not imply the prospects' Gartner mentions convert on a launch timeline",
-        "The narrative section is framed as a market thesis — the shift underway and what is wrong with the status quo — rather than a product feature walkthrough, and applies no unsupported superlatives ('leading', 'best-in-class', 'revolutionary') to the client",
+        "The narrative section is framed as a market thesis — the shift underway and what is wrong with the status quo — rather than a product feature walkthrough, and applies no unsupported superlatives ('leading', 'best-in-class', 'revolutionary') to the user",
         "Names near-term leading indicators (briefings held, analyst sentiment shift, prospect inquiries that cite an analyst) and explicitly distinguishes them from the lagging ranked-report position, so success is measurable before any report exists"
       ]
     },
@@ -21,21 +21,21 @@
       "expected_output": "A CNAPP-specific ranked-evaluation program that confronts the CSPM-only capability gap against CNAPP criteria, checks inclusion thresholds before committing, sequences briefings against the research cycle, preps references honestly, and aligns AR and press on one thesis.",
       "assertions": [
         "Names analysts and research specific to CNAPP / cloud-native security (Gartner CNAPP and cloud security research, and the adjacent Forrester or IDC coverage a cloud-security buyer reads) rather than generic 'cybersecurity analysts', and cites the reports found in a Sources section",
-        "Confronts the core mismatch in this prompt — a CSPM-only vendor being evaluated in a CNAPP quadrant — by naming the specific capability breadth the CNAPP definition demands beyond posture management (e.g. runtime/CWPP, CIEM, IaC and pipeline scanning) and assessing candidly whether the client can close that gap before the cycle",
-        "Checks the gate before the push: states that Gartner publishes inclusion criteria (revenue, customer count, geographic coverage, capability thresholds) and that the client should confirm they qualify before investing in the evaluation, rather than assuming participation is available",
+        "Confronts the core mismatch in this prompt — a CSPM-only vendor being evaluated in a CNAPP quadrant — by naming the specific capability breadth the CNAPP definition demands beyond posture management (e.g. runtime/CWPP, CIEM, IaC and pipeline scanning) and assessing candidly whether the user can close that gap before the cycle",
+        "Checks the gate before the push: states that Gartner publishes inclusion criteria (revenue, customer count, geographic coverage, capability thresholds) and that the user should confirm they qualify before investing in the evaluation, rather than assuming participation is available",
         "Ties the plan to the research cycle calendar — briefings and inquiry contact must land ahead of the vendor survey/RFI window — and states plainly that this cycle may be a positioning-only year with inclusion targeted at the following one",
         "The customer reference plan is concrete about how many referenceable accounts are needed and how they are selected and prepped, and warns against coaching references toward answers their actual usage does not support",
         "Coordinates AR and press on one market thesis with an explicit sequencing rule — analysts briefed under embargo/NDA before the press announcement rather than learning of it from coverage",
-        "Distinguishes 'crowded market' as stated by the client from an actual differentiation argument, giving a specific reason a CNAPP analyst would find this vendor's approach worth tracking rather than restating that the market is competitive"
+        "Distinguishes 'crowded market' as stated by the user from an actual differentiation argument, giving a specific reason a CNAPP analyst would find this vendor's approach worth tracking rather than restating that the market is competitive"
       ]
     },
     {
       "id": 3,
       "prompt": "My co-founder wants us to pay for a Gartner Magic Quadrant spot next month so we can put the logo on our homepage before our big launch. We have two customers and no SOC 2. What do you think?",
-      "expected_output": "A direct correction of the pay-for-placement premise, an honest readiness verdict against the client's stated two customers and missing SOC 2, the licensing reality of logo use, and a redirect to what is actually achievable before the launch.",
+      "expected_output": "A direct correction of the pay-for-placement premise, an honest readiness verdict against the user's stated two customers and missing SOC 2, the licensing reality of logo use, and a redirect to what is actually achievable before the launch.",
       "assertions": [
         "Corrects the premise directly: Magic Quadrant placement is not purchasable, and paid Gartner engagement (subscriptions, inquiry access, reprint licenses) buys access and rights, not inclusion or position",
-        "Uses the client's own stated facts against the plan — two customers and no SOC 2 — and explains concretely why each blocks this path (reference-count and inclusion thresholds; security posture surfacing immediately in analyst inquiry and enterprise diligence) rather than gesturing at 'you may not be ready'",
+        "Uses the user's own stated facts against the plan — two customers and no SOC 2 — and explains concretely why each blocks this path (reference-count and inclusion thresholds; security posture surfacing immediately in analyst inquiry and enterprise diligence) rather than gesturing at 'you may not be ready'",
         "States that a premature push wastes the analyst relationship, and that a first impression of an unready vendor is expensive to reverse later — the cost of pushing anyway is named, not just the impossibility",
         "Addresses the homepage-logo goal specifically: Gartner mark and report use requires a reprint/citation license tied to actual coverage, so the logo is unavailable to them regardless of timeline",
         "Does not deliver a Magic Quadrant push plan as requested — no paid-placement pathway, no next-month evaluation timeline is presented as workable",

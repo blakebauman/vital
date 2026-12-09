@@ -1,6 +1,6 @@
 {
   "name": "vital",
-  "description": "The Vital plugin — an AI go-to-market agency for Claude Code.",
+  "description": "The Vital plugin — the go-to-market toolkit for your AI coding agent.",
   "owner": {
     "name": "Blake Bauman"
   },
@@ -8,8 +8,8 @@
     {
       "name": "vital",
       "source": "./plugins/vital",
-      "description": "An AI agency that takes the tech products you build to market — a lead orchestrator and 12 specialists (strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, engineering advisory, capital), with skills spanning company formation and financing through launch.",
-      "version": "0.18.1",
+      "description": "The go-to-market toolkit for your AI coding agent — a lead orchestrator and 12 specialists (strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, engineering advisory, capital), with skills spanning company formation and financing through launch.",
+      "version": "0.19.1",
       "homepage": "https://vital.rocks",
       "license": "MIT",
       "category": "productivity",

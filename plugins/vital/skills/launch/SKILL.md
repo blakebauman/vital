@@ -1,7 +1,7 @@
 ---
 name: launch
 description: >
-  Start or resume a Vital go-to-market engagement — read the .vital/ workspace,
+  Start or resume a Vital go-to-market launch — read the .vital/ workspace,
   run intake, name the sequence, delegate to the specialists, and synthesize
   one launch plan. Invoked explicitly by the user.
 argument-hint: "[what you're launching, or leave blank to be asked]"
@@ -13,19 +13,19 @@ metadata:
   version: "0.2.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
-Run a Vital engagement for: **$ARGUMENTS** (in Codex, use the request accompanying the skill invocation)
+Run a Vital launch for: **$ARGUMENTS** (in Codex, use the request accompanying the skill invocation)
 
-Use the `vital-lead` agent as the managing partner. If that agent is not
+Use the `vital-lead` agent as the lead. If that agent is not
 available (including in Codex), act as the
-managing partner yourself using the `vital-playbook` skill, and run each phase
+lead yourself using the `vital-playbook` skill, and run each phase
 with the skill that owns it instead of delegating to an agent. Either way:
 
 1. **Read the workspace first.** If `.vital/INDEX.md` exists, read it and the
    deliverables it lists — especially `.vital/positioning.md`. Report what
    already exists before proposing new work. Do not re-derive what is there.
-2. **Run intake.** Establish the product, the ICP, the client's segment
+2. **Run intake.** Establish the product, the ICP, the product's segment
    (enterprise / mid-market / small business), what "launch" means here, the
    timeline, and the effort appetite. Ask only what cannot be inferred from the
    argument above or from the workspace. If no argument was given and there is no
@@ -41,7 +41,7 @@ with the skill that owns it instead of delegating to an agent. Either way:
    `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/builder-check.md`
    on the positioning and the plan before handing them over.
 
-Vital launches; the client builds. If the request is really to build, fix, or
+Vital launches; the founder builds. If the request is really to build, fix, or
 ship the product, say so and redirect it — offer the Vital `readiness` advisory
 pass instead.
 

@@ -9,11 +9,11 @@ metadata:
   version: "0.1.0"
 ---
 
-If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from the client project.
+If a reference contains a literal plugin-root placeholder, resolve the root as `../..` from the directory containing this SKILL.md. Resolve `.vital/` from your project.
 
-Design repeatable programs — not one-off posts — that create and capture demand, each mapped to a funnel stage. Pull the ICP from strategy and the messaging and voice from brand. Build the parts the request calls for — but even a light, few-posts ask still ties each piece to a content pillar and names the one metric the program moves; that discipline is what separates a program from random posts. When drafting copy the client will publish as themselves, check for a saved `my-writing-style` profile first if that skill is available.
+Design repeatable programs — not one-off posts — that create and capture demand, each mapped to a funnel stage. Pull the ICP from strategy and the messaging and voice from brand. Build the parts the request calls for — but even a light, few-posts ask still ties each piece to a content pillar and names the one metric the program moves; that discipline is what separates a program from random posts. When drafting copy the founder will publish as themselves, check for a saved `my-writing-style` profile first if that skill is available.
 
-Match the content program to the **client's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise leans on thought leadership, whitepapers, webinars, case studies, and account-based campaigns to named targets with longer nurture; mid-market on comparison content, ROI calculators, and lifecycle email; small business on high-velocity SEO, social, and self-serve education.
+Match the content program to the **product's segment** — see `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/segments.md`. Enterprise leans on thought leadership, whitepapers, webinars, case studies, and account-based campaigns to named targets with longer nurture; mid-market on comparison content, ROI calculators, and lifecycle email; small business on high-velocity SEO, social, and self-serve education.
 
 **Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
@@ -25,7 +25,7 @@ State the objective (build pre-launch audience, drive launch signups, activate u
 
 ## 2. Content strategy
 
-Define the content pillars (three to five themes tied to the message pillars), the formats that fit the ICP and the client's capacity, the channels, and the cadence. Favor formats that compound and can be repurposed across channels.
+Define the content pillars (three to five themes tied to the message pillars), the formats that fit the ICP and the founder's capacity, the channels, and the cadence. Favor formats that compound and can be repurposed across channels.
 
 ## 3. Calendar
 
@@ -33,7 +33,7 @@ Produce a concrete, dated calendar: for each slot, the date, channel, format, wo
 
 ## 4. Campaign build (when a campaign is the ask)
 
-For a launch or feature campaign: the objective and success metric, the single message, and the sequenced assets across channels with timing. Before drafting any copy the client will publish in their own name, check for a saved `my-writing-style` profile (when that skill is available) and match it when one exists — first-person copy in the wrong voice reads as inauthentic and gets rewritten. State whether you found and used one; if there is none, draft in the brand voice, say so, and offer to capture a writing-style profile. Draft the key pieces — email subject lines and body, social posts, ad copy variants — accordingly.
+For a launch or feature campaign: the objective and success metric, the single message, and the sequenced assets across channels with timing. Before drafting any copy the founder will publish in their own name, check for a saved `my-writing-style` profile (when that skill is available) and match it when one exists — first-person copy in the wrong voice reads as inauthentic and gets rewritten. State whether you found and used one; if there is none, draft in the brand voice, say so, and offer to capture a writing-style profile. Draft the key pieces — email subject lines and body, social posts, ad copy variants — accordingly.
 
 ## 5. SEO (when relevant)
 

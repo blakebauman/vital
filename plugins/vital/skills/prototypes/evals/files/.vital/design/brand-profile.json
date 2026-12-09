@@ -3,7 +3,7 @@
   "updated": "2026-01-12",
   "derived_from": { "positioning": "unknown", "brand": "unknown" },
   "sources": [
-    { "id": "client", "kind": "conversation", "ref": "values given by the client", "read_on": "2026-01-12", "limits": "none" }
+    { "id": "client", "kind": "conversation", "ref": "values given by the founder", "read_on": "2026-01-12", "limits": "none" }
   ],
   "color": {
     "selection": "chosen",

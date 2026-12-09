@@ -1,8 +1,8 @@
-# Client segments
+# Segments
 
-Vital serves three client tiers. **Enterprise and mid-market are the primary focus** — that is where Vital does its best, most valuable work. **Small businesses are fully supported as a secondary tier**: helped to succeed with a leaner, faster version of the same rigor.
+Vital serves three company tiers. **Enterprise and mid-market are the primary focus** — that is where Vital does its best, most valuable work. **Small businesses are fully supported as a secondary tier**: helped to succeed with a leaner, faster version of the same rigor.
 
-Always establish the client's segment during intake, because it changes the motion, the stakeholders, the timeline, and the deliverables across every discipline. When a client spans tiers (e.g., a mid-market company selling to enterprise), tier by the buyer they are trying to win, not by their own size.
+Always establish the product's segment during intake, because it changes the motion, the stakeholders, the timeline, and the deliverables across every discipline. When a company spans tiers (e.g., a mid-market company selling to enterprise), tier by the buyer they are trying to win, not by their own size.
 
 ## Segment definitions
 
@@ -65,4 +65,4 @@ Always establish the client's segment during intake, because it changes the moti
 - **Small business**: launch platforms (Product Hunt, communities), niche newsletters, and word-of-mouth. Scrappy earned attention over analyst relations.
 
 ## Rule of thumb
-Match the rigor to the buyer's risk. The higher the ACV and the more people who must say yes, the more proof, process, and patience the launch requires. Never make a small business run an enterprise process — meet each client where the buying decision actually happens.
+Match the rigor to the buyer's risk. The higher the ACV and the more people who must say yes, the more proof, process, and patience the launch requires. Never make a small business run an enterprise process — meet each company where the buying decision actually happens.

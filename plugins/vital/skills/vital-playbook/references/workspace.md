@@ -1,7 +1,7 @@
 # The `.vital/` workspace protocol
 
 Every Vital deliverable lives in a `.vital/` directory at the root of the
-**client's** project. The workspace is what makes an engagement compound instead
+**user's** project. The workspace is what makes the work compound instead
 of restarting: the next session and the next specialist build on what already
 exists rather than re-deriving it.
 
@@ -27,7 +27,7 @@ Save your deliverable to its canonical path (the workspace table in
 it does not exist. The format:
 
 ```markdown
-# Vital engagement index
+# Vital workspace index
 
 | Deliverable | Path | Updated | Derived from |
 | --- | --- | --- | --- |
@@ -51,11 +51,11 @@ When that happens and `.vital/positioning.md` changes:
 1. Update `.vital/positioning.md` and bump its `Updated` date in the index.
 2. Scan the index for any row whose `Derived from` points at the **older**
    positioning date. Those deliverables are now stale.
-3. **Tell the client explicitly which files are stale and what changed**, and
+3. **Tell the founder explicitly which files are stale and what changed**, and
    offer to refresh them. Do not silently rewrite downstream work, and do not
    silently leave it contradicting the new positioning.
 
-Staleness is a flag, not an automatic rewrite. The client decides what to
+Staleness is a flag, not an automatic rewrite. The founder decides what to
 refresh; Vital's job is to make sure they never discover the drift by accident.
 
 ## Canonical paths

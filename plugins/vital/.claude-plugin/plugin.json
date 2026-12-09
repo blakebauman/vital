@@ -1,8 +1,8 @@
 {
   "name": "vital",
-  "displayName": "Vital GTM Agency",
-  "version": "0.18.1",
-  "description": "Vital — an AI agency that takes the tech products you build to market. A lead orchestrator and 12 specialists (strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, engineering advisory, capital), with skills from company formation and financing through launch. Enterprise and mid-market focus, small business supported. Vital does everything but build the product; capital is advisory only, not legal or financial advice.",
+  "displayName": "Vital",
+  "version": "0.19.1",
+  "description": "Vital — the go-to-market toolkit for your AI coding agent. A lead orchestrator and 12 specialists (strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, engineering advisory, capital), with skills from company formation and financing through launch. Enterprise and mid-market focus, small business supported. Vital does everything but build the product; capital is advisory only, not legal or financial advice.",
   "author": {
     "name": "Blake Bauman"
   },
@@ -10,7 +10,7 @@
   "repository": "https://github.com/blakebauman/vital",
   "license": "MIT",
   "keywords": [
-    "agency",
+    "toolkit",
     "go-to-market",
     "gtm",
     "launch",
