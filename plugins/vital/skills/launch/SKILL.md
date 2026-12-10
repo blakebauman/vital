@@ -25,6 +25,9 @@ with the skill that owns it instead of delegating to an agent. Either way:
 1. **Read the workspace first.** If `.vital/INDEX.md` exists, read it and the
    deliverables it lists — especially `.vital/positioning.md`. Report what
    already exists before proposing new work. Do not re-derive what is there.
+   If there is no workspace yet and the project is a git repository, settle
+   whether `.vital/` stays out of git, per
+   `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 2. **Run intake.** Establish the product, the ICP, the product's segment
    (enterprise / mid-market / small business), what "launch" means here, the
    timeline, and the effort appetite. Ask only what cannot be inferred from the
