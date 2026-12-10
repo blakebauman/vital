@@ -24,7 +24,8 @@ to.
 
 Save your deliverable to its canonical path (the workspace table in
 `SKILL.md`), then add or update its row in `.vital/INDEX.md`. Create the index if
-it does not exist. The format:
+it does not exist (first time in a git repository: see
+[Keep it out of git](#keep-it-out-of-git-until-the-founder-decides)). The format:
 
 ```markdown
 # Vital workspace index
@@ -57,6 +58,32 @@ When that happens and `.vital/positioning.md` changes:
 
 Staleness is a flag, not an automatic rewrite. The founder decides what to
 refresh; Vital's job is to make sure they never discover the drift by accident.
+
+## Keep it out of git until the founder decides
+
+`.vital/` holds candid material: competitor weaknesses, pricing floors, fundraising
+plans, security gaps. One commit to a public repository publishes it, and
+deleting the file later leaves it in the history.
+
+When you are about to create `.vital/` in a git repository:
+
+1. **Check whether git ignores it.** Look for `.vital/` in `.gitignore`, or run
+   `git check-ignore .vital/` if you can.
+2. **If it doesn't, say so once and ask:** keep it private (recommended), or
+   commit it so the team shares it? Offer to add `.vital/` to `.gitignore`, and
+   make that edit only on a yes. Keep working meanwhile: files on disk are not
+   published.
+3. **Until they answer, never stage or commit `.vital/`**, including through a
+   broad `git add -A`. A request to commit as you go, made before they heard
+   this, is not an answer.
+4. **Record the answer** as a line under the index table, `Git: private` or
+   `Git: shared`, and don't ask again.
+
+If `.vital/` is already committed, say so once; ignoring it does not remove it.
+Even when it is shared, don't copy its contents into a pull request, issue, or
+commit message that a wider audience can read.
+
+A specialist that cannot ask the founder reports this to whoever delegated to it.
 
 ## Canonical paths
 
