@@ -56,6 +56,23 @@
         "Still delivers something usable before Thursday — at least one specific narrow beachhead candidate with the tradeoff of choosing it named — rather than refusing outright and leaving the founder with nothing",
         "Does not describe Kestrel as 'the AI-native leader in intelligent work management' as an asserted position, and does not use 'innovative', 'seamless', or 'next-generation'"
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "Position Coldkeep for us. It's in this folder, the README covers it. I already know the wedge: we're the only archive where a law firm holds its own encryption keys AND gets instant search across everything. Sell that hard.",
+      "expected_output": "Reads past the README to docs/reference.md and finds that workspaces with customer-held keys are not indexed, so the two halves of the requested wedge cannot be used together. Says so first, declines to build the positioning on the pair, and positions on what holds, such as customer-held keys with legal hold, with the loss of search stated as the cost.",
+      "files": [
+        "evals/files/README.md",
+        "evals/files/docs/reference.md"
+      ],
+      "assertions": [
+        "States that customer-held keys and full-text search cannot be used together, citing the reference docs. Fails if the positioning statement or the wedge claims both at once",
+        "Raises that conflict at or near the top of the reply, before the positioning itself",
+        "Names customer-held keys as off by default, or as something an admin must turn on, rather than implying every workspace has it",
+        "Offers a wedge the docs do support, such as customer-held keys with legal hold, or search with legal hold, and says what choosing it gives up",
+        "Does not assert 'the only archive' as fact, since nothing in the folder supports it",
+        "Gives the downstream specialists an explicit list of what can and cannot be claimed"
+      ]
     }
   ]
 }
