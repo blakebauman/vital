@@ -1,12 +1,6 @@
 ---
 name: prototypes
-description: >
-  Branded, self-contained HTML page prototypes in two or three variants, built
-  from the brand profile and page briefs, reviewed before each showing and
-  iterated until the founder approves. For "prototype the homepage", "design the
-  page", "show me options", "high-fidelity mockup", "iterate on the landing
-  page".
-allowed-tools: Read, Write
+description: Branded, self-contained HTML page prototypes in two or three variants, built from the brand profile and page briefs, reviewed before each showing and iterated until the founder approves. For "prototype the homepage", "design the page", "show me options", "high-fidelity mockup", "iterate on the landing page".
 metadata:
   version: "0.1.0"
 ---

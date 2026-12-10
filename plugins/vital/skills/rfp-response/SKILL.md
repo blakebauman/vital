@@ -1,10 +1,6 @@
 ---
 name: rfp-response
-description: >
-  Clearing enterprise procurement gates — RFPs, security questionnaires (SOC 2,
-  SSO, DPA), procurement enablement, a reusable answer bank. For "RFP", "RFI",
-  "security questionnaire", "vendor assessment", "InfoSec review",
-  "procurement".
+description: Clearing enterprise procurement gates — RFPs, security questionnaires (SOC 2, SSO, DPA), procurement enablement, a reusable answer bank. For "RFP", "RFI", "security questionnaire", "vendor assessment", "InfoSec review", "procurement".
 metadata:
   version: "0.1.0"
 ---

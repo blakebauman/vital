@@ -1,11 +1,6 @@
 ---
 name: brand-identity
-description: >
-  The founder's visual identity as one sourced record — colour, type, logo,
-  shape, motifs, imagery — read from their site, guidelines, or an interview,
-  plus a one-page brand board. For "extract our brand", "brand board", "pick a
-  palette", "document our visual identity", "what fonts and colours do we use".
-allowed-tools: Read, Write, WebFetch
+description: The founder's visual identity as one sourced record — colour, type, logo, shape, motifs, imagery — read from their site, guidelines, or an interview, plus a one-page brand board. For "extract our brand", "brand board", "pick a palette", "document our visual identity", "what fonts and colours do we use".
 metadata:
   version: "0.1.0"
 ---

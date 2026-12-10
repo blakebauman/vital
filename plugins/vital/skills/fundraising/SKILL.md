@@ -1,11 +1,6 @@
 ---
 name: fundraising
-description: >
-  Planning and running a startup raise, or deciding not to — stage and amount,
-  SAFEs and priced rounds, valuation and dilution, investor list, data room,
-  term sheet. For "raise a round", "seed", "SAFE", "how much should I raise",
-  "term sheet", "raise or bootstrap".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Planning and running a startup raise, or deciding not to — stage and amount, SAFEs and priced rounds, valuation and dilution, investor list, data room, term sheet. For "raise a round", "seed", "SAFE", "how much should I raise", "term sheet", "raise or bootstrap".
 metadata:
   version: "0.1.0"
 ---

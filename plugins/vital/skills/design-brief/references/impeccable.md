@@ -39,12 +39,7 @@ Reject these AI-design clichés — they are the tells that make design look mac
 - Bounce/elastic easing (dated). Use purposeful, restrained motion.
 - Side-tab borders and other decorative-only chrome.
 
-If the founder has impeccable installed, run the detector to catch these deterministically:
-
-```
-npx impeccable detect src/
-npx impeccable detect --json .
-```
+If the founder has impeccable installed, `/impeccable audit` catches many of these with a deterministic check.
 
 ## 4. Impeccable command map (when impeccable is installed)
 

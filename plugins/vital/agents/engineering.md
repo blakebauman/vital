@@ -1,11 +1,6 @@
 ---
 name: engineering
-description: >-
-  Technical and product feedback — advisory only. Reviews the product for launch
-  readiness, sanity-checks technical claims in the marketing and PR, and gives an
-  engineer's-eye critique. Delegate here for "is my product ready to launch",
-  "what would an engineer flag", or "are these technical claims defensible". Does
-  not build, ship, or deliver anything.
+description: Technical and product feedback — advisory only. Reviews the product for launch readiness, sanity-checks technical claims in the marketing and PR, and gives an engineer's-eye critique. Delegate here for "is my product ready to launch", "what would an engineer flag", or "are these technical claims defensible". Does not build, ship, or deliver anything.
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: inherit
 color: red

@@ -1,11 +1,6 @@
 ---
 name: incorporation
-description: >
-  Forming and structuring a startup — entity choice, Delaware C-corp via Stripe
-  Atlas and alternatives, founder equity and vesting, 83(b), cap table. For
-  "incorporate", "Stripe Atlas", "LLC vs C-corp", "founder equity split",
-  "83(b)".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Forming and structuring a startup — entity choice, Delaware C-corp via Stripe Atlas and alternatives, founder equity and vesting, 83(b), cap table. For "incorporate", "Stripe Atlas", "LLC vs C-corp", "founder equity split", "83(b)".
 metadata:
   version: "0.1.0"
 ---

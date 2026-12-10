@@ -1,11 +1,6 @@
 ---
 name: partnerships
-description: >
-  Partnerships and channel — integrations, marketplaces, resellers,
-  agencies/SIs, co-marketing, OEM, referral; starts with whether to partner at
-  all. For "partnerships", "channel strategy", "reseller", "co-sell", "referral
-  program", "AWS marketplace", "a big company wants to partner".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Partnerships and channel — integrations, marketplaces, resellers, agencies/SIs, co-marketing, OEM, referral; starts with whether to partner at all. For "partnerships", "channel strategy", "reseller", "co-sell", "referral program", "AWS marketplace", "a big company wants to partner".
 metadata:
   version: "0.1.0"
 ---

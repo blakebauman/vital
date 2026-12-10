@@ -1,10 +1,6 @@
 ---
 name: content-engine
-description: >
-  The content and demand engine — strategy and calendar, campaigns, SEO
-  clusters, email flows, social, growth loops. For "content plan", "content
-  calendar", "launch campaign", "email sequence", "SEO strategy", "build an
-  audience".
+description: The content and demand engine — strategy and calendar, campaigns, SEO clusters, email flows, social, growth loops. For "content plan", "content calendar", "launch campaign", "email sequence", "SEO strategy", "build an audience".
 metadata:
   version: "0.1.0"
 ---

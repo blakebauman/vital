@@ -1,11 +1,6 @@
 ---
 name: wireframes
-description: >
-  Grey, annotated, low-fidelity HTML wireframes built from page briefs, to
-  settle section order and hierarchy before any visual design. For "wireframe
-  the homepage", "check the page structure", "lay out the page", "low-fi
-  mockup", "does this section order work".
-allowed-tools: Read, Write
+description: Grey, annotated, low-fidelity HTML wireframes built from page briefs, to settle section order and hierarchy before any visual design. For "wireframe the homepage", "check the page structure", "lay out the page", "low-fi mockup", "does this section order work".
 metadata:
   version: "0.1.0"
 ---

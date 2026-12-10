@@ -1,9 +1,6 @@
 ---
 name: abm-playbook
-description: >
-  Account-based marketing for named enterprise and upper mid-market accounts —
-  target list, buying-committee maps, orchestrated plays. For "ABM", "target
-  named accounts", "buying committee", "account plan", "land named logos".
+description: Account-based marketing for named enterprise and upper mid-market accounts — target list, buying-committee maps, orchestrated plays. For "ABM", "target named accounts", "buying committee", "account plan", "land named logos".
 metadata:
   version: "0.1.0"
 ---

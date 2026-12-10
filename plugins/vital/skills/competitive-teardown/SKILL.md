@@ -1,10 +1,6 @@
 ---
 name: competitive-teardown
-description: >
-  Structured competitive analysis — how rivals position, price, and message, and
-  the wedge to own. For "competitive analysis", "competitor teardown", "who are
-  my competitors", "how do I compare to X".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Structured competitive analysis — how rivals position, price, and message, and the wedge to own. For "competitive analysis", "competitor teardown", "who are my competitors", "how do I compare to X".
 metadata:
   version: "0.1.0"
 ---

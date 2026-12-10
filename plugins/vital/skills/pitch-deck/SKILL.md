@@ -1,10 +1,6 @@
 ---
 name: pitch-deck
-description: >
-  A fundraising pitch deck — the narrative and slide sequence from problem to
-  ask, common mistakes, and the data-room companion. For "pitch deck", "investor
-  deck", "seed deck", "demo day deck".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: A fundraising pitch deck — the narrative and slide sequence from problem to ask, common mistakes, and the data-room companion. For "pitch deck", "investor deck", "seed deck", "demo day deck".
 metadata:
   version: "0.1.0"
 ---

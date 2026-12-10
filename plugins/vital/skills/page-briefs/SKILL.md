@@ -1,12 +1,6 @@
 ---
 name: page-briefs
-description: >
-  Page-by-page briefs for a site or launch page — the job of each page, who
-  arrives, ranked messages, actions, sections, and the final copy — plus a site
-  map of shared sections. For "plan my website", "page brief", "what goes on the
-  homepage", "write the landing page copy", "site map", "information
-  architecture".
-allowed-tools: Read, Write
+description: Page-by-page briefs for a site or launch page — the job of each page, who arrives, ranked messages, actions, sections, and the final copy — plus a site map of shared sections. For "plan my website", "page brief", "what goes on the homepage", "write the landing page copy", "site map", "information architecture".
 metadata:
   version: "0.1.0"
 ---

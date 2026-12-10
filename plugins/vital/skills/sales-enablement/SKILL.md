@@ -1,11 +1,6 @@
 ---
 name: sales-enablement
-description: >
-  Equipping the people who sell — qualification and discovery, demo script,
-  sales deck, battlecards, objection handling, pipeline stages, first-rep hire.
-  For "sales playbook", "discovery questions", "MEDDIC", "battlecard",
-  "objection handling", "how do I sell this".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Equipping the people who sell — qualification and discovery, demo script, sales deck, battlecards, objection handling, pipeline stages, first-rep hire. For "sales playbook", "discovery questions", "MEDDIC", "battlecard", "objection handling", "how do I sell this".
 metadata:
   version: "0.1.0"
 ---

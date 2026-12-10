@@ -1,10 +1,6 @@
 ---
 name: community-building
-description: >
-  Communities around a product or open-source project — Discord/Slack, GitHub
-  contributors, DevRel, ambassadors. For "build a community", "grow my GitHub
-  project", "get contributors", "DevRel", "community-led growth".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Communities around a product or open-source project — Discord/Slack, GitHub contributors, DevRel, ambassadors. For "build a community", "grow my GitHub project", "get contributors", "DevRel", "community-led growth".
 metadata:
   version: "0.1.0"
 ---

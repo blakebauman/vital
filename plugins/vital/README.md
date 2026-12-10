@@ -107,7 +107,7 @@ Positioning is the source of truth — set once by strategy, everything else lad
 
 ## Built to Claude Code spec
 
-Agents and skills use the documented [subagent](https://code.claude.com/docs/en/sub-agents) and [skill](https://code.claude.com/docs/en/skills) frontmatter. Each agent declares a valid `color` (blue, cyan, green, purple, pink, orange, yellow, red — colors repeat across the 13 agents), a `model` (`inherit`, so the team runs at your session's model tier), `skills` (each specialist preloads the skills it owns, so it starts with its playbook already in context), and `tools` where access should be restricted (the engineering advisor has no Edit or Bash: it reads, researches, and writes only its review file and the workspace index). The research skills (`competitive-teardown`, `analyst-relations`, `press-kit`) pre-approve `WebSearch`/`WebFetch` via `allowed-tools`, and the production skills (`design-brief`, `page-briefs`, `wireframes`, `prototypes`) pre-approve `Read`/`Write` (`brand-identity` adds `WebFetch` to read your site), so those turns don't stop for permission prompts.
+Agents and skills use the documented [subagent](https://code.claude.com/docs/en/sub-agents) and [skill](https://code.claude.com/docs/en/skills) frontmatter. Each agent declares a valid `color` (blue, cyan, green, purple, pink, orange, yellow, red — colors repeat across the 13 agents), a `model` (`inherit`, so the team runs at your session's model tier), `skills` (each specialist preloads the skills it owns, so it starts with its playbook already in context), and `tools` where access should be restricted (the engineering advisor has no Edit or Bash: it reads, researches, and writes only its review file and the workspace index). Skills that search the web or save files ask for permission, unless your settings already allow it.
 
 ## Setup
 
@@ -128,7 +128,7 @@ Report bugs and ask questions in [GitHub Issues](https://github.com/blakebauman/
 
 ## What Vital runs on your machine
 
-Vital is instructions, not software: agents and skills are Markdown that Claude reads. The only thing it executes is one `SessionStart` hook (`hooks/vital-index.sh`), a plain shell script that checks for a `.vital/` folder in your project and, if one exists, prints `.vital/INDEX.md` (or a list of `.vital/*.md` files) into the session so Claude reuses earlier deliverables. It reads only that folder, writes nothing, reads no environment variables, and makes no network calls. Vital bundles no MCP servers; any connector is one you add yourself (see `CONNECTORS.md`). Research skills use Claude's own web search and fetch tools when you run them. Vital collects no data: nothing is logged, stored outside your project's `.vital/` folder, or sent anywhere.
+Vital is instructions, not software: agents and skills are Markdown that Claude reads. It runs no hooks or scripts. Vital bundles no MCP servers; any connector is one you add yourself (see `CONNECTORS.md`). Research skills use Claude's own web search and fetch tools when you run them. Vital collects no data: nothing is logged, stored outside your project's `.vital/` folder, or sent anywhere.
 
 ## What Vital does not do
 
