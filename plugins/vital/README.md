@@ -95,6 +95,8 @@ Just describe what you need. Broad requests ("take my product to market", "help 
 
 Positioning is the source of truth — set once by strategy, everything else ladders up to it. Vital saves every major deliverable into a `.vital/` directory in your project and indexes it in `.vital/INDEX.md`, recording which version of the positioning each one assumed. Specialists read that index before generating, so each session builds on the last — and when positioning changes, Vital tells you which downstream deliverables it just invalidated instead of letting them quietly contradict each other. Before you see the positioning or the launch plan, Vital hands it to a fresh reader who has only the document and fixes what that reader would have had to guess.
 
+**Keep `.vital/` private.** It holds candid material: competitor weaknesses, pricing floors, fundraising plans. We recommend adding `.vital/` to your `.gitignore` and leaving it out of deployed sites, published packages, and Docker images. Vital asks before committing it.
+
 ### Example prompts
 
 - `/vital:launch Tallyho — a $29/month Shopify app that auto-tags orders by fulfilment risk; solo founder, launching in 6 weeks` — runs intake, names a self-serve launch sequence, and leaves out the sales and partner work a $29 app doesn't need.

@@ -68,6 +68,8 @@ For enterprise launches, layer in as needed: `abm-playbook` during GTM (named-ac
 
 ## The workspace — where deliverables live
 
+**Keep `.vital/` private.** Recommend that the founder gitignore it and keep it out of anything published. Never stage or commit it until they have answered.
+
 Every major deliverable is saved to a **`.vital/` directory at the root of the user's project**. This directory is the shared source of truth for the launch: always check it before generating (reuse beats regeneration), and always write your deliverable back to it so the next session and the next specialist build on your work instead of re-deriving it.
 
 | Deliverable | Path |
@@ -98,7 +100,7 @@ Every major deliverable is saved to a **`.vital/` directory at the root of the u
 | Impeccable product context, only when impeccable is in use | `PRODUCT.md` (project root) |
 | Workspace index (what exists, when it was written, what it assumed) | `.vital/INDEX.md` |
 
-`.vital/positioning.md` is the source of truth every other file ladders up to, and `.vital/INDEX.md` records what exists and which version of positioning each deliverable was derived from. Every specialist follows the same three rules — read before generating, write back and update the index, and flag what a positioning change invalidates. The full protocol, including the index format and the staleness rule, is in `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`; read it before running a launch.
+`.vital/positioning.md` is the source of truth every other file ladders up to, and `.vital/INDEX.md` records what exists and which version of positioning each deliverable was derived from. Every specialist follows the same three rules — read before generating, write back and update the index, and flag what a positioning change invalidates. The full protocol, including the index format, the git rule, and the staleness rule, is in `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`; read it before running a launch.
 
 ## How to run it well
 
