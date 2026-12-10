@@ -9,7 +9,7 @@ Checks the invariants that have broken installs before:
 - every skill dir has a SKILL.md with valid frontmatter (name + description),
   within Agent Skills spec limits, under 20,000 bytes (the post-compaction
   cut), and evals/<skill>/evals.json at the repo root with ids 1-4
-- agent `skills` preloads name real skills; the plugin stays
+- agents use only accepted frontmatter keys and load real skills; the plugin stays
   within what Anthropic's directory accepts from an organization that isn't Verified
 - no leftover 'stardust' references
 
@@ -33,6 +33,7 @@ VALID_MODELS = {"inherit", "sonnet", "opus", "haiku", "fable"}
 # Anthropic's directory accepts only these in allowed-tools from an organization
 # that isn't Verified, along with no hooks, no scripts, and the limits below.
 DIRECTORY_TOOLS = {"Read", "Grep", "Glob", "LS"}
+AGENT_KEYS = {"name", "description", "model", "color", "tools"}
 DIRECTORY_SUFFIXES = {".md", ".txt", ".json", ".yaml", ".yml", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".svg"}
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".svg"}
 MAX_TEXT_BYTES = 500 * 1024
@@ -129,15 +130,15 @@ for f in sorted(glob.glob("agents/*.md")):
     model = fm.get("model")
     if model is not None and model not in VALID_MODELS and not str(model).startswith("claude-"):
         errors.append(f"{f}: model '{model}' invalid")
-    sk = fm.get("skills")
-    if sk is not None:
-        if not isinstance(sk, list):
-            errors.append(f"{f}: skills must be a YAML list")
-        else:
-            local = {os.path.basename(p.rstrip("/")) for p in glob.glob("skills/*/")}
-            for s in sk:
-                if str(s) not in local:
-                    errors.append(f"{f}: skills preloads '{s}', which is not a skill in skills/")
+    # The directory refuses other keys, including the `skills` preload, so each
+    # agent names its skills in a "Load your playbook first" line instead.
+    for key in sorted(set(fm) - AGENT_KEYS):
+        errors.append(f"{f}: frontmatter key '{key}' is not accepted by the directory")
+    load = re.search(r"^\*\*Load your playbook first\.\*\*(.*)$", open(f, encoding="utf-8").read(), re.M)
+    local = {os.path.basename(p.rstrip("/")) for p in glob.glob("skills/*/")}
+    for s in re.findall(r"`([a-z-]+)`", load.group(1)) if load else []:
+        if s not in local:
+            errors.append(f"{f}: loads '{s}', which is not a skill in skills/")
 dups = sorted({x for x in agent_names if agent_names.count(x) > 1})
 if dups:
     errors.append(f"agents: duplicate names: {', '.join(dups)}")
