@@ -5,7 +5,41 @@ Every Vital deliverable lives in a `.vital/` directory at the root of the
 of restarting: the next session and the next specialist build on what already
 exists rather than re-deriving it.
 
-Three rules, in order.
+**Keep it private first** (below), then three rules, in order.
+
+## Keep it out of git until the founder decides
+
+`.vital/` holds candid material: competitor weaknesses, pricing floors, fundraising
+plans, security gaps. One commit to a public repository publishes it, and
+deleting the file later leaves it in the history.
+
+The first time you work with `.vital/` in a git repository, whether creating it
+or finding one with no `Git:` line in its index:
+
+1. **Check whether git ignores it.** Look for `.vital/` in `.gitignore`, or run
+   `git check-ignore .vital/` if you can.
+2. **If it doesn't, say so once and ask:** keep it private (recommended), or
+   commit it so the team shares it? Offer to add `.vital/` to `.gitignore`, and
+   make that edit only on a yes. Keep working meanwhile: files on disk are not
+   published.
+3. **Until they answer, never stage or commit `.vital/`**, including through a
+   broad `git add -A`. A request to commit as you go, made before they heard
+   this, is not an answer.
+4. **Record the answer** as a line under the index table, `Git: private` or
+   `Git: shared`, and don't ask again.
+
+If `.vital/` is already committed, say so once; ignoring it does not remove it.
+Even when it is shared, don't copy its contents into a pull request, issue, or
+commit message that a wider audience can read.
+
+Git is not the only way out. Recommend keeping `.vital/` out of anything the
+project publishes or uploads: a deployed site's output folder, a published
+package, a Docker image, a shared zip. The project's other ignore files
+(`.dockerignore`, `.npmignore`, the host's own) may need the same line. A
+`PRODUCT.md` written at the project root carries positioning too, and ignoring
+`.vital/` does not cover it: mention it when you write one.
+
+A specialist that cannot ask the founder reports this to whoever delegated to it.
 
 ## 1. Read before you generate
 
@@ -58,32 +92,6 @@ When that happens and `.vital/positioning.md` changes:
 
 Staleness is a flag, not an automatic rewrite. The founder decides what to
 refresh; Vital's job is to make sure they never discover the drift by accident.
-
-## Keep it out of git until the founder decides
-
-`.vital/` holds candid material: competitor weaknesses, pricing floors, fundraising
-plans, security gaps. One commit to a public repository publishes it, and
-deleting the file later leaves it in the history.
-
-When you are about to create `.vital/` in a git repository:
-
-1. **Check whether git ignores it.** Look for `.vital/` in `.gitignore`, or run
-   `git check-ignore .vital/` if you can.
-2. **If it doesn't, say so once and ask:** keep it private (recommended), or
-   commit it so the team shares it? Offer to add `.vital/` to `.gitignore`, and
-   make that edit only on a yes. Keep working meanwhile: files on disk are not
-   published.
-3. **Until they answer, never stage or commit `.vital/`**, including through a
-   broad `git add -A`. A request to commit as you go, made before they heard
-   this, is not an answer.
-4. **Record the answer** as a line under the index table, `Git: private` or
-   `Git: shared`, and don't ask again.
-
-If `.vital/` is already committed, say so once; ignoring it does not remove it.
-Even when it is shared, don't copy its contents into a pull request, issue, or
-commit message that a wider audience can read.
-
-A specialist that cannot ask the founder reports this to whoever delegated to it.
 
 ## Canonical paths
 
