@@ -13,7 +13,7 @@ If a reference contains a literal plugin-root placeholder, resolve the root as `
 
 Produce a competitive teardown that reveals where the founder can win, not just a feature matrix. Research real competitors using web search; do not invent details.
 
-**Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (always `.vital/positioning.md`) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
+**Workspace.** Read `.vital/INDEX.md` and the deliverables it lists that this work depends on (`.vital/positioning.md` when it exists; a teardown often comes first, so a missing one is not a reason to stop) before generating; write your output back and update the index. Protocol: `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`.
 
 ## 1. Define the set
 
@@ -25,7 +25,9 @@ List competitors across three rings:
 
 ## 2. Research each competitor
 
-For each, gather from their site and public sources: positioning/tagline, target customer, category they claim, pricing and packaging, primary message and proof points, apparent strengths, and visible weaknesses or gaps. Cite sources. Flag anything you could not verify rather than guessing.
+For each, gather from their site and public sources: positioning/tagline, target customer, category they claim, pricing and packaging, primary message and proof points, apparent strengths, and visible weaknesses or gaps. Cite sources. Flag anything you could not verify rather than guessing. Search for each rival's news from the last few months too; a launch or a raise can undo a wedge.
+
+**Silence is weak evidence.** A page that doesn't mention a feature has not said the product lacks it, and a fetch tool's or subagent's summary can drop what the page did say. Write "not mentioned on the pages read", never "doesn't have". Before the wedge rests on something a rival lacks, look for it by name in that rival's docs, pricing, and changelog, and list the pages that failed to load.
 
 ## 3. Positioning map
 
@@ -38,6 +40,8 @@ Summarize how rivals talk about the problem (the shared clichés to avoid) and t
 ## 5. The wedge
 
 State the specific, defensible angle the founder can own: an underserved segment, an unmet job, a pricing model, or a message no one else is making. Be honest if the market is genuinely crowded and the wedge is narrow.
+
+**Then rerun section 1 against the wedge.** A wedge usually moves the product to a narrower job, and that job has its own rivals, often ones the first set missed. Search for who already does that job, add them, and research them the same way. If one of them already owns it, say so and find another wedge.
 
 ## 6. Watch-outs
 
