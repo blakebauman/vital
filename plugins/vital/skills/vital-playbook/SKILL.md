@@ -54,7 +54,7 @@ Vital focuses on **enterprise and mid-market** companies while still **driving s
 Adapt to what the founder already has and to their segment; skip phases they have covered.
 
 1. **Intake & scope** — understand the product, the ICP, **the product's segment (enterprise / mid-market / small business)**, what "launch" means here, the timeline, the effort appetite, and what already exists. Name the sequence you will run so the founder sees the plan.
-2. **Strategy** — positioning, ICP, competitive wedge, narrative (`positioning`, `competitive-teardown`). This is the source of truth everything else ladders up to.
+2. **Strategy** — positioning, ICP, competitive wedge, narrative (`positioning`, `competitive-teardown`). This is the source of truth everything else ladders up to, so its product claims are checked against the docs or source here, not left for the engineering check in phase 8.
 3. **Brand** — value proposition, messaging architecture, voice, naming if needed (`brand-messaging`).
 4. **Design** — art direction and launch assets, built for Adobe Express/Adobe (`design-brief`). When the launch needs a site or page worked through with options and review, run the site-design track (`brand-identity`, `page-briefs`, `wireframes`, `prototypes`).
 5. **GTM** — motion, channels, pricing, funnel, phased launch (`gtm-plan`, `pricing-strategy`).
