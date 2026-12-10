@@ -107,7 +107,7 @@ Positioning is the source of truth — set once by strategy, everything else lad
 
 ## Built to Claude Code spec
 
-Agents and skills use the documented [subagent](https://code.claude.com/docs/en/sub-agents) and [skill](https://code.claude.com/docs/en/skills) frontmatter. Each agent declares a valid `color` (blue, cyan, green, purple, pink, orange, yellow, red — colors repeat across the 13 agents), a `model` (`inherit`, so the team runs at your session's model tier), `skills` (each specialist preloads the skills it owns, so it starts with its playbook already in context), and `tools` where access should be restricted (the engineering advisor has no Edit or Bash: it reads, researches, and writes only its review file and the workspace index). Skills that search the web or save files ask for permission, unless your settings already allow it.
+Agents and skills use the documented [subagent](https://code.claude.com/docs/en/sub-agents) and [skill](https://code.claude.com/docs/en/skills) frontmatter. Each agent declares a valid `color` (blue, cyan, green, purple, pink, orange, yellow, red — colors repeat across the 13 agents), a `model` (`inherit`, so the team runs at your session's model tier), and `tools` where access should be restricted (the engineering advisor has no Edit or Bash: it reads, researches, and writes only its review file and the workspace index). Each specialist loads its own skills before it starts. Skills that search the web or save files ask for permission, unless your settings already allow it.
 
 ## Setup
 
