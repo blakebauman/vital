@@ -14,7 +14,7 @@ A single run per config cannot separate signal from run-to-run variance, so
 --repeats defaults to 3. Each repeat is an independent isolated subagent on the
 same prompt; aggregate_evals.py averages within a config before comparing.
 
-Reads skills/<skill>/evals/evals.json, creates the directory tree for the
+Reads plugins/vital/skills/<skill>/evals/evals.json, creates the directory tree for the
 given iteration, and prints a JSON manifest of the runs an orchestrator
 (the main agent, spawning isolated subagents) must execute — one with_skill
 and one without_skill per test case.
@@ -30,7 +30,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILLS_DIR = ROOT / "skills"
+SKILLS_DIR = ROOT / "plugins" / "vital" / "skills"
 WORKSPACE = ROOT / "evals-workspace"
 
 
@@ -100,6 +100,8 @@ def main() -> int:
         skills = [args.skill]
     else:
         ap.error("provide a skill name or --all")
+    if not skills:
+        ap.error(f"no evals found under {SKILLS_DIR}")
 
     manifest = []
     for skill in skills:

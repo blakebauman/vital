@@ -26,7 +26,7 @@ the motion and price from `.vital/gtm.md` and `.vital/pricing.md`, and proof fro
 is how one narrative becomes three.
 
 **Vital does not sell for the founder.** This skill produces the playbook, the
-words, and the materials. The founder's founders and reps run the conversations.
+words, and the materials. The founder and their reps run the conversations.
 Never write outreach that fabricates urgency, invents a deadline or scarcity that
 does not exist, or claims a capability the product lacks — route technical claims
 through the `engineering` agent when they are load-bearing.

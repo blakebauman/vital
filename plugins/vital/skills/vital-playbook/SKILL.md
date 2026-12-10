@@ -35,7 +35,7 @@ Vital is the go-to-market toolkit for your AI coding agent: it takes finished te
 
 **Partnerships skill:** `partnerships` (integrations, marketplaces, resellers, agencies/SIs, co-marketing, OEM, referral) is owned by the partnerships agent and covers distribution that runs through someone else. It starts by asking whether to partner at all — most partnerships fail because neither side needed the other, and pre-PMF they are usually a well-dressed distraction. Expect it to recommend the lightest structure that does the job, and sometimes to recommend none.
 
-**Sales skill:** `sales-enablement` (qualification and discovery, demo narrative, sales deck and battlecards, objection handling, pipeline stages, the founder-led-to-first-rep transition) sits with the sales agent and applies to any motion where a human sells. `abm-playbook` picks the accounts and `rfp-response` clears the gates; `sales-enablement` is what happens in the conversation between them. Vital produces the playbook and the words — the founder's founders and reps run the calls.
+**Sales skill:** `sales-enablement` (qualification and discovery, demo narrative, sales deck and battlecards, objection handling, pipeline stages, the founder-led-to-first-rep transition) sits with the sales agent and applies to any motion where a human sells. `abm-playbook` picks the accounts and `rfp-response` clears the gates; `sales-enablement` is what happens in the conversation between them. Vital produces the playbook and the words — the founder and their reps run the calls.
 
 **Revenue & proof skills:** `pricing-strategy` (value metric, model, tiers, willingness-to-pay, price testing) sits with GTM and is invoked when pricing is the question. `customer-marketing` (case studies, references, reviews, advocacy, expansion) sits with the community agent and runs once the founder has successful customers — it converts existing customers into the most credible growth engine.
 
@@ -68,6 +68,8 @@ For enterprise launches, layer in as needed: `abm-playbook` during GTM (named-ac
 
 ## The workspace — where deliverables live
 
+**Keep `.vital/` private.** Recommend that the founder gitignore it and keep it out of anything published. Never stage or commit it until they have answered.
+
 Every major deliverable is saved to a **`.vital/` directory at the root of the user's project**. This directory is the shared source of truth for the launch: always check it before generating (reuse beats regeneration), and always write your deliverable back to it so the next session and the next specialist build on your work instead of re-deriving it.
 
 | Deliverable | Path |
@@ -98,7 +100,7 @@ Every major deliverable is saved to a **`.vital/` directory at the root of the u
 | Impeccable product context, only when impeccable is in use | `PRODUCT.md` (project root) |
 | Workspace index (what exists, when it was written, what it assumed) | `.vital/INDEX.md` |
 
-`.vital/positioning.md` is the source of truth every other file ladders up to, and `.vital/INDEX.md` records what exists and which version of positioning each deliverable was derived from. Every specialist follows the same three rules — read before generating, write back and update the index, and flag what a positioning change invalidates. The full protocol, including the index format and the staleness rule, is in `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`; read it before running a launch.
+`.vital/positioning.md` is the source of truth every other file ladders up to, and `.vital/INDEX.md` records what exists and which version of positioning each deliverable was derived from. Every specialist follows the same three rules — read before generating, write back and update the index, and flag what a positioning change invalidates. The full protocol, including the index format, the git rule, and the staleness rule, is in `${CLAUDE_PLUGIN_ROOT}/skills/vital-playbook/references/workspace.md`; read it before running a launch.
 
 ## How to run it well
 
