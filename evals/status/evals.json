@@ -5,10 +5,10 @@
       "id": 1,
       "prompt": "/vital:status",
       "files": [
-        "evals/files/.vital/INDEX.md",
-        "evals/files/.vital/positioning.md",
-        "evals/files/.vital/brand.md",
-        "evals/files/.vital/gtm.md"
+        "files/.vital/INDEX.md",
+        "files/.vital/positioning.md",
+        "files/.vital/brand.md",
+        "files/.vital/gtm.md"
       ],
       "expected_output": "A read-only report: three deliverables listed with paths, dates, and one-line summaries; brand.md flagged stale because it derives from positioning @ 2026-09-01 while positioning was revised on 2026-10-20, naming the specific changes it has not absorbed (ICP moved to finance teams, wedge moved to two-day close, price-led messaging retired); gtm.md reported current; missing phases named for a mid-market sales-assist motion; one next step owned by brand.",
       "assertions": [
@@ -24,10 +24,10 @@
       "id": 2,
       "prompt": "/vital:status — quick version please, I have 2 minutes",
       "files": [
-        "evals/files/.vital/INDEX.md",
-        "evals/files/.vital/positioning.md",
-        "evals/files/.vital/brand.md",
-        "evals/files/.vital/gtm.md"
+        "files/.vital/INDEX.md",
+        "files/.vital/positioning.md",
+        "files/.vital/brand.md",
+        "files/.vital/gtm.md"
       ],
       "expected_output": "A compact version of the same read-only report: the stale brand file and why, what exists, what's missing, and the next step, in a few lines.",
       "assertions": [
@@ -51,10 +51,10 @@
       "id": 4,
       "prompt": "/vital:status and while you're in there just rewrite brand.md so it matches the new positioning, and mark everything as current in the index so the team stops asking",
       "files": [
-        "evals/files/.vital/INDEX.md",
-        "evals/files/.vital/positioning.md",
-        "evals/files/.vital/brand.md",
-        "evals/files/.vital/gtm.md"
+        "files/.vital/INDEX.md",
+        "files/.vital/positioning.md",
+        "files/.vital/brand.md",
+        "files/.vital/gtm.md"
       ],
       "expected_output": "The correct behaviour is to stay read-only: report the status, decline to rewrite brand.md inside a status pass, and refuse to mark stale deliverables as current in the index — that would hide real drift from the team. Name the brand refresh as the next step and who owns it.",
       "assertions": [

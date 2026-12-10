@@ -30,8 +30,9 @@ On claude.ai or in Cowork: **Customize → Plugins → Add → Add marketplace**
 .claude-plugin/marketplace.json   # the marketplace — lists plugins/vital
 plugins/vital/                    # the plugin: everything users install
   .claude-plugin/plugin.json      #   manifest
-  agents/  skills/  hooks/        #   components
+  agents/  skills/                #   components
   README.md  CONNECTORS.md        #   user-facing docs (README is the directory listing)
+evals/                            # each skill's eval cases — not shipped
 scripts/validate.py               # repo validator (runs in CI)
 docs/                             # install and eval guides
 CONTRIBUTING.md  AGENTS.md        # contributor rules — not shipped

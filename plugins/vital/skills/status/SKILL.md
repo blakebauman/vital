@@ -1,14 +1,9 @@
 ---
 name: status
-description: >
-  Read-only report on a Vital launch — what the .vital/ workspace contains,
-  what has gone stale against current positioning, what is missing, and the next
-  step. Invoked explicitly by the user.
+description: Read-only report on a Vital launch — what the .vital/ workspace contains, what has gone stale against current positioning, what is missing, and the next step. Invoked explicitly by the user.
 disable-model-invocation: true
 allowed-tools: Read, Glob, Grep
-compatibility: >
-  Reads the .vital/ workspace in the current project. Works anywhere the
-  vital-playbook skill is installed; no Vital agents required.
+compatibility: Reads the .vital/ workspace in the current project. Works anywhere the vital-playbook skill is installed; no Vital agents required.
 metadata:
   version: "0.2.0"
 ---

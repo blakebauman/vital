@@ -1,9 +1,6 @@
 ---
 name: launch-plan
-description: >
-  Planning and sequencing a launch moment — timeline, asset checklist, channel
-  plan, contingencies. For "launch plan", "launch checklist", "launch week",
-  "how do I launch", "Product Hunt launch", "coordinate my launch".
+description: Planning and sequencing a launch moment — timeline, asset checklist, channel plan, contingencies. For "launch plan", "launch checklist", "launch week", "how do I launch", "Product Hunt launch", "coordinate my launch".
 metadata:
   version: "0.1.0"
 ---

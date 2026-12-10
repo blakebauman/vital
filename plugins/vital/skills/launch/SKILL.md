@@ -1,14 +1,9 @@
 ---
 name: launch
-description: >
-  Start or resume a Vital go-to-market launch — read the .vital/ workspace,
-  run intake, name the sequence, delegate to the specialists, and synthesize
-  one launch plan. Invoked explicitly by the user.
-argument-hint: "[what you're launching, or leave blank to be asked]"
+description: Start or resume a Vital go-to-market launch — read the .vital/ workspace, run intake, name the sequence, delegate to the specialists, and synthesize one launch plan. Invoked explicitly by the user.
+argument-hint: what you are launching, or blank to be asked
 disable-model-invocation: true
-compatibility: >
-  Built for the Vital plugin in Claude Code and Cowork, where it runs through the
-  vital-lead agent. Elsewhere it runs inline using the vital-playbook skill.
+compatibility: Built for the Vital plugin in Claude Code and Cowork, where it runs through the vital-lead agent. Elsewhere it runs inline using the vital-playbook skill.
 metadata:
   version: "0.2.0"
 ---

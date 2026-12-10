@@ -1,10 +1,6 @@
 ---
 name: analyst-relations
-description: >
-  Industry-analyst relations for enterprise credibility — briefings, narrative,
-  ranked-report prep. For "analyst relations", "Gartner", "Forrester", "IDC",
-  "Magic Quadrant", "Wave", "analyst briefing".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Industry-analyst relations for enterprise credibility — briefings, narrative, ranked-report prep. For "analyst relations", "Gartner", "Forrester", "IDC", "Magic Quadrant", "Wave", "analyst briefing".
 metadata:
   version: "0.1.0"
 ---

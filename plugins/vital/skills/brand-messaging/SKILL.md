@@ -1,9 +1,6 @@
 ---
 name: brand-messaging
-description: >
-  Naming, value proposition, messaging architecture, and voice and tone. For
-  "name my product", "messaging framework", "value proposition", "copy sounds
-  generic", "brand voice", "tone guide".
+description: Naming, value proposition, messaging architecture, and voice and tone. For "name my product", "messaging framework", "value proposition", "copy sounds generic", "brand voice", "tone guide".
 metadata:
   version: "0.1.0"
 ---

@@ -1,9 +1,6 @@
 ---
 name: positioning
-description: >
-  Positioning, ICP, product-market-fit framing, and the core narrative
-  everything else ladders up to. For "how do I position this", "who is this
-  for", "ICP", "what makes us different", "positioning statement".
+description: Positioning, ICP, product-market-fit framing, and the core narrative everything else ladders up to. For "how do I position this", "who is this for", "ICP", "what makes us different", "positioning statement".
 metadata:
   version: "0.1.0"
 ---

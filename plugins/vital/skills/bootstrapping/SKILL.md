@@ -1,10 +1,6 @@
 ---
 name: bootstrapping
-description: >
-  Growing without venture capital — default-alive, runway, unit economics,
-  customer-funded growth, non-dilutive funding (grants, RBF, debt, pre-sales).
-  For "bootstrap", "self-fund", "default alive", "runway", "when not to raise".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Growing without venture capital — default-alive, runway, unit economics, customer-funded growth, non-dilutive funding (grants, RBF, debt, pre-sales). For "bootstrap", "self-fund", "default alive", "runway", "when not to raise".
 metadata:
   version: "0.1.0"
 ---

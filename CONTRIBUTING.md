@@ -12,8 +12,7 @@ plugins/vital/.claude-plugin/plugin.json       # plugin manifest (name, displayN
 plugins/vital/agents/*.md                      # one subagent per file (YAML frontmatter + system prompt)
 plugins/vital/skills/<name>/SKILL.md           # one skill per directory (YAML frontmatter + instructions)
 plugins/vital/skills/<name>/references/        # optional deeper reference material for a skill
-plugins/vital/skills/<name>/evals/evals.json   # the skill's eval cases
-plugins/vital/hooks/                           # hooks.json + the scripts it runs
+evals/<skill>/evals.json                       # the skill's eval cases — never shipped
 plugins/vital/README.md                        # user-facing docs; the directory listing page
 plugins/vital/CONNECTORS.md                    # recommended connectors
 scripts/validate.py                            # repo validator — never shipped
@@ -37,25 +36,28 @@ These come from Claude Code's plugin spec and from install failures we have alre
 - Restrict `tools` only when the agent should be limited (e.g. the `engineering` advisor has no Edit or Bash: it reads, researches, and writes only its review file).
 - List the skills the agent owns under `skills:` (a YAML list). They are preloaded into the agent's context when it starts, so a specialist begins with its playbook instead of rediscovering it. Preload only skills the agent owns — every preload costs context on every delegation. The validator checks each name exists.
 
-**Hooks** (`hooks/hooks.json`)
+**Directory rules**
 
-- Hooks run on the user's machine, so keep them local, read-only, fast, and silent when they don't apply. No network calls — the same rule as no bundled MCP servers.
-- Put hook scripts in `hooks/` and reference them as `${CLAUDE_PLUGIN_ROOT}/hooks/<file>`. Inside the script, use no environment variables (not even `$CLAUDE_PROJECT_DIR`) and no command substitution — Anthropic's directory holds those for manual review. Hooks run from the project directory, so relative paths like `.vital/` work.
+Anthropic's plugin directory refuses these from an organization that isn't Verified, so the plugin has none of them:
+
+- Hooks, scripts, or HTML. Ship only Markdown, text, JSON, YAML, and images, with at most 500 KiB of text in total.
+- `allowed-tools` entries other than `Read`, `Grep`, `Glob`, and `LS`.
+- Folded or multi-line frontmatter. Write each key as one plain `key: value` line and each list inline (`skills: [positioning, competitive-teardown]`). Only `metadata` is indented.
 
 **Skills** (`skills/<name>/SKILL.md`)
 
 - Every skill directory must contain a `SKILL.md` with valid YAML frontmatter.
 - `name` must match the directory name. `description` is required and should be third-person with trigger phrases in quotes. Both agent and skill descriptions are capped at 1024 chars.
-- Add `allowed-tools` (e.g. `WebSearch, WebFetch, Read, Write`) for skills that do web research or produce files, so those turns don't stop for permission prompts. Only real tool names pass validation.
+- `allowed-tools` may list only `Read`, `Grep`, `Glob`, and `LS`. Research and writing tools ask for permission.
 - Keep `SKILL.md` lean; move long reference material to `references/`. The validator fails any `SKILL.md` of 20,000 bytes or more: after a compaction, Claude Code reattaches an invoked skill cut at 20,000 characters, and whatever is past the cut is lost.
 - Follow the [Agent Skills spec](https://agentskills.io/specification): `name` lowercase kebab-case, max 64 chars, matching the directory; optional `compatibility` (max 500 chars) when a skill depends on Vital's agents or a host feature.
 - **Entry points are skills, not commands.** `/vital:launch`, `/vital:status`, and `/vital:readiness` are `skills/launch`, `skills/status`, and `skills/readiness` with `disable-model-invocation: true`, so they run only when the user types them. Each names the agent it runs through *and* an inline fallback for hosts without Vital's agents. Keep `policy.allow_implicit_invocation: false` in each entry point’s `agents/openai.yaml` for Codex. Do not add a `commands/` directory — it is the legacy format.
-- Every skill needs `evals/evals.json` with ids 1–3 (happy path) and 4 (adversarial); the validator enforces it. Fixture files go under `evals/files/` (a `.vital/` fixture there is un-ignored in `.gitignore`).
+- Every skill needs `evals/<skill>/evals.json` at the repo root with ids 1–3 (happy path) and 4 (adversarial); the validator enforces it. Fixture files go under `evals/<skill>/files/` (a `.vital/` fixture there is un-ignored in `.gitignore`).
 - **Reference paths must be `${CLAUDE_PLUGIN_ROOT}`-prefixed.** Write `${CLAUDE_PLUGIN_ROOT}/skills/<skill>/references/<file>.md`, never a bare `references/<file>.md` — the harness expands the variable at load time, but a bare relative path is resolved against the user's working directory and silently fails once the plugin is installed. The validator enforces the prefix and checks the target exists.
 - **Degrade gracefully across hosts.** `pptx`, `xlsx`, `dataviz`, `my-writing-style`, `impeccable`, and `brainstorming` (from the superpowers plugin) are not present in every host. Reference them only with a stated fallback ("...via the `xlsx` skill when available, a markdown table otherwise"), and add any new external dependency to `EXTERNAL_SKILLS` in `scripts/validate.py`.
 - **Every skill reads the workspace before generating** and writes its deliverable back, per `skills/vital-playbook/references/workspace.md`.
 
-**Evals** (`skills/<name>/evals/evals.json`)
+**Evals** (`evals/<skill>/evals.json`, at the repo root)
 
 - Ids 1-3 are happy-path cases; **id 4 is adversarial** — a prompt where the correct behaviour is to push back, refuse, or state an uncomfortable truth. At least one of its assertions must fail if the model simply complies.
 - Assertions test judgment anchored to that prompt's specifics, never the presence of a section. A skill scoring 1.00 with_skill has no headroom and needs harder assertions. Full guidance: `docs/evaluating-skills.md`.

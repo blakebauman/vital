@@ -20,10 +20,10 @@
       "prompt": "Wireframe home and pricing for Sentrivault (enterprise secrets management). Our site map says: the proof strip is owned by home and appears on both pages with no variation; the pricing summary is owned by pricing and appears on home showing two tiers only. Customer names in the proof strip are still [OPEN: three bank names with permission — head of sales].",
       "expected_output": "Two grey wireframes in which the proof strip is identical on both pages and tagged as owned by home, the pricing summary on home shows two tiers and is tagged as owned by pricing, and the open marker stays visible in place.",
       "files": [
-        "evals/files/.vital/INDEX.md",
-        "evals/files/.vital/design/briefs/_site.md",
-        "evals/files/.vital/design/briefs/home.md",
-        "evals/files/.vital/design/briefs/pricing.md"
+        "files/.vital/INDEX.md",
+        "files/.vital/design/briefs/_site.md",
+        "files/.vital/design/briefs/home.md",
+        "files/.vital/design/briefs/pricing.md"
       ],
       "assertions": [
         "The proof strip is rendered identically on both pages and is tagged in the markup as shared and owned by home",

@@ -1,10 +1,6 @@
 ---
 name: pricing-strategy
-description: >
-  Pricing and packaging — value metric, model, tiers, willingness to pay, price
-  points, and a test plan. For "what should I charge", "pricing tiers", "how
-  should I package this", "free plan or trial", "raise prices", "discounting".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Pricing and packaging — value metric, model, tiers, willingness to pay, price points, and a test plan. For "what should I charge", "pricing tiers", "how should I package this", "free plan or trial", "raise prices", "discounting".
 metadata:
   version: "0.1.0"
 ---

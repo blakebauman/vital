@@ -7,7 +7,7 @@ materially better deliverable than Claude with no skill at all?**
 
 ## What's tracked vs. generated
 
-- **Tracked (source):** `plugins/vital/skills/<name>/evals/evals.json` — the test cases and
+- **Tracked (source):** `evals/<skill>/evals.json` — the test cases and
   assertions for each skill. Author and commit these.
 - **Generated (gitignored):** `evals-workspace/` — run outputs, timings,
   gradings, and benchmarks. Reproducible from the tracked evals, never committed.
@@ -22,7 +22,7 @@ materially better deliverable than Claude with no skill at all?**
       "id": 1,
       "prompt": "realistic user message someone would actually type",
       "expected_output": "human-readable description of success",
-      "files": ["evals/files/optional-input.csv"],
+      "files": ["files/optional-input.csv"],
       "assertions": [
         "Specific, observable, objectively-gradeable statement",
         "Names at least 3 real competitors",
@@ -108,7 +108,7 @@ run at least the affected evals on a host that has the companion.
 **Give an eval the workspace it assumes.** A prompt that continues earlier work
 ("we picked variant B", "our site map says…") cannot be satisfied in an empty
 project: the skill correctly stops and every assertion fails. Put the files
-under `evals/files/.vital/` and list them in the eval's `files`; copy them into
+under `evals/<skill>/files/.vital/` and list them in the eval's `files`; copy them into
 the run's project directory before the run starts.
 
 ## Running an iteration

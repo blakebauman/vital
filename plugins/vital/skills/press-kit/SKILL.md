@@ -1,10 +1,6 @@
 ---
 name: press-kit
-description: >
-  Press and launch comms — the newsworthy angle, press release, media list,
-  journalist pitches, Product Hunt and Show HN copy. For "get press", "press
-  release", "media list", "pitch journalists", "announcement", "Show HN".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Press and launch comms — the newsworthy angle, press release, media list, journalist pitches, Product Hunt and Show HN copy. For "get press", "press release", "media list", "pitch journalists", "announcement", "Show HN".
 metadata:
   version: "0.1.0"
 ---

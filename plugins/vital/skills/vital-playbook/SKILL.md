@@ -1,8 +1,6 @@
 ---
 name: vital-playbook
-description: >
-  Running a full Vital launch end to end, or explaining how Vital works. For "launch my product", "take my product to market", "help me launch",
-  "what can Vital do", or any broad launch request with no clear starting point.
+description: Running a full Vital launch end to end, or explaining how Vital works. For "launch my product", "take my product to market", "help me launch", "what can Vital do", or any broad launch request with no clear starting point.
 metadata:
   version: "0.1.0"
 ---

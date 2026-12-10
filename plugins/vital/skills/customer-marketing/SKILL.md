@@ -1,10 +1,6 @@
 ---
 name: customer-marketing
-description: >
-  Turning happy customers into growth — case studies, testimonials, references,
-  reviews (G2, Capterra), advocacy, expansion. For "case study", "testimonial",
-  "reference program", "get reviews", "social proof", "grow existing customers".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Turning happy customers into growth — case studies, testimonials, references, reviews (G2, Capterra), advocacy, expansion. For "case study", "testimonial", "reference program", "get reviews", "social proof", "grow existing customers".
 metadata:
   version: "0.1.0"
 ---

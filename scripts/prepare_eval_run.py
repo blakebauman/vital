@@ -14,7 +14,7 @@ A single run per config cannot separate signal from run-to-run variance, so
 --repeats defaults to 3. Each repeat is an independent isolated subagent on the
 same prompt; aggregate_evals.py averages within a config before comparing.
 
-Reads plugins/vital/skills/<skill>/evals/evals.json, creates the directory tree for the
+Reads evals/<skill>/evals.json, creates the directory tree for the
 given iteration, and prints a JSON manifest of the runs an orchestrator
 (the main agent, spawning isolated subagents) must execute — one with_skill
 and one without_skill per test case.
@@ -31,6 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS_DIR = ROOT / "plugins" / "vital" / "skills"
+EVALS_DIR = ROOT / "evals"
 WORKSPACE = ROOT / "evals-workspace"
 
 
@@ -40,7 +41,7 @@ def slug(text: str, words: int = 5) -> str:
 
 
 def load_evals(skill: str) -> dict:
-    path = SKILLS_DIR / skill / "evals" / "evals.json"
+    path = EVALS_DIR / skill / "evals.json"
     if not path.exists():
         raise FileNotFoundError(f"no evals.json for skill '{skill}' at {path}")
     return json.loads(path.read_text())
@@ -65,7 +66,7 @@ def scaffold(skill: str, iteration: int, repeats: int) -> list[dict]:
                         "repeat": k,
                         "skill_path": str(SKILLS_DIR / skill) if cfg == "with_skill" else None,
                         "prompt": ev["prompt"],
-                        "files": ev.get("files", []),
+                        "files": [str(EVALS_DIR / skill / f) for f in ev.get("files", [])],
                         "assertions": ev.get("assertions", []),
                         "expected_output": ev.get("expected_output", ""),
                         "output_dir": str(run_dir / "outputs"),
@@ -93,15 +94,15 @@ def main() -> int:
 
     if args.all:
         skills = sorted(
-            p.parent.parent.name
-            for p in SKILLS_DIR.glob("*/evals/evals.json")
+            p.parent.name
+            for p in EVALS_DIR.glob("*/evals.json")
         )
     elif args.skill:
         skills = [args.skill]
     else:
         ap.error("provide a skill name or --all")
     if not skills:
-        ap.error(f"no evals found under {SKILLS_DIR}")
+        ap.error(f"no evals found under {EVALS_DIR}")
 
     manifest = []
     for skill in skills:

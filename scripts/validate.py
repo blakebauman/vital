@@ -8,8 +8,9 @@ Checks the invariants that have broken installs before:
   a description, a valid color, and (if set) a valid model; names are unique
 - every skill dir has a SKILL.md with valid frontmatter (name + description),
   within Agent Skills spec limits, under 20,000 bytes (the post-compaction
-  cut), and evals/evals.json with ids 1-4
-- agent `skills` preloads name real skills; hooks.json parses and its scripts exist
+  cut), and evals/<skill>/evals.json at the repo root with ids 1-4
+- agent `skills` preloads name real skills; the plugin stays
+  within what Anthropic's directory accepts from an organization that isn't Verified
 - no leftover 'stardust' references
 
 Usage: python3 scripts/validate.py   (exit 0 = ok, 1 = errors, 2 = setup)
@@ -29,10 +30,12 @@ except ImportError:
 
 VALID_COLORS = {"red", "blue", "green", "yellow", "purple", "orange", "pink", "cyan"}
 VALID_MODELS = {"inherit", "sonnet", "opus", "haiku", "fable"}
-VALID_TOOLS = {
-    "Bash", "Edit", "Glob", "Grep", "NotebookEdit", "Read", "Task",
-    "TodoWrite", "WebFetch", "WebSearch", "Write",
-}
+# Anthropic's directory accepts only these in allowed-tools from an organization
+# that isn't Verified, along with no hooks, no scripts, and the limits below.
+DIRECTORY_TOOLS = {"Read", "Grep", "Glob", "LS"}
+DIRECTORY_SUFFIXES = {".md", ".txt", ".json", ".yaml", ".yml", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".svg"}
+IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".svg"}
+MAX_TEXT_BYTES = 500 * 1024
 MAX_DESCRIPTION = 1024
 MAX_SKILL_BYTES = 20000
 KEBAB = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -139,25 +142,6 @@ dups = sorted({x for x in agent_names if agent_names.count(x) > 1})
 if dups:
     errors.append(f"agents: duplicate names: {', '.join(dups)}")
 
-# --- hooks ---
-# Plugin hooks run on the user's machine at every session start, so a broken
-# path or bad JSON is felt by everyone. Scripts must live inside the package
-# (scripts/ is excluded from the build) and be referenced via ${CLAUDE_PLUGIN_ROOT}.
-if os.path.exists("hooks/hooks.json"):
-    try:
-        hj = json.load(open("hooks/hooks.json", encoding="utf-8"))
-        for event, groups in (hj.get("hooks") or {}).items():
-            for g in groups:
-                for h in g.get("hooks", []):
-                    cmd = h.get("command", "")
-                    for ref in re.findall(r"\$\{CLAUDE_PLUGIN_ROOT\}/([^\"' ]+)", cmd):
-                        if ref.startswith("scripts/"):
-                            errors.append(f"hooks.json: {event} runs '{ref}', but scripts/ is excluded from the package")
-                        elif not os.path.isfile(ref):
-                            errors.append(f"hooks.json: {event} runs missing file '{ref}'")
-    except Exception as e:  # noqa: BLE001
-        errors.append(f"hooks/hooks.json: {e}")
-
 # --- skills ---
 for d in sorted(glob.glob("skills/*/")):
     skill_md = os.path.join(d, "SKILL.md")
@@ -189,9 +173,9 @@ for d in sorted(glob.glob("skills/*/")):
     if dmi is not None and not isinstance(dmi, bool):
         errors.append(f"{skill_md}: disable-model-invocation must be true or false")
     # Every skill carries evals: ids 1-3 happy path, id 4 adversarial.
-    ev = os.path.join(d, "evals", "evals.json")
+    ev = os.path.join(ROOT, "evals", sk_name, "evals.json")
     if not os.path.exists(ev):
-        errors.append(f"{d}: missing evals/evals.json")
+        errors.append(f"{d}: missing evals/{sk_name}/evals.json at the repo root")
     else:
         try:
             ej = json.load(open(ev, encoding="utf-8"))
@@ -202,13 +186,13 @@ for d in sorted(glob.glob("skills/*/")):
                 errors.append(f"{ev}: needs eval ids 1-4 (got {ids})")
             for e in ej.get("evals", []):
                 for fp in e.get("files", []):
-                    if not os.path.isfile(os.path.join(d, fp)):
+                    if not os.path.isfile(os.path.join(os.path.dirname(ev), fp)):
                         errors.append(f"{ev}: eval {e.get('id')} file '{fp}' missing")
         except Exception as e:  # noqa: BLE001
             errors.append(f"{ev}: {e}")
     for tool in [t.strip() for t in str(fm.get("allowed-tools", "")).split(",") if t.strip()]:
-        if tool not in VALID_TOOLS:
-            errors.append(f"{skill_md}: allowed-tools names unknown tool '{tool}'")
+        if tool not in DIRECTORY_TOOLS:
+            errors.append(f"{skill_md}: allowed-tools may list only Read, Grep, Glob, LS (got '{tool}')")
     # After a compaction, Claude Code re-attaches an invoked skill cut at 20,000
     # characters; anything past the cut is gone for the rest of the session.
     # Bytes are a stricter count than characters, so measure those.
@@ -287,6 +271,42 @@ for f in content_files:
 for meta in ("CLAUDE.md", "AGENTS.md", "CONTRIBUTING.md", "scripts", ".github"):
     if os.path.exists(meta):
         errors.append(f"plugins/vital/{meta}: contributor-only file inside the plugin; keep it at the repo root")
+
+# --- what Anthropic's directory accepts ---
+text_bytes = 0
+for dirpath, _, names in os.walk("."):
+    for name in names:
+        if name == ".DS_Store":
+            continue
+        path = os.path.relpath(os.path.join(dirpath, name))
+        suffix = os.path.splitext(name)[1].lower()
+        if suffix not in DIRECTORY_SUFFIXES and name != "LICENSE":
+            errors.append(f"{path}: the directory accepts only Markdown, text, JSON, YAML, and images")
+            continue
+        if suffix in IMAGE_SUFFIXES:
+            continue
+        data = open(path, "rb").read()
+        text_bytes += len(data)
+        if data.startswith(b"#!"):
+            errors.append(f"{path}: starts with #!, which the directory treats as a script")
+if text_bytes > MAX_TEXT_BYTES:
+    errors.append(f"plugin text is {text_bytes} bytes; the directory limit is {MAX_TEXT_BYTES}")
+for path in ("hooks", "commands", "bin", ".mcp.json"):
+    if os.path.exists(path):
+        errors.append(f"plugins/vital/{path}: not allowed in the plugin")
+for path in glob.glob("skills/*/evals"):
+    errors.append(f"plugins/vital/{path}: evals live in evals/<skill>/ at the repo root")
+# The directory reads frontmatter as plain `key: value` lines: no folded or
+# block values, and no lists but inline ones. `metadata` alone is indented.
+for f in sorted(glob.glob("agents/*.md")) + sorted(glob.glob("skills/*/SKILL.md")):
+    m = re.match(r"^---\n(.*?)\n---", open(f, encoding="utf-8").read(), re.S)
+    in_metadata = False
+    for line in (m.group(1).splitlines() if m else []):
+        if line.startswith(" ") and in_metadata:
+            continue
+        in_metadata = line == "metadata:"
+        if not in_metadata and not re.match(r"[a-z-]+: (?![>|])\S", line):
+            errors.append(f"{f}: frontmatter line is not a plain `key: value`: {line[:60]}")
 
 # --- report ---
 if errors:

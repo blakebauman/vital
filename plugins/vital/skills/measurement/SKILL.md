@@ -1,11 +1,6 @@
 ---
 name: measurement
-description: >
-  Making a launch measurable — north star and metric tree, metric definitions,
-  tracking plan, tooling, attribution, experiment significance, dashboard. For
-  "how do I know if this worked", "what should I track", "tracking plan",
-  "attribution", "A/B test", "is this significant".
-allowed-tools: WebSearch, WebFetch, Read, Write
+description: Making a launch measurable — north star and metric tree, metric definitions, tracking plan, tooling, attribution, experiment significance, dashboard. For "how do I know if this worked", "what should I track", "tracking plan", "attribution", "A/B test", "is this significant".
 metadata:
   version: "0.1.0"
 ---

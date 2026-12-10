@@ -1,11 +1,6 @@
 ---
 name: design-brief
-description: >
-  Visual direction and launch creative — art direction, creative briefs, landing
-  pages, decks, social and ad graphics, asset kits for Adobe Express. For
-  "design brief", "landing page", "launch graphics", "make my deck look good",
-  "art direction".
-allowed-tools: Read, Write
+description: Visual direction and launch creative — art direction, creative briefs, landing pages, decks, social and ad graphics, asset kits for Adobe Express. For "design brief", "landing page", "launch graphics", "make my deck look good", "art direction".
 metadata:
   version: "0.1.0"
 ---

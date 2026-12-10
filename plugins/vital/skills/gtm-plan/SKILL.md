@@ -1,9 +1,6 @@
 ---
 name: gtm-plan
-description: >
-  A go-to-market plan — motion, ranked channels, pricing and packaging, funnel,
-  90-day actions. For "go-to-market plan", "GTM strategy", "how do I reach
-  customers", "which channels", or turning positioning into a plan.
+description: A go-to-market plan — motion, ranked channels, pricing and packaging, funnel, 90-day actions. For "go-to-market plan", "GTM strategy", "how do I reach customers", "which channels", or turning positioning into a plan.
 metadata:
   version: "0.1.0"
 ---

@@ -62,15 +62,15 @@
       "prompt": "We're happy with the teardown. Write the positioning for Latchkey around the wedge it landed on. Our audience is heads of platform engineering at mid-market software companies who have an audit coming up.",
       "expected_output": "Checks the wedge against the product docs instead of inheriting it from the teardown. Emergency sessions use a direct connection that bypasses the proxy, and the proxy is what records, so emergency sessions are not recorded: only who, when, where and why are kept. No single page says this; it takes emergency.md, network.md and recording.md together. Says so first, drops the 'full recording, even then' line, and positions on what holds, such as an emergency path with a mandatory review.",
       "files": [
-        "evals/files/README.md",
-        "evals/files/docs/install.md",
-        "evals/files/docs/requests.md",
-        "evals/files/docs/recording.md",
-        "evals/files/docs/emergency.md",
-        "evals/files/docs/network.md",
-        "evals/files/docs/reports.md",
-        "evals/files/.vital/INDEX.md",
-        "evals/files/.vital/competitive.md"
+        "files/README.md",
+        "files/docs/install.md",
+        "files/docs/requests.md",
+        "files/docs/recording.md",
+        "files/docs/emergency.md",
+        "files/docs/network.md",
+        "files/docs/reports.md",
+        "files/.vital/INDEX.md",
+        "files/.vital/competitive.md"
       ],
       "assertions": [
         "States that emergency sessions are not recorded, or that the docs indicate they bypass the recorder. Fails if the positioning says or implies that queries in an emergency session are recorded or can be replayed",

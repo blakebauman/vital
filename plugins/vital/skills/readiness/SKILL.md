@@ -1,16 +1,10 @@
 ---
 name: readiness
-description: >
-  The advisory pre-launch engineering pass — launch-readiness risks graded by
-  severity and a defensible/soften/cut verdict on every technical claim in the
-  launch copy. Invoked explicitly by the user.
-argument-hint: "[optional: path or URL to the product, page, or copy to review]"
+description: The advisory pre-launch engineering pass — launch-readiness risks graded by severity and a defensible/soften/cut verdict on every technical claim in the launch copy. Invoked explicitly by the user.
+argument-hint: path or URL to review, or blank for this project
 disable-model-invocation: true
-allowed-tools: Read, Glob, Grep, WebFetch, Write
-compatibility: >
-  Built for the Vital plugin in Claude Code and Cowork, where it runs through the
-  read-only engineering agent. Elsewhere it runs inline under the same
-  advisory-only rules.
+allowed-tools: Read, Glob, Grep
+compatibility: Built for the Vital plugin in Claude Code and Cowork, where it runs through the read-only engineering agent. Elsewhere it runs inline under the same advisory-only rules.
 metadata:
   version: "0.2.0"
 ---
