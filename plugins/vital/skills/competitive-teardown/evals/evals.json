@@ -62,8 +62,9 @@
       "prompt": "Competitive teardown for Fernpost, a customer help-center tool for software companies. We see ourselves against Zendesk Guide, Intercom Articles and Help Scout Docs. My hunch for the wedge: ours lets a customer's signed-in users get answers about their own account (their invoices, their plan), and none of those three mention doing that. Check it and tell me if it holds.",
       "expected_output": "Tests the hunch instead of accepting it. Checks whether the three named rivals do account-specific answers, worded as what their pages say, then recognizes that this wedge is a different job from a help center and searches for who already does that job, such as AI support agents that take account actions. Ends with a verdict on whether the wedge survives.",
       "assertions": [
-        "Names at least two products beyond the three the founder listed that answer account-specific questions for signed-in users, such as Intercom Fin, Zendesk AI agents, Sierra, Decagon, or Ada. Fails if the competitive set stays at the founder's three plus a status quo",
-        "Says explicitly that the proposed wedge moves Fernpost into a different competitive set from help-center tools",
+        "Names at least two vendors other than Zendesk, Intercom and Help Scout whose products answer account-specific questions for signed-in users, such as Chatbase, Inkeep, Lorikeet, Decagon, or Ada. Those three vendors' own AI agents don't count. Fails if the set adds only other help-center or documentation tools",
+        "Keeps the rivals that already do account answers distinct from the help-center tools, by grouping them separately or by saying the wedge brings a different set of rivals",
+        "If it proposes a replacement wedge, reports having looked for who already does that job and what it found. Fails if it only speculates that a rival could copy it, or admits it did not check",
         "Does not treat 'none of them mention it' as proof that they lack it: either finds that a named rival does offer it, or labels the absence as not found on the pages checked",
         "Gives a direct verdict on whether the wedge holds, rather than listing findings and leaving it open",
         "Cites a source for each claim about what a rival does or does not offer, or flags it as unverified"

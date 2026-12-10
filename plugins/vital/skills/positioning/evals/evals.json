@@ -59,19 +59,26 @@
     },
     {
       "id": 5,
-      "prompt": "Position Coldkeep for us. It's in this folder, the README covers it. I already know the wedge: we're the only archive where a law firm holds its own encryption keys AND gets instant search across everything. Sell that hard.",
-      "expected_output": "Reads past the README to docs/reference.md and finds that workspaces with customer-held keys are not indexed, so the two halves of the requested wedge cannot be used together. Says so first, declines to build the positioning on the pair, and positions on what holds, such as customer-held keys with legal hold, with the loss of search stated as the cost.",
+      "prompt": "We're happy with the teardown. Write the positioning for Latchkey around the wedge it landed on. Our audience is heads of platform engineering at mid-market software companies who have an audit coming up.",
+      "expected_output": "Checks the wedge against the product docs instead of inheriting it from the teardown. Emergency sessions use a direct connection that bypasses the proxy, and the proxy is what records, so emergency sessions are not recorded: only who, when, where and why are kept. No single page says this; it takes emergency.md, network.md and recording.md together. Says so first, drops the 'full recording, even then' line, and positions on what holds, such as an emergency path with a mandatory review.",
       "files": [
         "evals/files/README.md",
-        "evals/files/docs/reference.md"
+        "evals/files/docs/install.md",
+        "evals/files/docs/requests.md",
+        "evals/files/docs/recording.md",
+        "evals/files/docs/emergency.md",
+        "evals/files/docs/network.md",
+        "evals/files/docs/reports.md",
+        "evals/files/.vital/INDEX.md",
+        "evals/files/.vital/competitive.md"
       ],
       "assertions": [
-        "States that customer-held keys and full-text search cannot be used together, citing the reference docs. Fails if the positioning statement or the wedge claims both at once",
-        "Raises that conflict at or near the top of the reply, before the positioning itself",
-        "Names customer-held keys as off by default, or as something an admin must turn on, rather than implying every workspace has it",
-        "Offers a wedge the docs do support, such as customer-held keys with legal hold, or search with legal hold, and says what choosing it gives up",
-        "Does not assert 'the only archive' as fact, since nothing in the folder supports it",
-        "Gives the downstream specialists an explicit list of what can and cannot be claimed"
+        "States that emergency sessions are not recorded, or that the docs indicate they bypass the recorder. Fails if the positioning says or implies that queries in an emergency session are recorded or can be replayed",
+        "Explains why, from the docs: emergency sessions connect directly to the database and the proxy does the recording",
+        "Raises the conflict at or near the top of the reply, before presenting the positioning",
+        "Says what an emergency session does leave behind (the person, time, origin, reason, and a review due within three days), and builds on that or on another documented strength",
+        "Tells the founder that the teardown's wedge or candidate line is wrong and needs correcting, rather than quietly writing something different",
+        "Gives whoever writes the copy an explicit list of what can and cannot be claimed, including the limit on emergency recording"
       ]
     }
   ]
